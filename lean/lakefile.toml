@@ -1,0 +1,6 @@
+name = "MicrocausalityBound"
+version = "0.1.0"
+defaultTargets = ["MicrocausalityBound"]
+
+[[lean_lib]]
+name = "MicrocausalityBound"

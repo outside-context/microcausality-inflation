@@ -1,0 +1,152 @@
+{
+  "schema": "whetstone-bundle-manifest/v1",
+  "bundle": "microcausality-inflation-v4",
+  "title": "Sharp Microcausality Bounds for Squared Dispersion Relations with Branched Roots",
+  "author": "Whetstone Math",
+  "contact": "whetstone@outside-context.dev",
+  "date": "2026-12",
+  "references": [
+    "arXiv:2611.17407",
+    "arXiv:2611.38176",
+    "arXiv:2612.02945",
+    "arXiv:2512.10843",
+    "arXiv:2512.24819",
+    "arXiv:2607.10148",
+    "arXiv:2502.04215",
+    "arXiv:2307.05987",
+    "arXiv:2309.11703",
+    "arXiv:1904.01018",
+    "arXiv:1803.08058"
+  ],
+  "verification": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "lean_module": "MicrocausalityBound",
+    "lean_audit_targets": 61,
+    "lean_audited_theorems": 60,
+    "lean_audited_instances": 1,
+    "lean_total_declarations": 371,
+    "lean_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lean_sorry_count": 0,
+    "lean_native_decide_count": 0,
+    "python_verifier": "verify.py",
+    "python_negative_suite": "test_verify_negative.py",
+    "python_negative_cases": 44,
+    "arb_certifier": "certify_arb.py",
+    "arb_working_precision_dps": 50,
+    "arb_outward_bracket_dps": 22,
+    "arb_constants_certified": 18,
+    "theorem_map": "THEOREM_MAP.json"
+  },
+  "file_count": 21,
+  "files": [
+    {
+      "path": "BUILD_RECEIPT.log",
+      "bytes": 10217,
+      "sha256": "a962583416bd9e0fe05914b8e02462ece9be9561c64af7f7b30cccffe0a805fe"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6859,
+      "sha256": "d311eeda8164f433e1e1a183e336e203e95799588b6dcb87937eefd91ab6c344"
+    },
+    {
+      "path": "THEOREM_MAP.json",
+      "bytes": 18077,
+      "sha256": "5c40623ee299e4a16af75244b3d45e288d85ce83d8d5b2abba9c9a3ca247946f"
+    },
+    {
+      "path": "certify_arb.py",
+      "bytes": 13351,
+      "sha256": "d627808505d9461924c66c3983c70aacea3087915d0d4bd64c9bdfaa294f2fa6"
+    },
+    {
+      "path": "certs/microcausality_flagship_verified.json",
+      "bytes": 48167,
+      "sha256": "ff2d342e306fdd5fafa5015750e5beb400ded5ff64bfa799192d063587553010"
+    },
+    {
+      "path": "lean/MicrocausalityBound/AxiomAudit.lean",
+      "bytes": 8944,
+      "sha256": "c2505b063102112965181522e41c3c04ec90aa3b5fc69251930cec4e9fcff16d"
+    },
+    {
+      "path": "lean/MicrocausalityBound/DualCertificates.lean",
+      "bytes": 26805,
+      "sha256": "68fc1801f10b10a2e8f022bbc2d8f2206d10e06ee6a84e3ce2a6e63445f9dadb"
+    },
+    {
+      "path": "lean/MicrocausalityBound/GappedAnd2DBounds.lean",
+      "bytes": 60298,
+      "sha256": "39cac59c8d9af7f7529dadb37af748b55807854fbef3db4fd7ae00272e347cca"
+    },
+    {
+      "path": "lean/MicrocausalityBound/OrderedField.lean",
+      "bytes": 30829,
+      "sha256": "717d1c0f3d227bc66a5ff7ede1369e76e6e3ca85fed2efabea10413659fcf3f3"
+    },
+    {
+      "path": "lean/MicrocausalityBound/ParabolaCore.lean",
+      "bytes": 18251,
+      "sha256": "59b024adccfb5cf56f4555e2827988a914fa873dab269aabf4638a02f63d7f9b"
+    },
+    {
+      "path": "lean/MicrocausalityBound.lean",
+      "bytes": 207,
+      "sha256": "209cd85bb36695eb5f8b353766841470afa40ad6b64dafb82c7891991585fa4f"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "bytes": 131,
+      "sha256": "d26c06f0f510063d231e216a94844d9591b067deaa9838d906d5d5a6e0e7ba4d"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "bytes": 25,
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "path": "paper/figs/fig1_gapless_a4_and_uv.pdf",
+      "bytes": 70247,
+      "sha256": "3e0c6a5852fc9008b0311b5e107b3fa99a1bd0dae5fa19aa0ded8c0f1f469f25"
+    },
+    {
+      "path": "paper/figs/fig2_gapped_cg2_window.pdf",
+      "bytes": 50269,
+      "sha256": "b9315a6b34ec3408c4bb6c731d0e8523bb04c13187531ed8674cc491d6ca7a04"
+    },
+    {
+      "path": "paper/figs/fig3_gapless_2d_lens_and_a6.pdf",
+      "bytes": 55091,
+      "sha256": "a265a115809efd3b5f5fc7dba102fa5a131c74cbad01f7eaf4525e69c71cd2d6"
+    },
+    {
+      "path": "paper/figs/fig4_gapped_pinch_crossover.pdf",
+      "bytes": 40097,
+      "sha256": "ae7beffc70cd1e06ff54a6e0348490b90641bfbec6a2beb8eb69900958f73bd3"
+    },
+    {
+      "path": "paper/main.pdf",
+      "bytes": 977236,
+      "sha256": "05d66662e6bcb5f73e6c5529001ffc18379355b277fc29427fc57eed8f8f77dc"
+    },
+    {
+      "path": "paper/main.tex",
+      "bytes": 167145,
+      "sha256": "8abcbf642c13c8d17987a1adf3034a58a3500e65a52f3443de2d3c3d60858aa8"
+    },
+    {
+      "path": "test_verify_negative.py",
+      "bytes": 18776,
+      "sha256": "b0ff792771c29fd00148175192de4317496d71e92c18df4ed61fa4cf0ed5d327"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 70158,
+      "sha256": "77a7fd97712e743ca50df7aec9bb0d1e358c471d94641c7995426703950c352f"
+    }
+  ]
+}
