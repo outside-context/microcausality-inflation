@@ -3,28 +3,15 @@ import MicrocausalityBound.ParabolaCore
 /-!
 # MicrocausalityBound.GappedAnd2DBounds
 
-Pure Lean `v4.36.0` (zero external dependencies, zero `sorry`, zero `native_decide`)
-formalization of the core algebraic, order-theoretic, boundary-factor, residue-sign,
-supporting-hyperplane, double-scaling depressed-cubic, and exact rational benchmark
-theorems for:
+Auxiliary ordered-field algebraic identities, boundary-modulus/Taylor expansions,
+interior-zero residue sign lemmas, conditional scalar dual-reduction steps
+(`*_algebraic_step`), depressed-cubic algebraic equivalence, and kernel-`decide`
+rational benchmark checks supporting Sections 5--6 of `paper/main.tex`.
 
-1. **Suite I — Gapless 2D `(ã_4, ã_6)` Exact Boundary & `ã_6^{min/max}(c_s)`:**
-   - Bottom-arc sine multiplier strict positivity `N_β(s) > 0` on `s ∈ (0, 1)`
-   - Bottom-arc interior-zero residue sign `Res_{t=s} ≤ 0`
-   - Bottom-arc supporting-line dual reduction & horizontal stationarity `2 cos β + w_1/w_0 = 0`
-   - Exact `c_s = 0` global minimum `ã_6^{min}(0) = -8/π²` at `u = 1/2` (`β = π/3`)
-   - Top-arc conjugate-pair Blaschke boundary modulus identity `Q_{p,q}(e^{iθ}) = e^{2iθ} |e^{2iθ} + p e^{iθ} + q|²`
-   - Top-arc supporting-line dual reduction & corner slope reduction `w_1/w_0 = s + s⁻¹ + v_1/c_s`
-   - Right-corner `c_s = 0` forced negative sixth coefficient `ã_6 = -256/(45π²) < 0`
-
-2. **Suite II — Gapped / Massive Dispersion `ω²(k) = m² + c_g² k² + ã_4 k⁴ + ...`:**
-   - Gapped lower `c_g²` interior-zero residue sign `Res_{t=s} ≤ 0` (`μ < 2/π`)
-   - Gapped lower `c_g²` dual reduction `c_g² ≥ -(16/(3π)) μ`
-   - Gapped upper `c_g²` pole-cancellation identity `Re(e^{-iθ} - e^{iθ}) = 0` and global supporting-line reduction `c_g² ≤ c_{g,b}² + (1 + g_1/g_0)(μ² - μ_b²)`, specializing to CMM `c_g² ≤ 1 + μ²` at `b = 0`
-   - Gapped upper `ã_4` Taylor expansion of `Q_{p,q}(t)(u_0 + u_1 t + u_2 t²)²` and global supporting-plane reduction, specializing at `p = q = 0` to the exact rational coefficient `192/175`
-   - Gapped lower `ã_4` interior-zero residue sign `Res_{t=s} ≥ 0` (`gapped_a4_min_residue_nonneg`)
-   - Exact depressed-cubic double-scaling equivalence (`v_0³ - c_g² v_0 - C_0 μ² = 0`, `ã_4 = -(C_0/4)(3 v_0 + c_g²/v_0)`) recovering both `-C_0 c_g` (`μ = 0`) and `-(3/4) C_0^{4/3} μ^{2/3}` (`c_g = 0`)
-   - Kernel-`decide` exact rational benchmark comparisons (0 `native_decide`)
+All complex-analytic Hardy-space, Schwarz-integral, topological-coverage, and
+asymptotic proofs are classical and live in `paper/main.tex`; the `*_algebraic_step`
+helpers take the resulting scalar dual inequalities as explicit interface hypotheses
+and verify only the final ordered-field algebra.
 -/
 
 namespace MicrocausalityBound
@@ -86,8 +73,8 @@ structure GappedLowerCgInterface (α : Type) [LinOrdField α] (mu cg2 cg2_min : 
       (if has_zero then ((1 - s * s) / (two α * (s * s))) * (fs / Wp) else 0) =
     boundary_integral
 
-/-- Algebraic reduction of `GappedLowerCgInterface`: proves `cg2_min ≤ cg2`. -/
-theorem gapped_cg2_min_dual_reduction {mu cg2 cg2_min : α}
+/-- Conditional scalar algebraic step for `GappedLowerCgInterface`: concludes `cg2_min ≤ cg2`. -/
+theorem gapped_cg2_min_algebraic_step {mu cg2 cg2_min : α}
     (h : GappedLowerCgInterface α mu cg2 cg2_min) : cg2_min ≤ cg2 := by
   have hres_le : (if h.has_zero then ((1 - h.s * h.s) / (two α * (h.s * h.s))) * (h.fs / h.Wp) else 0) ≤ 0 := by
     cases hz : h.has_zero
@@ -139,9 +126,9 @@ structure GappedUpperCgInterface (α : Type) [LinOrdField α] (mu2 cg2 mu2_b cg2
   mean_value_eq :
     (cg2 - cg2_b) / g0 - (1 + g1 / g0) * ((mu2 - mu2_b) / g0) = boundary_integral
 
-/-- Global supporting-line bound for gapped `c_g²`:
-`c_g² ≤ c_{g,b}² + (1 + g_1/g_0)(μ² - μ_b²)`. -/
-theorem gapped_cg2_max_supporting_line {mu2 cg2 mu2_b cg2_b g0 g1 : α}
+/-- Conditional scalar algebraic step for the gapped upper `c_g²` supporting line:
+from `GappedUpperCgInterface`, concludes `c_g² ≤ c_{g,b}² + (1 + g_1/g_0)(μ² - μ_b²)`. -/
+theorem gapped_cg2_max_line_algebraic_step {mu2 cg2 mu2_b cg2_b g0 g1 : α}
     (h : GappedUpperCgInterface α mu2 cg2 mu2_b cg2_b g0 g1) :
     cg2 ≤ cg2_b + (1 + g1 / g0) * (mu2 - mu2_b) := by
   have hle : (cg2 - cg2_b) / g0 - (1 + g1 / g0) * ((mu2 - mu2_b) / g0) ≤ 0 := by
@@ -163,12 +150,12 @@ theorem gapped_cg2_max_supporting_line {mu2 cg2 mu2_b cg2_b g0 g1 : α}
   rw [hl, zero_add] at h2
   exact h2
 
-/-- Specialization of `gapped_cg2_max_supporting_line` at `b = 0` (`g_0 = 1, g_1 = 0, μ_0² = 0, c_{g,0}² = 1`)
-reproduces CMM Eq. (5.2) `c_g² ≤ 1 + μ²` as a single tangent line. -/
-theorem gapped_cg2_b0_recovers_cmm {mu2 cg2 : α}
+/-- Algebraic specialization of `gapped_cg2_max_line_algebraic_step` at `b = 0`
+(`g_0 = 1, g_1 = 0, μ_0² = 0, c_{g,0}² = 1`): concludes `c_g² ≤ 1 + μ²`. -/
+theorem gapped_cg2_b0_cmm_algebraic_step {mu2 cg2 : α}
     (h : GappedUpperCgInterface α mu2 cg2 0 1 1 0) :
     cg2 ≤ 1 + mu2 := by
-  have hb := gapped_cg2_max_supporting_line h
+  have hb := gapped_cg2_max_line_algebraic_step h
   have hsimp : (1 : α) + (1 + (0 : α) / 1) * (mu2 - 0) = 1 + mu2 := by
     rw [div_eq_mul_inv, zero_mul]; grind
   rw [hsimp] at hb
@@ -295,9 +282,10 @@ structure GappedUpperA4Interface (α : Type) [LinOrdField α]
       + ((u1 * u1 - u0 * u2) / (u0 * u0 * u0) - (1 : α) / u0) * (mu2 - mu2_p)
     = boundary_integral
 
-/-- Global supporting-plane theorem for gapped `ã_4`:
+/-- Conditional scalar algebraic step for the gapped upper `ã_4` supporting plane:
+from `GappedUpperA4Interface`, concludes
 `ã_4 - ã_{4,+} ≤ (u_1/u_0)(c_g² - c_{g,+}²) + (1 + u_2/u_0 - (u_1/u_0)²)(μ² - μ_+²)`. -/
-theorem gapped_a4_max_supporting_plane {mu2 cg2 a4 mu2_p cg2_p a4_p u0 u1 u2 : α}
+theorem gapped_a4_max_plane_algebraic_step {mu2 cg2 a4 mu2_p cg2_p a4_p u0 u1 u2 : α}
     (h : GappedUpperA4Interface α mu2 cg2 a4 mu2_p cg2_p a4_p u0 u1 u2) :
     a4 - a4_p ≤
       (u1 / u0) * (cg2 - cg2_p)
@@ -602,9 +590,9 @@ structure BottomArcDualInterface (α : Type) [LinOrdField α]
       + (if has_zero then (((1 - s * s) / (four α * (s * s))) * (1 + s * s - two α * s * cB) / s) * (hs / Wp) else 0)
     = boundary_integral
 
-/-- Exact supporting-line theorem for the 2D bottom arc:
-`ã_6 - ã_6^{bot} ≥ (2 cos β + w_1/w_0) * (ã_4 - ã_4^{bot})`. -/
-theorem bottom_arc_supporting_line {a4 a6 a4_b a6_b w0 w1 cB : α}
+/-- Conditional scalar algebraic step for the 2D bottom-arc supporting line:
+from `BottomArcDualInterface`, concludes `ã_6 - ã_6^{bot} ≥ (2 cos β + w_1/w_0) * (ã_4 - ã_4^{bot})`. -/
+theorem bottom_arc_line_algebraic_step {a4 a6 a4_b a6_b w0 w1 cB : α}
     (h : BottomArcDualInterface α a4 a6 a4_b a6_b w0 w1 cB) :
     (two α * cB + w1 / w0) * (a4 - a4_b) ≤ a6 - a6_b := by
   have hres_le : (if h.has_zero then (((1 - h.s * h.s) / (four α * (h.s * h.s))) * (1 + h.s * h.s - two α * h.s * cB) / h.s) * (h.hs / h.Wp) else 0) ≤ 0 := by
@@ -679,11 +667,12 @@ theorem bottom_arc_supporting_line {a4 a6 a4_b a6_b w0 w1 cB : α}
   rw [zero_add, hr] at hadd
   exact hadd
 
-/-- Horizontal stationarity corollary: when `2 cos β + w_1/w_0 = 0`, `ã_6^{bot} ≤ ã_6` globally. -/
-theorem a6_min_horizontal_stationarity {a4 a6 a4_b a6_b w0 w1 cB : α}
+/-- Conditional scalar corollary of `bottom_arc_line_algebraic_step`:
+when `2 cos β + w_1/w_0 = 0`, concludes `ã_6^{bot} ≤ ã_6`. -/
+theorem a6_min_horizontal_algebraic_step {a4 a6 a4_b a6_b w0 w1 cB : α}
     (h : BottomArcDualInterface α a4 a6 a4_b a6_b w0 w1 cB)
     (hstat : two α * cB + w1 / w0 = 0) : a6_b ≤ a6 := by
-  have hb := bottom_arc_supporting_line h
+  have hb := bottom_arc_line_algebraic_step h
   rw [hstat, zero_mul] at hb
   have hadd := add_le_add_right hb a6_b
   have hr : a6 - a6_b + a6_b = a6 := by grind
@@ -818,9 +807,9 @@ structure TopArcDualInterface (α : Type) [LinOrdField α]
       - (((a6 - a6_t) / w0) - (1 + w1 / w0) * ((a4 - a4_t) / w0)) / two α
     = boundary_integral
 
-/-- Exact supporting-line theorem for the 2D top arc:
-`ã_6 - ã_6^{top} ≤ (1 + 2 cos α + w_1/w_0) * (ã_4 - ã_4^{top})`. -/
-theorem top_arc_supporting_line {a4 a6 a4_t a6_t w0 w1 cA : α}
+/-- Conditional scalar algebraic step for the 2D top-arc supporting line:
+from `TopArcDualInterface`, concludes `ã_6 - ã_6^{top} ≤ (1 + 2 cos α + w_1/w_0) * (ã_4 - ã_4^{top})`. -/
+theorem top_arc_line_algebraic_step {a4 a6 a4_t a6_t w0 w1 cA : α}
     (h : TopArcDualInterface α a4 a6 a4_t a6_t w0 w1 cA) :
     a6 - a6_t ≤ (1 + two α * cA + w1 / w0) * (a4 - a4_t) := by
   have hle : cA * ((a4 - a4_t) / w0)
@@ -916,10 +905,9 @@ theorem a6_universal_lower_3d_cancellation :
   · rw [h2a]; simp only [r]; grind
   · rw [h2a]; simp only [r, u]; grind
 
-/-- High-`c_s` bottom-corner optimality (`c_s ≥ c_bot^{crit} ≈ 0.921382`):
-whenever the left-corner bottom slope `λ_bot ≥ 0`, every admissible point with `ã_4 ≥ ã_4^{left}`
-and `ã_6 - ã_6^{left} ≥ λ_bot * (ã_4 - ã_4^{left})` satisfies `ã_6 ≥ ã_6^{left}`. -/
-theorem a6_min_high_cs_corner_reduction {a4 a6 a4_l a6_l lam : α}
+/-- Elementary ordered-field step for the high-`c_s` bottom corner:
+given `lam ≥ 0`, `a4_l ≤ a4`, and `lam * (a4 - a4_l) ≤ a6 - a6_l`, concludes `a6_l ≤ a6`. -/
+theorem a6_min_high_cs_corner_algebraic_step {a4 a6 a4_l a6_l lam : α}
     (hlam : 0 ≤ lam) (ha4 : a4_l ≤ a4)
     (hline : lam * (a4 - a4_l) ≤ a6 - a6_l) : a6_l ≤ a6 := by
   have hd : 0 ≤ a4 - a4_l := by
@@ -934,9 +922,8 @@ theorem a6_min_high_cs_corner_reduction {a4 a6 a4_l a6_l lam : α}
   rw [zero_add, hr] at hadd
   exact hadd
 
-/-- Strict separation `C_g^{max}(μ) > (16/(3π)) μ` for all finite `μ > 0` from strict concavity
-of the Legendre potential `J(λ) - λ J'(λ) > J(0)`. -/
-theorem legendre_cg2_max_strict_lower {mu J0 Jleg : α}
+/-- Elementary positive-scaling step: given `mu > 0` and `J0 < Jleg`, concludes `4 * mu * J0 < 4 * mu * Jleg`. -/
+theorem legendre_cg2_max_pos_scaling_step {mu J0 Jleg : α}
     (hmu : 0 < mu) (hconc : J0 < Jleg) :
     four α * mu * J0 < four α * mu * Jleg :=
   mul_lt_mul_of_pos_left hconc (mul_pos four_pos hmu)

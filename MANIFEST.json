@@ -1,6 +1,6 @@
 {
   "schema": "whetstone-bundle-manifest/v1",
-  "bundle": "microcausality-inflation-v4",
+  "bundle": "microcausality-inflation-v5",
   "title": "Sharp Microcausality Bounds for Squared Dispersion Relations with Branched Roots",
   "author": "Whetstone Math",
   "contact": "whetstone@outside-context.dev",
@@ -15,16 +15,19 @@
     "arXiv:2502.04215",
     "arXiv:2307.05987",
     "arXiv:2309.11703",
+    "arXiv:2305.07703",
+    "arXiv:2212.07434",
+    "arXiv:1905.05697",
     "arXiv:1904.01018",
-    "arXiv:1803.08058"
+    "arXiv:1803.08058",
+    "arXiv:0709.1483",
+    "arXiv:0709.0293",
+    "hep-th/0312100"
   ],
   "verification": {
     "lean_toolchain": "leanprover/lean4:v4.36.0",
     "lean_module": "MicrocausalityBound",
-    "lean_audit_targets": 61,
-    "lean_audited_theorems": 60,
-    "lean_audited_instances": 1,
-    "lean_total_declarations": 371,
+    "lean_scope": "Auxiliary ordered-field algebra, pointwise parabolic inequalities, boundary-modulus/Taylor/residue-sign identities, conditional scalar dual-reduction steps, and rational arithmetic enclosures (analytic/Hardy-space/topological/asymptotic proofs are classical in paper/main.pdf).",
     "lean_axioms": [
       "propext",
       "Classical.choice",
@@ -34,34 +37,44 @@
     "lean_native_decide_count": 0,
     "python_verifier": "verify.py",
     "python_negative_suite": "test_verify_negative.py",
-    "python_negative_cases": 44,
+    "python_negative_cases": 45,
     "arb_certifier": "certify_arb.py",
     "arb_working_precision_dps": 50,
     "arb_outward_bracket_dps": 22,
     "arb_constants_certified": 18,
     "theorem_map": "THEOREM_MAP.json"
   },
-  "file_count": 21,
+  "file_count": 23,
   "files": [
     {
       "path": "BUILD_RECEIPT.log",
-      "bytes": 10217,
-      "sha256": "a962583416bd9e0fe05914b8e02462ece9be9561c64af7f7b30cccffe0a805fe"
+      "bytes": 10264,
+      "sha256": "fc02216ee77f4b243ff359e0be10078c3bfe2e452ba64919009a9053f32f2754"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1071,
+      "sha256": "4951995b4467224c11bade2f4159f5fb3b102254ea2db810830410a7f0e1a1ec"
     },
     {
       "path": "README.md",
-      "bytes": 6859,
-      "sha256": "d311eeda8164f433e1e1a183e336e203e95799588b6dcb87937eefd91ab6c344"
+      "bytes": 7166,
+      "sha256": "111ed478c573b1757c7b91e1ba45d0d5c64919e16d48b68b6b1818a602672ebb"
     },
     {
       "path": "THEOREM_MAP.json",
-      "bytes": 18077,
-      "sha256": "5c40623ee299e4a16af75244b3d45e288d85ce83d8d5b2abba9c9a3ca247946f"
+      "bytes": 20056,
+      "sha256": "33cc96596a39f9af8e480799dba255cd0f3e5a206993cbf439f2bd95b2aa78e7"
+    },
+    {
+      "path": "assets/overview.png",
+      "bytes": 183943,
+      "sha256": "cfa958fdfdf6ed4ace2a5cddcf60bd6ac6156ee832d36e09e9ee1b0bcb259e68"
     },
     {
       "path": "certify_arb.py",
       "bytes": 13351,
-      "sha256": "d627808505d9461924c66c3983c70aacea3087915d0d4bd64c9bdfaa294f2fa6"
+      "sha256": "08bc8969abfef69b56b322a0e9f25705d24b5f6525de7ecab0765d1260d52f34"
     },
     {
       "path": "certs/microcausality_flagship_verified.json",
@@ -69,19 +82,24 @@
       "sha256": "ff2d342e306fdd5fafa5015750e5beb400ded5ff64bfa799192d063587553010"
     },
     {
+      "path": "lean/MicrocausalityBound.lean",
+      "bytes": 207,
+      "sha256": "209cd85bb36695eb5f8b353766841470afa40ad6b64dafb82c7891991585fa4f"
+    },
+    {
       "path": "lean/MicrocausalityBound/AxiomAudit.lean",
-      "bytes": 8944,
-      "sha256": "c2505b063102112965181522e41c3c04ec90aa3b5fc69251930cec4e9fcff16d"
+      "bytes": 9036,
+      "sha256": "deff78226436773536b04c5c911eeaea91727e6b4c0749e3eaf1bd19b8665d15"
     },
     {
       "path": "lean/MicrocausalityBound/DualCertificates.lean",
-      "bytes": 26805,
-      "sha256": "68fc1801f10b10a2e8f022bbc2d8f2206d10e06ee6a84e3ce2a6e63445f9dadb"
+      "bytes": 26645,
+      "sha256": "7d37a2161cc96837c893b518d77ba95e8723e33e05e177389c298ab7287073fe"
     },
     {
       "path": "lean/MicrocausalityBound/GappedAnd2DBounds.lean",
-      "bytes": 60298,
-      "sha256": "39cac59c8d9af7f7529dadb37af748b55807854fbef3db4fd7ae00272e347cca"
+      "bytes": 59022,
+      "sha256": "c3331ac36cf1b940c6c9fdb387827d33e219de6517d74c22a093e694cba1a1bb"
     },
     {
       "path": "lean/MicrocausalityBound/OrderedField.lean",
@@ -92,11 +110,6 @@
       "path": "lean/MicrocausalityBound/ParabolaCore.lean",
       "bytes": 18251,
       "sha256": "59b024adccfb5cf56f4555e2827988a914fa873dab269aabf4638a02f63d7f9b"
-    },
-    {
-      "path": "lean/MicrocausalityBound.lean",
-      "bytes": 207,
-      "sha256": "209cd85bb36695eb5f8b353766841470afa40ad6b64dafb82c7891991585fa4f"
     },
     {
       "path": "lean/lakefile.toml",
@@ -130,23 +143,23 @@
     },
     {
       "path": "paper/main.pdf",
-      "bytes": 977236,
-      "sha256": "05d66662e6bcb5f73e6c5529001ffc18379355b277fc29427fc57eed8f8f77dc"
+      "bytes": 1007222,
+      "sha256": "fcfb342559578d1c78d826378e3c383ee04aeaeaefdcd2faf6ad9e7b4f0d3d21"
     },
     {
       "path": "paper/main.tex",
-      "bytes": 167145,
-      "sha256": "8abcbf642c13c8d17987a1adf3034a58a3500e65a52f3443de2d3c3d60858aa8"
+      "bytes": 187740,
+      "sha256": "cb056403578bb3dd4ccf3357fce1eaff07a8821ec9274fa295d56203941a6d21"
     },
     {
       "path": "test_verify_negative.py",
-      "bytes": 18776,
-      "sha256": "b0ff792771c29fd00148175192de4317496d71e92c18df4ed61fa4cf0ed5d327"
+      "bytes": 19794,
+      "sha256": "c082352218feac52c7c3403f32902f239dc16925645ad8880f3f90699002d040"
     },
     {
       "path": "verify.py",
-      "bytes": 70158,
-      "sha256": "77a7fd97712e743ca50df7aec9bb0d1e358c471d94641c7995426703950c352f"
+      "bytes": 71090,
+      "sha256": "bc316d16e3f18e5f4c4660eedf5a6a8ea8c03a1f61ec9a67132126da94033648"
     }
   ]
 }

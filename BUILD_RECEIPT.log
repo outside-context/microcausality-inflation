@@ -1,10 +1,10 @@
 Lean (version 4.36.0, linux-gnu, Release)
 info: MicrocausalityBound: no previous manifest, creating one from scratch
 info: toolchain not updated; already up-to-date
-✔ [2/14] Built MicrocausalityBound.OrderedField (1.9s)
-✔ [4/14] Built MicrocausalityBound.ParabolaCore (799ms)
-✔ [6/14] Built MicrocausalityBound.DualCertificates (2.0s)
-✔ [8/14] Built MicrocausalityBound.GappedAnd2DBounds (6.8s)
+✔ [2/14] Built MicrocausalityBound.OrderedField (1.3s)
+✔ [4/14] Built MicrocausalityBound.ParabolaCore (538ms)
+✔ [6/14] Built MicrocausalityBound.DualCertificates (1.7s)
+✔ [8/14] Built MicrocausalityBound.GappedAnd2DBounds (4.2s)
 ℹ [10/14] Built MicrocausalityBound.AxiomAudit (1.2s)
 info: MicrocausalityBound/AxiomAudit.lean:18:0: 'MicrocausalityBound.two_lt_add_inv' depends on axioms: [propext]
 info: MicrocausalityBound/AxiomAudit.lean:19:0: 'MicrocausalityBound.CPair.im_sub_sq_num' does not depend on any axioms
@@ -33,40 +33,40 @@ info: MicrocausalityBound/AxiomAudit.lean:41:0: 'MicrocausalityBound.residue_pre
 info: MicrocausalityBound/AxiomAudit.lean:42:0: 'MicrocausalityBound.lower_residue_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:43:0: 'MicrocausalityBound.upper_boundary_integrand_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:44:0: 'MicrocausalityBound.lower_boundary_integrand_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:45:0: 'MicrocausalityBound.optimal_upper_bound_a4' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:46:0: 'MicrocausalityBound.optimal_lower_bound_a4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:45:0: 'MicrocausalityBound.upper_dual_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:46:0: 'MicrocausalityBound.lower_dual_residue_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:47:0: 'MicrocausalityBound.global_min_stationarity_pi_half' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:48:0: 'MicrocausalityBound.global_min_deriv_factor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:49:0: 'MicrocausalityBound.a_min_eq_two_cs_a3_min' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:50:0: 'MicrocausalityBound.omega_a3_stationarity_pi_third' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:51:0: 'MicrocausalityBound.physical_model_a4_sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:52:0: 'MicrocausalityBound.benchmark_B_exact_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:53:0: 'MicrocausalityBound.benchmark_A_strictly_beats_cmm' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:54:0: 'MicrocausalityBound.benchmark_C_strictly_beats_cmm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:53:0: 'MicrocausalityBound.benchmark_A_rational_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:54:0: 'MicrocausalityBound.benchmark_C_rational_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:55:0: 'MicrocausalityBound.exact_rational_benchmark_certificates' does not depend on any axioms
 info: MicrocausalityBound/AxiomAudit.lean:58:0: 'MicrocausalityBound.gapped_lower_prefactor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:59:0: 'MicrocausalityBound.gapped_lower_residue_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:60:0: 'MicrocausalityBound.gapped_cg2_min_dual_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:60:0: 'MicrocausalityBound.gapped_cg2_min_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:61:0: 'MicrocausalityBound.unit_circle_pole_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:62:0: 'MicrocausalityBound.gapped_cg2_max_supporting_line' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:63:0: 'MicrocausalityBound.gapped_cg2_b0_recovers_cmm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:62:0: 'MicrocausalityBound.gapped_cg2_max_line_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:63:0: 'MicrocausalityBound.gapped_cg2_b0_cmm_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:64:0: 'MicrocausalityBound.quad_blaschke_boundary_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:65:0: 'MicrocausalityBound.quad_extremizer_taylor_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:66:0: 'MicrocausalityBound.gapped_a4_max_supporting_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:66:0: 'MicrocausalityBound.gapped_a4_max_plane_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:67:0: 'MicrocausalityBound.gapped_a4_min_residue_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:68:0: 'MicrocausalityBound.depressed_cubic_scaling_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:69:0: 'MicrocausalityBound.bottom_arc_multiplier_pos_on_real' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:70:0: 'MicrocausalityBound.bottom_arc_residue_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:71:0: 'MicrocausalityBound.bottom_arc_supporting_line' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:72:0: 'MicrocausalityBound.a6_min_horizontal_stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:71:0: 'MicrocausalityBound.bottom_arc_line_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:72:0: 'MicrocausalityBound.a6_min_horizontal_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:73:0: 'MicrocausalityBound.a6_min_cs0_exact_stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:74:0: 'MicrocausalityBound.top_arc_supporting_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:74:0: 'MicrocausalityBound.top_arc_line_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:75:0: 'MicrocausalityBound.top_arc_corner_slope_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:76:0: 'MicrocausalityBound.a6_universal_lower_3d_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:77:0: 'MicrocausalityBound.a6_min_high_cs_corner_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: MicrocausalityBound/AxiomAudit.lean:78:0: 'MicrocausalityBound.legendre_cg2_max_strict_lower' depends on axioms: [propext]
+info: MicrocausalityBound/AxiomAudit.lean:77:0: 'MicrocausalityBound.a6_min_high_cs_corner_algebraic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MicrocausalityBound/AxiomAudit.lean:78:0: 'MicrocausalityBound.legendre_cg2_max_pos_scaling_step' depends on axioms: [propext]
 info: MicrocausalityBound/AxiomAudit.lean:79:0: 'MicrocausalityBound.right_corner_cs0_negative_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MicrocausalityBound/AxiomAudit.lean:80:0: 'MicrocausalityBound.exact_rational_extended_benchmarks' does not depend on any axioms
 info: MicrocausalityBound/AxiomAudit.lean:83:0: [AXIOM GATE PASSED] All 61 designated audit targets (60 theorems + RatQ instance) + ALL 371 MicrocausalityBound.* declarations verified: 0 sorry, 0 native_decide, strictly [propext, Classical.choice, Quot.sound].
-✔ [12/14] Built MicrocausalityBound (824ms)
+✔ [12/14] Built MicrocausalityBound (796ms)
 Build completed successfully (14 jobs).

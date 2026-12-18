@@ -72,11 +72,11 @@
 \maketitle
 
 \begin{abstract}
-Forward-tube analyticity imposes the necessary inequality $|\ImPart\omega(k)| \le |\ImPart k|$ on isolated, non-dissipative, single-branch excitation dispersions in stationary boost-breaking media. We determine sharp Taylor-coefficient bounds when $\omega^2(k)$ is holomorphic on a complex momentum disc $|k| < \tR$ while its square root $\omega(k)$ may have branch points inside it. Setting $t = k^2/\tR^2$ recasts the problem as a $t$-dependent convex parabolic constraint on real-symmetric functions $f \in H^1(\D)$. Using explicit extremizers and meromorphic Hardy-space supporting functionals, we establish: (i)~the sharp all-order universal gapless lower bound $\ta_{2n} \ge -8/\pi^2$ for every $n \ge 2$, uniquely attained by the single-valued dispersion $\omega_n(k) = \frac{2}{\pi}\frac{1-k^2}{k}\arctan(k^n)$; (ii)~the sharp gapless quartic envelope and complete joint $(\ta_4, \ta_6)$ coefficient body at every sound speed $c_s \in [0, 1]$, including the sharp universal interval $-8/\pi^2 \le \ta_6 \le 0.804952\dots$; and (iii)~the exact gapped kinetic-slope window $-\frac{16}{3\pi}\mu \le c_g^2 \le C_g^{\max}(\mu)$ and gapped quartic bounds. Allowing branched roots preserves the leading lower bounds and all-order lower floor obtained for single-valued dispersions while strictly enlarging the leading upper envelopes, and the gapped upper extremizer exhibits $R_C < R_T$. Sharpness refers strictly to this analytic class and does not establish physical realizability.
+Forward-tube analyticity imposes the necessary inequality $|\ImPart\omega(k)| \le |\ImPart k|$ on isolated, non-dissipative, single-branch excitation dispersions in stationary boost-breaking media. We determine sharp Taylor-coefficient bounds when $\omega^2(k)$ is holomorphic on a complex momentum disc $|k| < \tR$ while its square root $\omega(k)$ may have branch points inside it. Setting $t = k^2/\tR^2$ recasts the problem as a $t$-dependent convex parabolic constraint on real-symmetric functions $f \in H^1(\D)$. Using explicit extremizers and meromorphic Hardy-space supporting functionals, we establish: (i)~as our headline mathematical-physics result, the sharp all-order universal gapless lower bound $\ta_{2n} \ge -8/\pi^2$ for every integer $n \ge 2$, uniquely attained by the single-valued dispersion $\omega_n(k) = \frac{2}{\pi}\frac{1-k^2}{k}\arctan(k^n)$ via a uniform order-$n$ dual built from $A_n(t) = \int_0^1 (1 + u^2 t^n)^{-1}\,du$; (ii)~the sharp gapless quartic envelope and complete joint $(\ta_4, \ta_6)$ coefficient body at every sound speed $c_s \in [0, 1]$, including the sharp universal interval $-8/\pi^2 \le \ta_6 \le 0.804952\dots$; and (iii)~the exact gapped kinetic-slope window $-\frac{16}{3\pi}\mu \le c_g^2 \le C_g^{\max}(\mu)$ and gapped quartic bounds. Allowing branched roots preserves the leading lower bounds and all-order lower floor of single-valued dispersions while strictly enlarging the leading upper envelopes, and the gapped upper extremizer exhibits $R_C < R_T$. In the sub-Hubble EFT-of-inflation benchmark at $c_s = 0.021$ ($\tal_4 < 0$), $4.85\times$ of the total $5.47\times$ causal-radius tightening relative to the non-optimal baseline of Creminelli, Mancini, and McBlain comes already from elementary real-axis positivity, with the sharp extremal theorem supplying a further $1.13\times$ factor and proving zero relaxation from branched roots. Sharpness refers strictly to this analytic class and does not establish physical realizability.
 \end{abstract}
 
 \setcounter{tocdepth}{1}
-{\small\tableofcontents}
+{\small\vspace{-0.8em}\makeatletter\renewcommand{\l@section}[2]{\@dottedtocline{1}{0em}{1.8em}{\textbf{#1}}{\textbf{#2}}}\makeatother\tableofcontents}
 \clearpage
 
 % ==============================================================================
@@ -168,12 +168,12 @@ Gapped $\ta_4^{\max}(c_g^2, \mu)$ & $f_+^{\mathrm{gap},4} = Q_{\xi,q} U_{\xi,q}^
 \paragraph{Summary of main results.}
 Our principal theorems establish:
 \begin{enumerate}
-  \item \emph{Gapless quartic bounds and one-sided asymmetry (Section~\ref{sec:gapless_a4}):} Sharp bounds $-\frac{8}{\pi^2} \le A_{\min}(c_s) \le \ta_4 \le A_{\max}(c_s) \le \frac{64}{9\pi^2} - \frac{2}{5}c_s^2$ for all $c_s \in [0, 1]$ (Theorems~\ref{thm:lower_a4}--\ref{thm:upper_a4}). On the lower side, $A_{\min}(c_s) \equiv 2c_s a_3^{\min}(c_s)$ coincides with the single-valued floor of~\cite{PajerSalehian2026} (with $A_{\min}(2/\pi) = -\frac{8}{\pi^2}$ matching R\o nning's $-p_{\mathrm{R}}'(0)$), whereas on the upper side branch points strictly separate $\Fom(0) \supsetneq \overline{\conv}(\mathcal{S}(0))$ (Theorem~\ref{thm:dichotomy}).
+  \item \emph{All-order universal gapless lower bound (Section~\ref{sec:all_order_lower}, Theorem~\ref{thm:all_order_lower}):} For \emph{every} integer $n \ge 2$ and every $f \in \Fom(0)$ (at any sound speed $c_s \in [0, 1]$), $\ta_{2n} \ge -\frac{8}{\pi^2} = -p_{\mathrm{R}}'(0)$, attained uniquely in $\Fom(0)$ by the explicit single-valued dispersion $\omega_n(k) = \frac{2}{\pi}\frac{1-k^2}{k}\arctan(k^n) \in \Fsingle$ ($f_n = \omega_n^2 \in \mathcal{S}(0)$). We present this theorem first because its proof---combining $\RePart A_n(t) > \frac{1}{2}$ for $A_n(t) = \int_0^1 (1 + u^2 t^n)^{-1}\,du$ with the order-$n$ meromorphic functional $\mathcal{L}_n$---provides the cleanest, self-contained illustration of our duality method before the more intricate fixed-$c_s$ and gapped constructions.
+  \item \emph{Gapless quartic bounds and one-sided asymmetry (Section~\ref{sec:gapless_a4}):} Sharp bounds $-\frac{8}{\pi^2} \le A_{\min}(c_s) \le \ta_4 \le A_{\max}(c_s) \le \frac{64}{9\pi^2} - \frac{2}{5}c_s^2$ for all $c_s \in [0, 1]$ (Theorems~\ref{thm:lower_a4}--\ref{thm:upper_a4}). On the lower side, $A_{\min}(c_s) \equiv 2c_s a_3^{\min}(c_s)$ coincides identically with the single-valued floor of~\cite{PajerSalehian2026}, whereas on the upper side branch points strictly separate $\Fom(0) \supsetneq \overline{\conv}(\mathcal{S}(0))$ (Theorem~\ref{thm:dichotomy}). Calibrating the sub-Hubble EFT-of-inflation benchmark at $c_s = 0.021$ ($\tal_4 < 0$, Section~\ref{sec:physics}), elementary real-axis positivity already supplies $4.85\times$ of the total $5.47\times$ causal-radius tightening relative to~\eqref{eq:cmm_gapless}; the sharp extremal theorem contributes an additional $1.13\times$ factor and establishes that branched roots afford zero relaxation of the optimal admissible radius bound ($\tR_{\max}^{\mathrm{opt}} \equiv R_{\max}^{\mathrm{opt}}$).
   \item \emph{Complete gapless $(\ta_4, \ta_6)$ bodies and universal $\ta_6$ interval (Section~\ref{sec:gapless_2d}):} Exhaustive real-analytically parametrized bottom and top boundary arcs at every $c_s \in (0, 1)$ together with the degenerate endpoint bodies at $c_s = 0, 1$ (Theorem~\ref{thm:2d_lens}, Proposition~\ref{prop:cs0_lens}), exact corner-to-interior transitions at $c_{\mathrm{top}}^{\mathrm{crit}} \approx 0.244255$ and $c_{\mathrm{bot}}^{\mathrm{crit}} \approx 0.921382$ (Theorem~\ref{thm:a6_envelopes}), and the sharp universal interval $-\frac{8}{\pi^2} \le \ta_6 \le \ta_6^* \approx 0.804952$ (Theorem~\ref{thm:a6_universal}), both endpoints of which are attained by single-valued dispersions in $\mathcal{S}(0)$.
-  \item \emph{All-order universal gapless lower bound (Theorem~\ref{thm:all_order_lower}):} For \emph{every} integer $n \ge 2$ and every $f \in \Fom(0)$, $\ta_{2n} \ge -\frac{8}{\pi^2}$, attained uniquely in $\Fom(0)$ by the explicit single-valued dispersion $\omega_n(k) = \frac{2}{\pi}\frac{1-k^2}{k}\arctan(k^n) \in \Fsingle$ ($f_n = \omega_n^2 \in \mathcal{S}(0)$), unifying the global quartic floor ($n = 2$), the universal sextic floor ($n = 3$), and all higher even dispersion orders in a single supporting-functional theorem.
   \item \emph{Gapped kinetic-slope and quartic bounds (Section~\ref{sec:gapped}):} Sharp gapped kinetic-slope window $-\frac{16}{3\pi}\mu \le c_g^2 \le C_g^{\max}(\mu)$ for all $\mu \ge 0$ (sharpening~\eqref{eq:cmm_gapped}), where $C_g^{\max}(\mu) = 4\mu[J(\lambda) - \lambda J'(\lambda)]$ recovers $1 + \mu^2$ as its $b = 0$ tangent, exceeds the single-valued ceiling $+\frac{16}{3\pi}\mu$ by an exponentially small excess $+\frac{64}{\pi e^2}\mu e^{-\pi\mu}$ at large $\mu$, and exhibits $R_C(f_+^{\mathrm{gap}}) = 1 < R_T(f_+^{\mathrm{gap}})$ (Theorem~\ref{thm:gapped_cg2}); plus the global supporting plane $\ta_4 \le \frac{64}{9\pi^2} - \frac{2}{5}c_g^2 + \frac{192}{175}\mu^2$, complete gapped quartic boundaries, and the small-$\mu$ depressed-cubic pinch $\ta_4^{\min}(0, \mu) = -\frac{3}{4}C_0^{4/3}\mu^{2/3} + O(\mu^{4/3})$ (Theorem~\ref{thm:gapped_a4}).
 \end{enumerate}
-Section~\ref{sec:setup} sets up the analytic class, Cauchy-transform zero classification, and boundary-regularity machinery; Section~\ref{sec:physics} examines physical applications, elementary versus exact baselines, model benchmarks, and scope limitations; Section~\ref{sec:conclusions} concludes. Appendix~\ref{app:benchmarks} collects Benchmark~B, luminal asymptotics, and certified constants.
+Section~\ref{sec:setup} sets up the analytic class, Cauchy-transform zero classification, and boundary-regularity machinery; Section~\ref{sec:all_order_lower} proves the all-order universal lower bound; Sections~\ref{sec:gapless_a4}--\ref{sec:gapped} develop the fixed-$c_s$ quartic, joint $(\ta_4, \ta_6)$, and gapped bounds; Section~\ref{sec:physics} examines physical applications, elementary versus exact baselines, model benchmarks, and scope limitations; Section~\ref{sec:conclusions} concludes. Appendix~\ref{app:benchmarks} collects Benchmark~B, luminal asymptotics, the gapped quartic pinch proof, and certified constants.
 
 % ==============================================================================
 \section{Analytic Class, Cauchy-Transform Zeros, and Support Certificates}
@@ -243,7 +243,7 @@ Replacing the $t$-dependent width $d(t) = |t| - \RePart t$ in~\eqref{eq:mc_t} by
   \qquad p_{\mathrm{R}}(0) = 1, \qquad p_{\mathrm{R}}'(0) = \frac{8}{\pi^2}.
   \label{eq:ronning_map}
 \end{equation}
-Because $p_{\mathrm{R}}$ is convex and univalent, Rogosinski's subordination theorem~\cite{Rogosinski1943} applied to $g \prec p_{\mathrm{R}}$ gives the baseline $|\ta_{2n}| \le 2 p_{\mathrm{R}}'(0) = \frac{16}{\pi^2} \approx 1.621$ for all $n \ge 2$. This fixed-parabola bound is weaker even than the $H^1$ estimate $|\ta_{2n}| \le 1$ in Theorem~\ref{thm:parabola_h1}(2), precisely because replacing $d(t)$ by $2$ discards the vanishing width of $\mathcal{P}_{d(t)}$ along $t \in (0, 1)$. Moreover, R\o nning's map reappears directly at the global gapless lower minimum $c_s = 2/\pi$ in Section~\ref{sec:gapless_a4}, where $t V_{\pi/2}(t)^2 = -\frac{(1-t)^2}{2t}[p_{\mathrm{R}}(-t^2) - 1]$ and $A_{\min}(2/\pi) = -p_{\mathrm{R}}'(0) = -\frac{8}{\pi^2}$.
+Because $p_{\mathrm{R}}$ is convex and univalent, Rogosinski's subordination theorem~\cite{Rogosinski1943} applied to $g \prec p_{\mathrm{R}}$ gives the baseline $|\ta_{2n}| \le 2 p_{\mathrm{R}}'(0) = \frac{16}{\pi^2} \approx 1.621$ for all $n \ge 2$. This fixed-parabola bound is weaker even than the $H^1$ estimate $|\ta_{2n}| \le 1$ in Theorem~\ref{thm:parabola_h1}(2), precisely because replacing $d(t)$ by $2$ discards the vanishing width of $\mathcal{P}_{d(t)}$ along $t \in (0, 1)$. Moreover, R\o nning's map reappears directly in the all-order lower floor $-p_{\mathrm{R}}'(0) = -\frac{8}{\pi^2}$ (Section~\ref{sec:all_order_lower}) and at the global gapless quartic minimum $c_s = 2/\pi$ (Section~\ref{sec:gapless_a4}), where $t V_{\pi/2}(t)^2 = -\frac{(1-t)^2}{2t}[p_{\mathrm{R}}(-t^2) - 1]$ and $A_{\min}(2/\pi) = -p_{\mathrm{R}}'(0) = -\frac{8}{\pi^2}$.
 \end{remark}
 
 \begin{lemma}[Subharmonic Boundary-to-Interior Characterization]
@@ -440,6 +440,89 @@ In both cases, $B(t)\mathcal{L}(t) = \bigl(B(t)M(t)/W(t)\bigr)(f - f_*) \in H^1(
 We reserve $p \in [1, \infty)$ for Hardy-space exponents $H^p(\D)$; $r \in (0, 1)$ for disc/dilation radii; $\ell \in \{0, 1\}$ for the leading $t$-power in~\eqref{eq:master_ansatz}; $(\xi, q) \in \Omega_{\mathrm{top}}$ for the quadratic self-inversive coefficients; $m_b \equiv \frac{4b}{(1+b)^2}$ for the elliptic parameter in $K(m_b), E(m_b)$; $\mu \equiv m/\tR \ge 0$ for the dimensionless mass gap; $\alpha, \beta \in (0, \pi)$ for boundary flip angles (distinct from dimensionful Taylor coefficients $\tal_{2n}$, with dimensionless $\ta_{2n} \equiv \tal_{2n}\tR^{2n-2}$); $D_b(x) = 1 + b^2 + 2bx$ for the linear boundary modulus; $\ta_4^{\min/\max}(c_g^2, \mu)$ for the gapped quartic envelopes; and $\mathcal{L}$ for meromorphic supporting duals. Local Taylor coefficients ($v_k, w_k, u_k$) are always scoped to the factor defined immediately above them.
 
 % ==============================================================================
+\section{All-Order Universal Gapless Lower Bound}
+\label{sec:all_order_lower}
+
+Before turning to the fixed-sound-speed quartic and sextic coefficient bodies, we establish our cleanest all-order result: every even Taylor coefficient $\ta_{2n}$ ($n \ge 2$) of a gapless squared dispersion in $\Fom(0)$ obeys the uniform sharp lower bound $\ta_{2n} \ge -8/\pi^2$, attained uniquely by an explicit single-valued dispersion. Because its proof uses only Lemmas~\ref{lem:subharmonic}, \ref{lem:tangent}, and~\ref{lem:bdy_regularity}(4) with a zero-free $H^\infty$-reciprocal factor $A_n$, it exhibits our meromorphic Hardy-space duality mechanism in its simplest form.
+
+\begin{theorem}[All-Order Universal Gapless Lower Bound]
+\label{thm:all_order_lower}
+For every gapless squared dispersion $f(t) = \sum_{j=1}^\infty \ta_{2j} t^j \in \Fom(0)$ (at any sound speed $c_s \in [0, 1]$) and every integer $n \ge 2$,
+\begin{equation}
+  \ta_{2n} \;\ge\; -\frac{8}{\pi^2} \;\approx\; -0.81056947.
+  \label{eq:all_order_lower}
+\end{equation}
+Equality holds uniquely in $\Fom(0)$ if and only if $f \equiv f_n \in \mathcal{S}(0)$, where
+\begin{equation}
+  \omega_n(k) \;\equiv\; \frac{2}{\pi}\,\frac{1 - k^2}{k}\arctan(k^n) \;\in\; \Fsingle,
+  \qquad
+  f_n(t) \;\equiv\; \omega_n(\sqrt{t})^2 \;=\; \frac{4}{\pi^2}(1 - t)^2 t^{n-1} A_n(t)^2,
+  \label{eq:all_order_extremizer}
+\end{equation}
+with the real-symmetric holomorphic factor
+\begin{equation}
+  A_n(t) \;\equiv\; \frac{\arctan(t^{n/2})}{t^{n/2}}
+  \;=\; \sum_{j=0}^\infty \frac{(-1)^j}{2j+1}\,t^{nj}
+  \;=\; \int_0^1 \frac{du}{1 + u^2 t^n},
+  \qquad t \in \D.
+  \label{eq:An_def}
+\end{equation}
+In particular, allowing square-root branch points inside $\D$ does not relax the universal single-valued lower bound on $\ta_{2n}$ at any order $n \ge 2$.
+\end{theorem}
+
+\begin{proof}
+Fix any integer $n \ge 2$. Since $|u^2 t^n| < 1$ for $(t, u) \in \D \times [0, 1]$, the series and integral representations~\eqref{eq:An_def} define a single-valued, real-symmetric holomorphic function $A_n$ on $\D$ (regardless of the parity of $n$). Thus $\omega_n(k) = \frac{2}{\pi}(1 - k^2) k^{n-1} A_n(k^2)$ is holomorphic on $|k| < 1$ with $\omega_n(0) = 0$ (since $n \ge 2$) and real on $(-1, 1)$, so $f_n(x) = \omega_n(\sqrt{x})^2 \ge 0$ on $(0, 1)$. On $k = e^{i\theta/2}$ with $\theta \in (0, \pi)$ and $\cos(n\theta/2) \neq 0$, write $B(\theta) \equiv \arctan(e^{in\theta/2}) = \frac{1}{2i}\log\frac{1 + i e^{in\theta/2}}{1 - i e^{in\theta/2}}$; since $\RePart\frac{1+iz}{1-iz} = \frac{1-|z|^2}{|1-iz|^2} > 0$ on $\D$ and $\frac{1+ie^{i\phi}}{1-ie^{i\phi}} = i\frac{\cos\phi}{1+\sin\phi}$ on $\T$, taking radial limits gives $\RePart B(\theta) = \frac{\pi}{4}\sgn(\cos(n\theta/2))$ and logarithmic singularities at the $n$ points $\cos(n\theta/2) = 0$. Consequently,
+\begin{equation}
+  w_n(\theta) \;\equiv\; \omega_n(e^{i\theta/2})
+  \;=\; -\frac{4i}{\pi}\sin(\theta/2)\,B(\theta),
+  \qquad
+  \ImPart w_n(\theta) \;=\; -\sin(\theta/2)\,\sgn\!\bigl(\cos(n\theta/2)\bigr),
+  \label{eq:wn_bdy}
+\end{equation}
+so $|\ImPart w_n(\theta)| = \sin(\theta/2)$ away from finitely many logarithmic points, placing $\omega_n \in H^p(\D)$ ($p < \infty$) and $f_n = \omega_n^2 \in \mathcal{S}(0) \subset \Fom(0)$ by Lemma~\ref{lem:subharmonic}. Because $A_n(t) = 1 + O(t^n)$ and $2n - 1 \ge n + 1 > n$ for $n \ge 2$, expanding~\eqref{eq:all_order_extremizer} gives
+\[
+  f_n(t) \;=\; \frac{4}{\pi^2}(1 - 2t + t^2) t^{n-1}\bigl(1 + O(t^n)\bigr)
+  \;=\; \frac{4}{\pi^2}\,t^{n-1} - \frac{8}{\pi^2}\,t^n + \frac{4}{\pi^2}\,t^{n+1} + O(t^{2n-1}),
+\]
+so $\ta_{2n}(f_n) = -\frac{8}{\pi^2}$.
+
+Next, for every $z \in \D$, $\RePart\frac{1}{1+z} = \frac{1 + \RePart z}{1 + 2\RePart z + |z|^2} > \frac{1}{2}$. Applying this pointwise to $z = u^2 t^n$ inside~\eqref{eq:An_def} yields $\RePart A_n(t) > \frac{1}{2}$ throughout $\D$, hence $1/A_n \in H^\infty(\D)$ with $\|1/A_n\|_{H^\infty(\D)} \le 2$. For an arbitrary $f \in \Fom(0)$, define the meromorphic supporting functional
+\begin{equation}
+  \mathcal{L}_n(t) \;\equiv\; -\frac{1 + t^n}{t^n A_n(t)}\bigl(f(t) - f_n(t)\bigr).
+  \label{eq:Ln_dual}
+\end{equation}
+Its only possible pole in $\D$ is at $t = 0$ of order at most $n - 1$ (since $f(0) = f_n(0) = 0$). Because $(1 + t^n)/A_n(t) = 1 + \frac{4}{3}t^n + O(t^{2n}) = 1 + O(t^n)$, the origin constant term is exactly
+\begin{equation}
+  \operatorname{CT}_0(\mathcal{L}_n) \;=\; -\bigl(\ta_{2n}(f) - \ta_{2n}(f_n)\bigr)
+  \;=\; -\left(\ta_{2n}(f) + \frac{8}{\pi^2}\right).
+  \label{eq:Ln_CT0}
+\end{equation}
+On $t = e^{i\theta}$ ($\theta \in (0, \pi)$, $\cos(n\theta/2) \neq 0$), substituting $A_n(e^{i\theta}) = e^{-in\theta/2}B(\theta)$ and $1/B(\theta) = -\frac{4i}{\pi}\sin(\theta/2)/w_n(\theta)$ from~\eqref{eq:wn_bdy} gives
+\[
+  \mathcal{L}_n(e^{i\theta})
+  \;=\; -2\cos(n\theta/2)\,\frac{f(e^{i\theta}) - f_n(e^{i\theta})}{B(\theta)}
+  \;=\; \frac{8i}{\pi}\sin(\theta/2)\cos(n\theta/2)\,\frac{f(e^{i\theta}) - w_n(\theta)^2}{w_n(\theta)},
+\]
+and therefore
+\begin{equation}
+  \RePart\mathcal{L}_n(e^{i\theta})
+  \;=\; -\frac{8}{\pi}\sin(\theta/2)\cos(n\theta/2)\,\ImPart\!\left(\frac{f(e^{i\theta}) - w_n(\theta)^2}{w_n(\theta)}\right)
+  \;\le\; 0
+  \label{eq:Ln_bdy_sign}
+\end{equation}
+a.e.\ on $(0, \pi)$: by~\eqref{eq:wn_bdy} and Lemma~\ref{lem:tangent} (with $d(e^{i\theta}) = 2\sin^2(\theta/2) = 2(\ImPart w_n)^2$), $\ImPart\bigl((f - w_n^2)/w_n\bigr)$ has the same sign as $\cos(n\theta/2)$ (namely $\ge 0$ when $\cos(n\theta/2) > 0$ so $\ImPart w_n < 0$, and $\le 0$ when $\cos(n\theta/2) < 0$ so $\ImPart w_n > 0$). Applying Lemma~\ref{lem:bdy_regularity}(4) (with pole order $m = n$, $\nu = 0$, $R_s = 0$, and $1/A_n \in H^\infty(\D)$) yields
+\[
+  -\left(\ta_{2n}(f) + \frac{8}{\pi^2}\right)
+  \;=\; \operatorname{CT}_0(\mathcal{L}_n)
+  \;=\; \frac{1}{\pi}\int_0^\pi \RePart\mathcal{L}_n(e^{i\theta})\,d\theta
+  \;\le\; 0,
+\]
+proving~\eqref{eq:all_order_lower}. If $\ta_{2n}(f) = -\frac{8}{\pi^2}$, then $\RePart\mathcal{L}_n(e^{i\theta}) = 0$ a.e.\ on $(0, \pi)$; since $\sin(\theta/2)\cos(n\theta/2) \neq 0$ away from finitely many points, Lemma~\ref{lem:tangent} forces $f(e^{i\theta}) = w_n(\theta)^2 = f_n(e^{i\theta})$ a.e.\ on $(0, \pi)$ and hence on $\T$ by real symmetry, so $f \equiv f_n$ on $\D$ by the $H^1(\D)$ Poisson representation.
+\end{proof}
+
+As shown in Sections~\ref{sec:gapless_a4}--\ref{sec:gapless_2d}, $f_2 = t V_{\pi/2}^2$ is precisely the global quartic minimizer of Theorem~\ref{thm:lower_a4} ($c_s = 2/\pi$) and $f_3 = t^2 W_{0,\pi/3}^2$ is the universal sextic minimizer of Theorem~\ref{thm:a6_universal}(1) ($c_s = 0$), while for every $n \ge 3$ the unique minimizer $f_n$ has $c_s = 0$ and vanishing lower coefficients $\ta_2 = \dots = \ta_{2n-4} = 0$, $\ta_{2n-2} = \frac{4}{\pi^2}$. (At $n = 1$, $\omega_1(k) = \frac{2}{\pi} - U_0(k^2)$ is no longer gapless and instead coincides with the gapped lower-slope extremizer at $\mu = 2/\pi$ in Section~\ref{sec:gapped}.)
+
+% ==============================================================================
 \section{Gapless Quartic Bounds \texorpdfstring{$A_{\min/\max}(c_s)$}{Amin/max(cs)} and Branch-Point Separation}
 \label{sec:gapless_a4}
 
@@ -632,15 +715,15 @@ $0.95000$ & $-0.29250$ & $-0.29250$ & $\mathbf{-0.251237}$ & $0.09750$ & $\mathb
 \begin{figure}[htbp]
   \centering
   \includegraphics[width=0.96\textwidth]{figs/fig1_gapless_a4_and_uv.pdf}
-  \caption{\textbf{(a)} Exact gapless quartic envelope $A_{\min}(c_s) \le \ta_4 \le A_{\max}(c_s)$ (blue shaded) versus~\cite{CMM2026} Eq.~(2.73) (gray dashed), the global supporting line $\frac{64}{9\pi^2}-\frac{2}{5}c_s^2$ (blue dotted), and the $U(1)$ superfluid and Drude--Lorentz ($c_r=0$) models. \textbf{(b)} Maximum causal-analytic radius $\tR_{\max}|\tal_4|^{1/2}$: for $\tal_4 < 0$, $\tR_{\max} \equiv R_{\max}$ identically; inset shows the strictly positive branch-point separation $A_{\max}(c_s) - \widehat{G}(c_s^2) > 0$.}
+  \caption{\textbf{(a)} Exact gapless quartic envelope $A_{\min}(c_s) \le \ta_4 \le A_{\max}(c_s)$ (blue shaded) versus~\cite{CMM2026} Eq.~(2.73) (gray dashed), the global supporting line $\frac{64}{9\pi^2}-\frac{2}{5}c_s^2$ (blue dotted), and the $U(1)$ superfluid and Drude--Lorentz ($c_r=0$) models. \textbf{(b)} Maximum causal-analytic radius $\tR_{\max}|\tal_4|^{1/2}$: for $\tal_4 < 0$, $\tR_{\max} \equiv R_{\max}$ identically (at $c_s = 0.021$, $4.85\times$ of the annotated $5.47\times$ tightening over~\cite{CMM2026} follows from elementary real-axis positivity~\eqref{eq:elem_positivity}, and $1.13\times$ from Theorem~\ref{thm:lower_a4}); inset shows the strictly positive branch-point separation $A_{\max}(c_s) - \widehat{G}(c_s^2) > 0$.}
   \label{fig:gapless_a4_uv}
 \end{figure}
 
 % ==============================================================================
-\section{Joint Gapless \texorpdfstring{$(\ta_4, \ta_6)$}{(a4, a6)} Bodies, Universal \texorpdfstring{$\ta_6$}{a6} Interval, and All-Order Lower Bound}
+\section{Joint Gapless \texorpdfstring{$(\ta_4, \ta_6)$}{(a4, a6)} Bodies and Universal \texorpdfstring{$\ta_6$}{a6} Interval}
 \label{sec:gapless_2d}
 
-We now determine the complete joint two-dimensional coefficient body $\mathcal{K}_2(c_s) \equiv \{(\ta_4, \ta_6) : f \in \Fom^{(0)}(c_s)\}$ at every $c_s \in [0, 1]$, the sharp two-phase envelopes $\ta_6^{\min/\max}(c_s)$, the sharp universal $\ta_6$ interval, and the sharp all-order universal lower bound $\ta_{2n} \ge -8/\pi^2$ ($\forall n \ge 2$). For every $c_s \in (0, 1)$, $\mathcal{K}_2(c_s)$ is a compact convex region bounded by two corners $h_- = V_\alpha^2$ and $h_+ = (t+b)(1+bt)(U_b/t)^2$ joined by two real-analytically parametrized boundary arcs; the degenerate endpoint bodies $\mathcal{K}_2(0)$ and $\mathcal{K}_2(1)$ have distinct geometry and are characterized separately in Proposition~\ref{prop:cs0_lens}.
+We now determine the complete joint two-dimensional coefficient body $\mathcal{K}_2(c_s) \equiv \{(\ta_4, \ta_6) : f \in \Fom^{(0)}(c_s)\}$ at every $c_s \in [0, 1]$, the sharp two-phase envelopes $\ta_6^{\min/\max}(c_s)$, and the sharp universal $\ta_6$ interval (whose lower endpoint recovers the $n = 3$ case of Theorem~\ref{thm:all_order_lower}). For every $c_s \in (0, 1)$, $\mathcal{K}_2(c_s)$ is a compact convex region bounded by two corners $h_- = V_\alpha^2$ and $h_+ = (t+b)(1+bt)(U_b/t)^2$ joined by two real-analytically parametrized boundary arcs; the degenerate endpoint bodies $\mathcal{K}_2(0)$ and $\mathcal{K}_2(1)$ have distinct geometry and are characterized separately in Proposition~\ref{prop:cs0_lens}.
 
 \subsection{Bottom and Top Boundary Families and Global Coverage}
 
@@ -712,46 +795,197 @@ Fix any $c_s \in (0, 1)$.
 \end{theorem}
 
 \begin{proof}
-(1)~Set $N_\beta(t) \equiv \frac{(1-t^2)P_t(\cos\beta)}{4t^2}$, so $N_\beta(e^{i\theta}) = i\sin\theta(\cos\beta - \cos\theta)$ on $\T$, and let $\mathcal{L}_{\mathrm{bot}}(t) \equiv N_\beta(t)\frac{h(t) - h_{\mathrm{bot}}(t)}{W_{b,\beta}(t)}$. At fixed $c_s$, $\mathcal{L}_{\mathrm{bot}}$ has a simple pole at $t = 0$, constant term $\frac{1}{4w_0}\bigl[\delta\ta_6 - (2\cos\beta + w_1/w_0)\delta\ta_4\bigr]$, and at any simple interior zero $s \in (0, 1)$ of $W_{b,\beta}$ the favorable residue $R_s/s = \frac{N_\beta(s)h(s)}{s W_{b,\beta}'(s)} \le 0$ (since $N_\beta(s) > 0$, $h(s) \ge 0$, $W_{b,\beta}'(s) < 0$). Because $N_\beta(t)$ vanishes at $t = 1$ (cancelling any boundary zero $W_{b,\beta}(1) = 0$) and Lemma~\ref{lem:tangent} gives $\RePart\mathcal{L}_{\mathrm{bot}}(e^{i\theta}) \ge 0$ a.e.\ on $\T$, Lemma~\ref{lem:bdy_regularity}(4) proves~\eqref{eq:bot_line} with unique attainment at $h \equiv h_{\mathrm{bot}}$.
+We structure the proof into five modular steps: (1)~supporting lines for the bottom and top arcs, (2)~global coverage and homeomorphism for the bottom family, (3)~openness and global injectivity for the top family, (4)~exhaustive five-stratum properness of the top family relative to $\mathcal{U}$, and (5)~real-analytic fixed-$c_s$ parametrization and corner slope convergence.
 
-(2)~Set $\mathcal{L}_{\mathrm{top}}(t) \equiv (1-t)\bigl(\cos\alpha - \frac{t+t^{-1}}{2}\bigr)\frac{h(t) - h_{\mathrm{top}}(t)}{t W_{\xi,q,\alpha}(t)}$. Since $W_{\xi,q,\alpha}$ is strictly zero-free in $\D$ (Lemma~\ref{lem:zero_class}(4)), Lemma~\ref{lem:bdy_regularity}(4) applies with $R_s = 0$, and Lemma~\ref{lem:tangent} gives $\RePart\mathcal{L}_{\mathrm{top}} \le 0$ a.e.\ on $\T$. Its origin constant term is $-\frac{1}{2w_0}\bigl[\delta\ta_6 - (1 + 2\cos\alpha + w_1/w_0)\delta\ta_4\bigr] \le 0$; multiplying by $-2w_0 > 0$ ($w_0 < 0$) yields~\eqref{eq:top_line} with unique attainment.
+\medskip
+\noindent\textbf{Step 1 (Supporting lines: Parts~(1) and~(2)).}
+For the bottom arc, define $N_\beta(t) \equiv \frac{(1-t^2)P_t(\cos\beta)}{4t^2}$, which obeys $N_\beta(1) = 0$ and $N_\beta(e^{i\theta}) = i\sin\theta(\cos\beta - \cos\theta)$ on $\T$, and set
+\[
+  \mathcal{L}_{\mathrm{bot}}(t) \;\equiv\; N_\beta(t)\,\frac{h(t) - h_{\mathrm{bot}}(t)}{W_{b,\beta}(t)}.
+\]
+At fixed $c_s$, write $h(t) - h_{\mathrm{bot}}(t) = \delta\ta_4\,t + \delta\ta_6\,t^2 + O(t^3)$ with $\delta\ta_{2k} \equiv \ta_{2k} - \ta_{2k}^{\mathrm{bot}}$. Expanding $1/W_{b,\beta}(t) = \frac{1}{w_0}\bigl(1 - \frac{w_1}{w_0}t + O(t^2)\bigr)$ and $N_\beta(t) = \frac{1}{4}t^{-2} - \frac{\cos\beta}{2}t^{-1} + O(1)$ gives a simple pole at $t = 0$ and exact constant term
+\[
+  \operatorname{CT}_0(\mathcal{L}_{\mathrm{bot}})
+  \;=\; \frac{1}{4w_0}\left[\delta\ta_6 - \left(2\cos\beta + \frac{w_1}{w_0}\right)\delta\ta_4\right].
+\]
+On $t = e^{i\theta}$ ($\theta \in (0, \pi)\setminus\{\beta\}$), writing $w_{\mathrm{bot}}(\theta) \equiv \sqrt{D_b(\cos\theta)}\,e^{i\theta}W_{b,\beta}(e^{i\theta})$ gives $e^{i\theta}h_{\mathrm{bot}}(e^{i\theta}) = w_{\mathrm{bot}}(\theta)^2$ with $\ImPart w_{\mathrm{bot}}(\theta) = \sin(\theta/2)\sgn(\cos\beta - \cos\theta)$ by~\eqref{eq:schwarz_imag} and Lemma~\ref{lem:zero_class}(1). Hence, with $\zeta = e^{i\theta}h(e^{i\theta}) \in \mathcal{P}_{2\sin^2(\theta/2)}$,
+\[
+  \RePart\mathcal{L}_{\mathrm{bot}}(e^{i\theta})
+  \;=\; -\sin\theta\,(\cos\beta - \cos\theta)\sqrt{D_b(\cos\theta)}\,\ImPart\!\left(\frac{\zeta - w_{\mathrm{bot}}^2}{w_{\mathrm{bot}}}\right) \;\ge\; 0
+\]
+a.e.\ on $(0, \pi)$ by Lemma~\ref{lem:tangent} (for $\theta < \beta$, $\cos\beta - \cos\theta < 0$ and $\ImPart w_{\mathrm{bot}} < 0$ so $\ImPart(\cdot) \ge 0$; for $\theta > \beta$, $\cos\beta - \cos\theta > 0$ and $\ImPart w_{\mathrm{bot}} > 0$ so $\ImPart(\cdot) \le 0$). At any simple interior zero $s \in (0, 1)$ of $W_{b,\beta}$ (Lemma~\ref{lem:zero_class}(3)), $P_s(\cos\beta) = (1-s)^2 + 2s(1-\cos\beta) > 0$ makes $N_\beta(s) > 0$, while $h(s) \ge 0$ and $W_{b,\beta}'(s) < 0$, so the residue has favorable sign $R_s/s = \frac{N_\beta(s)h(s)}{s W_{b,\beta}'(s)} \le 0$. Because $N_\beta(t)/(1-t)$ is regular at $t = 1$ (cancelling any boundary zero $W_{b,\beta}(1) = 0$), Lemma~\ref{lem:bdy_regularity}(4) yields $\operatorname{CT}_0(\mathcal{L}_{\mathrm{bot}}) + R_s/s = \frac{1}{\pi}\int_0^\pi \RePart\mathcal{L}_{\mathrm{bot}}(e^{i\theta})\,d\theta \ge 0$, proving~\eqref{eq:bot_line} with unique attainment iff $h \equiv h_{\mathrm{bot}}$.
 
-(3)~\emph{Bottom family:} For fixed $c_s \in (0, 1)$ and $b \in (0, 1)$, $\beta \mapsto w_0(b, \beta)$ decreases strictly and continuously from $+u_1(b)$ to $-u_1(b)$, so $\sqrt{b}\,w_0(b, \beta) = c_s$ has a unique real-analytic solution $\beta(b; c_s) \in (0, \pi)$ iff $b \in (b_{c_s}, 1)$ (where $\sqrt{b_{c_s}}\,u_1(b_{c_s}) = c_s$). As $b \downarrow b_{c_s}$, $\beta \downarrow 0$ and $h_{\mathrm{bot}} \to h_+$ ($\ta_4^{\mathrm{bot}} \to A_{\max}(c_s)$); as $b \uparrow 1^-$, $K_b(x) \to 1 - x$, so $W_{b,\beta(b)}(t) \to V_\alpha(t)/(1+t)$ and $h_{\mathrm{bot}} \to V_\alpha^2 = h_-$ ($\ta_4^{\mathrm{bot}} \to A_{\min}(c_s)$). By the intermediate value theorem, $\Phi_{\mathrm{bot}}(\Omega_{\mathrm{bot}}) = \mathcal{U}$. Global injectivity follows from unique attainment of~\eqref{eq:bot_line} together with unique recovery of the single negative-real zero $t = -b$ of $h_{\mathrm{bot}}$ in $(-1, 0)$ (since $W_{b,\beta}$ has no zeros on $(-1, 0]$). Since $\Phi_{\mathrm{bot}}$ is a continuous bijection between open subsets of $\R^2$, Brouwer's Invariance of Domain implies that $\Phi_{\mathrm{bot}}$ is a homeomorphism.
+For the top arc, set
+\[
+  \mathcal{L}_{\mathrm{top}}(t) \;\equiv\; (1-t)\left(\cos\alpha - \frac{t + t^{-1}}{2}\right)\frac{h(t) - h_{\mathrm{top}}(t)}{t\,W_{\xi,q,\alpha}(t)}.
+\]
+At fixed $c_s$, $h(t) - h_{\mathrm{top}}(t) = \delta\ta_4\,t + \delta\ta_6\,t^2 + O(t^3)$ cancels the factor $t$ in the denominator, leaving a simple pole at $t = 0$ from $-\frac{1}{2}t^{-1}$: expanding $(1-t)\bigl(-\frac{1}{2}t^{-1} + \cos\alpha + O(t)\bigr) = -\frac{1}{2}t^{-1} + \bigl(\cos\alpha + \frac{1}{2}\bigr) + O(t)$ against $\frac{1}{w_0}\bigl(\delta\ta_4 + (\delta\ta_6 - \frac{w_1}{w_0}\delta\ta_4)t + O(t^2)\bigr)$ yields
+\[
+  \operatorname{CT}_0(\mathcal{L}_{\mathrm{top}})
+  \;=\; -\frac{1}{2w_0}\left[\delta\ta_6 - \left(1 + 2\cos\alpha + \frac{w_1}{w_0}\right)\delta\ta_4\right].
+\]
+On $t = e^{i\theta}$ ($\theta \in (0, \pi)\setminus\{\alpha\}$), $w_{\mathrm{top}}(\theta) \equiv e^{3i\theta/2}S_{\xi,q}(\cos\theta)W_{\xi,q,\alpha}(e^{i\theta})$ satisfies $e^{i\theta}h_{\mathrm{top}}(e^{i\theta}) = w_{\mathrm{top}}(\theta)^2$ and $\ImPart w_{\mathrm{top}}(\theta) = \sin(\theta/2)\sgn(\cos\alpha - \cos\theta)$, giving
+\[
+  \RePart\mathcal{L}_{\mathrm{top}}(e^{i\theta})
+  \;=\; 2\sin(\theta/2)\,(\cos\alpha - \cos\theta)\,S_{\xi,q}(\cos\theta)\,\ImPart\!\left(\frac{\zeta - w_{\mathrm{top}}^2}{w_{\mathrm{top}}}\right) \;\le\; 0
+\]
+a.e.\ on $(0, \pi)$ by Lemma~\ref{lem:tangent}. Because $W_{\xi,q,\alpha}$ is strictly zero-free in $\D$ with $W_{\xi,q,\alpha}(1) < 0$ (Lemmas~\ref{lem:zero_class}(4) and~\ref{lem:bdy_regularity}(3)), Lemma~\ref{lem:bdy_regularity}(4) applies with $R_s = 0$ and gives $\operatorname{CT}_0(\mathcal{L}_{\mathrm{top}}) \le 0$. Multiplying by $-2w_0 > 0$ (since $w_0 < 0$ by~\eqref{eq:W_top_zerofree}) yields~\eqref{eq:top_line} with equality uniquely iff $h \equiv h_{\mathrm{top}}$.
 
-\emph{Top family:} By the implicit function theorem on~\eqref{eq:top_compat} ($\partial_a m_0 = \frac{2(1-a)}{\pi\sqrt{1-a^2}\,S_{\xi,q}(a)} > 0$), $\alpha(\xi, q)$ and $\Phi_{\mathrm{top}}(\xi, q)$ are real-analytic on $\Omega_{\mathrm{top}}$. By uniqueness of $h_-, h_+$ and luminal rigidity, $\Phi_{\mathrm{top}}(\Omega_{\mathrm{top}}) \subset \mathcal{U}$. If $\Phi_{\mathrm{top}}(\xi_1, q_1) = \Phi_{\mathrm{top}}(\xi_2, q_2)$, unique attainment of~\eqref{eq:top_line} gives $h_{\mathrm{top},1} \equiv h_{\mathrm{top},2}$, and since $W_{\xi,q,\alpha}$ is zero-free in $\D$, the interior zeros of $h_{\mathrm{top}}$ uniquely determine $P(t) = t^2 + \xi t + q$. Thus $\Phi_{\mathrm{top}}$ is continuous and injective, hence open in $\mathcal{U}$ by Brouwer's Invariance of Domain.
+\medskip
+\noindent\textbf{Step 2 (Bottom-arc coverage and homeomorphism).}
+Fix $c_s \in (0, 1)$. For any $b \in (0, 1)$, writing $w_0(b, \beta) = \frac{1}{\pi}\bigl[\int_\beta^\pi K_b(\cos\theta)\,d\theta - \int_0^\beta K_b(\cos\theta)\,d\theta\bigr]$ gives
+\[
+  \frac{\partial w_0}{\partial\beta}(b, \beta) \;=\; -\frac{2}{\pi}\,K_b(\cos\beta) \;<\; 0 \qquad \forall \beta \in (0, \pi),
+\]
+so $\beta \mapsto w_0(b, \beta)$ is real-analytic and strictly decreasing from $w_0(b, 0^+) = u_1(b) > 0$ to $w_0(b, \pi^-) = -u_1(b) < 0$. Because $b \mapsto \sqrt{b}\,u_1(b)$ increases strictly from $0$ to $1$ on $(0, 1)$ (Section~\ref{sec:gapless_a4}), the equation $\sqrt{b}\,w_0(b, \beta) = c_s$ admits a unique real-analytic solution $\beta = \beta(b; c_s) \in (0, \pi)$ if and only if $b \in (b_{c_s}, 1)$ (where $\sqrt{b_{c_s}}\,u_1(b_{c_s}) = c_s$).
 
-To prove properness relative to $\mathcal{U}$, let $(\xi_n, q_n) \in \Omega_{\mathrm{top}}$ approach $\partial\Omega_{\mathrm{top}}$ across its five exhaustive boundary strata. Passing to a subsequence, $t h_n \to t h_\infty \in \Fom(0)$ by compactness (Theorem~\ref{thm:parabola_h1}(3)), and the renormalized sequence $V_n(t) \equiv -P_n(t)W_n(t)$ satisfies $\|V_n\|_{H^2} \le 1$ (since $|V_n(e^{i\theta})|^2 = |h_n(e^{i\theta})|$) and the unimodular boundary phase identity
+We now identify both endpoints of the fixed-$c_s$ curve $b \mapsto h_{\mathrm{bot}}(t; b, \beta(b; c_s))$:
+\begin{itemize}
+  \item As $b \downarrow b_{c_s}$, $\sqrt{b}\,u_1(b) \to c_s$ forces $w_0(b, \beta(b; c_s)) \to u_1(b_{c_s})$, hence $\beta(b; c_s) \downarrow 0$. Since $K_b(\cos\theta)$ is uniformly bounded on $[0, \pi]$ near $b_{c_s} \in (0, 1)$, dominated convergence in~\eqref{eq:W_bot} yields $W_{b,\beta}(t) \to U_{b_{c_s}}(t)/t$ uniformly on compacts of $\D$, so $h_{\mathrm{bot}} \to h_+$ and $\ta_4^{\mathrm{bot}} \to A_{\max}(c_s)$.
+  \item As $b \uparrow 1^-$, write $D_b(\cos\theta) = (1-b)^2 + 2b(1+\cos\theta) \ge 2b(1+\cos\theta)$, which yields the uniform bound $K_b(\cos\theta) = \frac{(1-\cos\theta)\sqrt{2(1+\cos\theta)}}{\sqrt{D_b(\cos\theta)}} \le \frac{1-\cos\theta}{\sqrt{b}}$ on $[0, \pi]$ (hence $\le \sqrt{2}(1-\cos\theta)$ for $b \ge \frac{1}{2}$), while $K_b(\cos\theta) \to 1 - \cos\theta$ pointwise on $[0, \pi)$. By dominated convergence, $w_0(b, \beta) \to \langle (1-x)\sgn(\cos\beta - x) \rangle = c_s(\beta)$ uniformly on $\beta \in [0, \pi]$, so $\beta(b; c_s) \to \alpha$ (solving~\eqref{eq:kepler_alpha}) and $W_{b,\beta(b; c_s)}(t) \to \langle \frac{(1-x)\sgn(\cos\alpha - x)}{P_t(x)} \rangle = \frac{V_\alpha(t)}{1+t}$ uniformly on compacts of $\D$. Consequently $h_{\mathrm{bot}}(t) = (t+b)(1+bt)W_{b,\beta}^2 \to (1+t)^2\bigl(\frac{V_\alpha(t)}{1+t}\bigr)^2 = V_\alpha(t)^2 = h_-(t)$ and $\ta_4^{\mathrm{bot}} \to A_{\min}(c_s)$.
+\end{itemize}
+By the intermediate value theorem, $\ta_4^{\mathrm{bot}}(b, \beta(b; c_s))$ sweeps all of $(A_{\min}(c_s), A_{\max}(c_s))$, so $\Phi_{\mathrm{bot}}(\Omega_{\mathrm{bot}}) = \mathcal{U}$. To prove global injectivity, suppose $\Phi_{\mathrm{bot}}(b_1, \beta_1) = \Phi_{\mathrm{bot}}(b_2, \beta_2) = (c_s, \ta_4)$. Applying~\eqref{eq:bot_line} of $(b_1, \beta_1)$ to $h_{\mathrm{bot},2}$ and conversely gives $\ta_6^{\mathrm{bot},2} \ge \ta_6^{\mathrm{bot},1}$ and $\ta_6^{\mathrm{bot},1} \ge \ta_6^{\mathrm{bot},2}$, so $\ta_6^{\mathrm{bot},1} = \ta_6^{\mathrm{bot},2}$, whence uniqueness in Step~1 forces $h_{\mathrm{bot},1} \equiv h_{\mathrm{bot},2}$. Because $W_{b,\beta}$ has no zeros on $(-1, 0]$ (Lemma~\ref{lem:zero_class}(3)), the unique negative-real zero $t = -b$ of $h_{\mathrm{bot}}$ in $(-1, 0)$ recovers $b_1 = b_2$, and strict monotonicity of $\beta \mapsto \sqrt{b}\,w_0(b, \beta)$ recovers $\beta_1 = \beta_2$. Since $\Phi_{\mathrm{bot}} : \Omega_{\mathrm{bot}} \to \mathcal{U}$ is a continuous bijection between open subsets of $\R^2$, Brouwer's Invariance of Domain establishes that $\Phi_{\mathrm{bot}}$ is a homeomorphism.
+
+\medskip
+\noindent\textbf{Step 3 (Top-arc openness and global injectivity).}
+For every $(\xi, q) \in \Omega_{\mathrm{top}} = \{(\xi, q) : 0 < q < 1,\; -2\sqrt{q} < \xi < 1+q\}$, the quadratic $P(t) = t^2 + \xi t + q$ has both roots strictly inside $\D$: if $|\xi| < 2\sqrt{q}$ the roots are complex conjugates of modulus $\sqrt{q} < 1$, while if $2\sqrt{q} \le \xi < 1 + q$ both roots are real and negative with $P(0) = q > 0$, $P(-1) = 1 - \xi + q > 0$, and midpoint $-\xi/2 \in (-1, 0)$. Hence $S_{\xi,q}(\cos\theta) = |P(e^{i\theta})| > 0$ on $[-1, 1]$ and $P^*(t) = qt^2 + \xi t + 1$ has both roots outside $\overline{\D}$. Differentiating~\eqref{eq:top_compat} gives
+\[
+  \partial_a m_0(\xi, q, a) \;=\; \frac{2(1-a)}{\pi\sqrt{1-a^2}\,S_{\xi,q}(a)} \;>\; 0 \qquad (a = \cos\alpha \in (-1, 1)),
+\]
+so by the real-analytic implicit function theorem, $\alpha(\xi, q)$ and $\Phi_{\mathrm{top}}(\xi, q) = (c_s(\xi, q), \ta_4^{\mathrm{top}}(\xi, q))$ are real-analytic on $\Omega_{\mathrm{top}}$.
+
+Moreover, $\Phi_{\mathrm{top}}(\Omega_{\mathrm{top}}) \subset \mathcal{U}$: by~\eqref{eq:W_top_zerofree}, $c_s = -\sqrt{q}\,w_0 > 0$, and $c_s < 1$ because $t h_{\mathrm{top}} \not\equiv t$ (luminal rigidity, Theorem~\ref{thm:parabola_h1}(3)); counting zeros in $\D\setminus(0, 1)$ (where $W_{\xi,q,\alpha}$ is zero-free by Lemma~\ref{lem:zero_class}(4)), $h_{\mathrm{top}} = P P^* W_{\xi,q,\alpha}^2$ has two zeros (counted with multiplicity) in $\D\setminus(0, 1)$, whereas $h_- = V_\alpha^2$ has none and $h_+ = (t+b)(1+bt)(U_b/t)^2$ has only one simple zero at $t = -b$. Uniqueness of $h_-$ and $h_+$ (Theorems~\ref{thm:lower_a4}--\ref{thm:upper_a4}) therefore forces $A_{\min}(c_s) < \ta_4^{\mathrm{top}} < A_{\max}(c_s)$. If $\Phi_{\mathrm{top}}(\xi_1, q_1) = \Phi_{\mathrm{top}}(\xi_2, q_2)$, the same two-sided supporting-line sandwich using~\eqref{eq:top_line} gives $\ta_6^{\mathrm{top},1} = \ta_6^{\mathrm{top},2}$ and hence $h_{\mathrm{top},1} \equiv h_{\mathrm{top},2}$ by Step~1. Since $P^*$ and $W_{\xi,q,\alpha}$ are zero-free in $\D$, the zeros of $h_{\mathrm{top}}$ in $\D$ counted with multiplicity are precisely the two roots of $P(t) = t^2 + \xi t + q$, uniquely recovering $(\xi, q)$. Thus $\Phi_{\mathrm{top}}$ is continuous and injective on $\Omega_{\mathrm{top}}$, so $\Phi_{\mathrm{top}}(\Omega_{\mathrm{top}})$ is open in $\mathcal{U}$ by Brouwer's Invariance of Domain.
+
+\medskip
+\noindent\textbf{Step 4 (Exhaustive five-stratum properness of $\Phi_{\mathrm{top}}$ relative to $\mathcal{U}$).}
+To prove $\Phi_{\mathrm{top}}(\Omega_{\mathrm{top}}) = \mathcal{U}$, it suffices (since $\mathcal{U}$ is connected and $\Phi_{\mathrm{top}}(\Omega_{\mathrm{top}})$ is nonempty and open in $\mathcal{U}$) to show that $\Phi_{\mathrm{top}}(\Omega_{\mathrm{top}})$ is relatively closed in $\mathcal{U}$: equivalently, for any sequence $(\xi_n, q_n) \in \Omega_{\mathrm{top}}$ approaching $\partial\Omega_{\mathrm{top}}$, every convergent subsequence of $\Phi_{\mathrm{top}}(\xi_n, q_n) = (c_{s,n}, \ta_{4,n})$ must converge to a point of $\partial\mathcal{U}$ (i.e.\ $c_{s,n} \to 0$, $c_{s,n} \to 1$, $\ta_{4,n} - A_{\min}(c_{s,n}) \to 0$, or $\ta_{4,n} - A_{\max}(c_{s,n}) \to 0$).
+
+The topological boundary $\partial\Omega_{\mathrm{top}} = \{(\xi, q) : 0 \le q \le 1,\; -2\sqrt{q} \le \xi \le 1+q\} \setminus \Omega_{\mathrm{top}}$ is the disjoint union of five exhaustive strata:
+\begin{align*}
+  \Sigma_1 &= \{(\xi, 0) : 0 \le \xi \le 1\}, &
+  \Sigma_2 &= \{(\xi, 1) : -2 < \xi \le 2\}, &
+  \Sigma_3 &= \{(-2\sqrt{q}, q) : 0 < q < 1\}, \\
+  \Sigma_4 &= \{(1+q, q) : 0 < q < 1\}, &
+  \Sigma_5 &= \{(-2, 1)\}.
+\end{align*}
+For a sequence $(\xi_n, q_n) \in \Omega_{\mathrm{top}}$ approaching one of $\Sigma_1, \dots, \Sigma_5$, write $P_n(t) = t^2 + \xi_n t + q_n$, $S_n(x) = S_{\xi_n,q_n}(x)$, $a_n = \cos\alpha_n$, $d\nu_n(x) = \frac{1-x}{S_n(x)}\,d\rho(x)$, $W_n = W_{\xi_n,q_n,\alpha_n}$, and $h_n = Q_{\xi_n,q_n}W_n^2$. Define the renormalized holomorphic sequence $V_n(t) \equiv -P_n(t)W_n(t)$. On $t = e^{i\theta}$, Lemma~\ref{lem:zero_class}(1) gives $|V_n(e^{i\theta})|^2 = |P_n(e^{i\theta})|^2|W_n(e^{i\theta})|^2 = S_n(\cos\theta)^2|W_n(e^{i\theta})|^2 = |h_n(e^{i\theta})|$, so $\|V_n\|_{H^2(\D)}^2 = \|h_n\|_{H^1(\D)} \le 1$ by Theorem~\ref{thm:parabola_h1}(2). Moreover, the boundary factor $w_n(\theta) \equiv e^{3i\theta/2}S_n(\cos\theta)W_n(e^{i\theta})$ satisfies the unimodular phase identity
 \begin{equation}
-  w_n(\theta) \equiv e^{3i\theta/2}S_n(\cos\theta)W_n(e^{i\theta})
-  \;=\; \frac{e^{i\theta} S_n(\cos\theta)}{P_n(e^{i\theta})}\bigl(-e^{i\theta/2}V_n(e^{i\theta})\bigr).
+  w_n(\theta)
+  \;=\; \phi_n(\theta)\bigl(-e^{i\theta/2}V_n(e^{i\theta})\bigr),
+  \qquad \phi_n(\theta) \equiv \frac{e^{i\theta} S_n(\cos\theta)}{P_n(e^{i\theta})},
+  \qquad |\phi_n(\theta)| = 1.
   \label{eq:unimodular_phase}
 \end{equation}
+We treat each of the five strata in turn:
 \begin{enumerate}
-  \item \emph{Bottom edge $q_n \to 0$ (including $(0, 0)$ and $(1, 0)$):} With $d\nu_n \equiv \frac{1-x}{S_n(x)}\,d\rho(x)$, the median $a_n$ minimizes $\int |x-c|\,d\nu_n$, so $|w_{0,n}| = 2\int |x-a_n|\,d\nu_n \le 2\langle \frac{1-x^2}{S_n(x)} \rangle$. Since $S_{\xi,q}(x)^2 = (\xi + (1+q)x)^2 + (1-q)^2(1-x^2)$, we have $\frac{1-x^2}{S_n(x)} \le \frac{\sqrt{1-x^2}}{1-q_n}$ uniformly for $q_n$ bounded away from $1$, so $|w_{0,n}|$ stays bounded and $c_{s,n} = \sqrt{q_n}|w_{0,n}| \to 0$.
-  \item \emph{Top edge and right corner $q_n \to 1$, $\xi_n \to -2x_0 \in (-2, 2]$:} Pointwise on $[-1, 1]\setminus\{x_0\}$, $S_n(x) \to 2|x - x_0|$. If $|a_n - x_0| \ge 2\eta > 0$ along a subsequence, Fatou's lemma and non-integrability of $\frac{1-x}{2|x-x_0|}\,d\rho$ at $x_0$ force the $d\nu_n$-mass on the side of $a_n$ containing $x_0$ to diverge, whereas on the opposite side $(1-x)/S_n(x)$ remains uniformly bounded on $|x - x_0| \ge 2\eta$ and hence has bounded integral---contradicting the median balance $\int_{-1}^{a_n} d\nu_n = \int_{a_n}^1 d\nu_n$; thus $a_n \to x_0$. On $|x-x_0| \ge \delta$, $\frac{|x-a_n|(1-x)}{S_n(x)} \to \frac{1-x}{2}$ uniformly; Fatou's lemma yields $\liminf |w_{0,n}| \ge \langle 1-x \rangle = 1$, forcing $c_{s,n} = \sqrt{q_n}|w_{0,n}| \to 1$.
-  \item \emph{Left boundary $\xi_n \to -2\sqrt{q_n}$, $q_n \to s^2 \in (0, 1)$:} Here $P_n(t) \to (t-s)^2$ and $S_n(x) \to P_s(x) > 0$ uniformly on $[-1, 1]$, so $a_n \to a = \cos\alpha$, the unique median of $\frac{1-x}{P_s(x)}\,d\rho(x)$ (which satisfies $\langle \frac{(1-x)\sgn(a-x)}{P_s(x)} \rangle = 0$, i.e.\ $V_\alpha(s) = 0$ and $c_s(\alpha) \in (0, 2/\pi)$). Applying the exact partial-fraction identity
+  \item \emph{Stratum $\Sigma_1$ (bottom edge $q_n \to 0$, $\xi_n \to \xi_0 \in [0, 1]$, including corners $(0, 0)$ and $(1, 0)$):} Direct expansion gives
   \begin{equation}
-    \frac{t}{P_t(x)} - \frac{s}{P_s(x)} \;=\; \frac{(t - s)(1 - st)}{P_s(x)\,P_t(x)}
+    S_{\xi,q}(x)^2 \;=\; \bigl(\xi + (1+q)x\bigr)^2 + (1-q)^2(1-x^2) \;\ge\; (1-q)^2(1-x^2)
+    \qquad \forall x \in [-1, 1].
+    \label{eq:S_sq_decomp}
+  \end{equation}
+  Because the median $a_n$ of $d\nu_n$ minimizes $c \mapsto \int_{-1}^1 |x - c|\,d\nu_n(x)$, comparing with $c = -1$ gives
+  \begin{align*}
+    |w_{0,n}|
+    &\;=\; 2\int_{-1}^1 |x - a_n|\,d\nu_n(x)
+    \;\le\; 2\int_{-1}^1 (1+x)\,d\nu_n(x) \\
+    &\;=\; 2\left\langle \frac{1-x^2}{S_n(x)} \right\rangle
+    \;\le\; \frac{2}{1-q_n}\langle \sqrt{1-x^2} \rangle
+    \;=\; \frac{4}{\pi(1-q_n)}.
+  \end{align*}
+  Hence $0 < c_{s,n} = \sqrt{q_n}|w_{0,n}| \le \frac{4\sqrt{q_n}}{\pi(1-q_n)} \to 0$, so $(c_{s,n}, \ta_{4,n})$ approaches the boundary $c_s = 0$ of $\mathcal{U}$.
+
+  \item \emph{Stratum $\Sigma_2$ (top edge and right corner $q_n \to 1$, $\xi_n \to -2x_0 \in (-2, 2]$, so $x_0 \in [-1, 1)$):} By~\eqref{eq:S_sq_decomp}, $S_n(x)^2 \to 4(x - x_0)^2$ uniformly on $[-1, 1]$, hence $S_n(x) \to 2|x - x_0|$ uniformly. We first claim $a_n \to x_0$. Suppose instead that $|a_n - x_0| \ge 2\eta > 0$ along a subsequence; say $a_n \ge x_0 + 2\eta$ (the case $a_n \le x_0 - 2\eta$ is symmetric when $x_0 > -1$ and impossible when $x_0 = -1$). For all sufficiently large $n$ and all $x \in [a_n, 1]$, we have $|x - x_0| \ge 2\eta$ and therefore $S_n(x) \ge 2\eta$, yielding the uniform upper bound $\int_{a_n}^1 d\nu_n(x) \le \frac{1}{2\eta}\langle 1 - x \rangle = \frac{1}{2\eta}$. On the complementary interval $[-1, a_n]$, which contains $[-1, x_0 + \eta]$, Fatou's lemma gives
+  \[
+    \liminf_{n\to\infty}\int_{-1}^{a_n} d\nu_n(x)
+    \;\ge\; \int_{-1}^{x_0+\eta} \frac{1-x}{2|x - x_0|}\,d\rho(x) \;=\; +\infty,
+  \]
+  because $1 - x_0 > 0$ and $(|x - x_0|\sqrt{1-x^2})^{-1}$ is non-integrable at $x_0 \in [-1, 1)$ (behaving as $|x - x_0|^{-1}$ for $x_0 \in (-1, 1)$ and $(1+x)^{-3/2}$ for $x_0 = -1$). This contradicts the median balance $\int_{-1}^{a_n} d\nu_n = \int_{a_n}^1 d\nu_n$; hence $a_n \to x_0$. Next, for any $\delta > 0$, on $E_\delta \equiv [-1, 1]\setminus(x_0 - \delta, x_0 + \delta)$ both $|x - a_n| \to |x - x_0| \ge \delta$ and $S_n(x) \to 2|x - x_0|$ converge uniformly, so
+  \[
+    \liminf_{n\to\infty} |w_{0,n}|
+    \;\ge\; \lim_{n\to\infty} 2\int_{E_\delta} \frac{|x - a_n|(1-x)}{S_n(x)}\,d\rho(x)
+    \;=\; \int_{E_\delta} (1 - x)\,d\rho(x).
+  \]
+  Letting $\delta \downarrow 0$ yields $\liminf_{n\to\infty} |w_{0,n}| \ge \langle 1 - x \rangle = 1$. Since $q_n \to 1$ and $c_{s,n} = \sqrt{q_n}|w_{0,n}| \le 1$, we obtain $c_{s,n} \to 1$, approaching the boundary $c_s = 1$ of $\mathcal{U}$.
+
+  \item \emph{Stratum $\Sigma_3$ (open left parabolic arc $\xi_n \to -2s$, $q_n \to s^2$ with $s \in (0, 1)$):} Here $P_n(t) \to (t - s)^2$ and $S_n(x) \to |e^{i\theta} - s|^2 = P_s(x) \ge (1-s)^2 > 0$ uniformly on $[-1, 1]$. Uniform convergence of the strictly positive densities $(1-x)/S_n(x) \to (1-x)/P_s(x)$ forces convergence of the unique medians: $a_n \to a = \cos\alpha \in (-1, 1)$, where $a$ is the unique median of $d\nu_s(x) \equiv \frac{1-x}{P_s(x)}\,d\rho(x)$, obeying
+  \[
+    \left\langle \frac{(1-x)\sgn(a - x)}{P_s(x)} \right\rangle = 0
+    \quad\Longleftrightarrow\quad
+    V_\alpha(s) = 0
+  \]
+  by~\eqref{eq:V_closed} (placing $c_s(\alpha) \in (0, 2/\pi)$). Since $S_n(x)$ is bounded uniformly away from $0$ on $[-1, 1]$, dominated convergence in~\eqref{eq:W_top_zerofree} implies that $W_n(t)$ converges uniformly on compact subsets of $\D$ to
+  \[
+    W_\infty(t)
+    \;=\; -\frac{2(1+t)}{P_t(a)}\left\langle \frac{|x-a|(1-x)}{P_s(x)P_t(x)} \right\rangle
+    \;=\; \frac{1+t}{t}\left\langle \frac{(1-x)\sgn(a-x)}{P_s(x)P_t(x)} \right\rangle
+  \]
+  (reversing Lemma~\ref{lem:zero_class}(4) via $\langle \frac{(1-x)\sgn(a-x)}{P_s(x)} \rangle = 0$). Applying the exact partial-fraction identity
+  \begin{equation}
+    \frac{(t - s)(1 - st)}{P_s(x)\,P_t(x)} \;=\; \frac{t}{P_t(x)} - \frac{s}{P_s(x)}
     \label{eq:kernel_pf_id}
   \end{equation}
-  against $(1-x)\sgn(a-x)$ and using the compatibility condition $\langle \frac{(1-x)\sgn(a-x)}{P_s(x)} \rangle = 0$ eliminates the $s/P_s(x)$ term identically, giving
-  \begin{align*}
+  against $(1-x)\sgn(a-x)$ eliminates the $s/P_s(x)$ term identically by $V_\alpha(s) = 0$, giving
+  \[
     (t-s)(1-st)\,W_\infty(t)
-    &= (1+t)\left\langle \frac{(t-s)(1-st)(1-x)\sgn(a-x)}{t\,P_s(x)P_t(x)} \right\rangle \\
-    &= (1+t)\left\langle \frac{(1-x)\sgn(a-x)}{P_t(x)} \right\rangle = V_\alpha(t).
-  \end{align*}
-  Hence $W_n(t) \to W_\infty(t) = \frac{V_\alpha(t)}{(t-s)(1-st)}$ uniformly on compacts of $\D$, $V_n(t) \to \frac{s-t}{1-st}V_\alpha(t)$, and $h_n(t) \to V_\alpha(t)^2 = h_-$ ($\ta_4 \to A_{\min}(c_s)$).
-  \item \emph{Right boundary $\xi_n \to 1 + q_n$, $q_n \to b \in (0, 1)$:} Here $P_n(t) \to (1+t)(t+b)$ and $S_n(x) \to \sqrt{2(1+x)}\sqrt{D_b(x)}$. By the same median-balance argument as in stratum~2, non-integrability of $(1-x)/\sqrt{1+x}\,d\rho$ at $x = -1$ forces $a_n \to -1$. With $g_n(x) \equiv \frac{(1-x)\sgn(a_n-x)}{S_n(x)}$ satisfying $\langle g_n \rangle = 0$, $\frac{1+t^2}{P_t(x)} - 1 = \frac{2tx}{P_t(x)}$ gives $(1+t)W_n(t) = 2\langle \frac{(1+x)g_n(x)}{P_t(x)} \rangle$. Dominated convergence yields $(1+t)W_n(t) \to -U_b(t)/t$ and $h_n \to h_+$ ($\ta_4 \to A_{\max}(c_s)$).
-  \item \emph{Corner $(\xi_n, q_n) \to (-2, 1)$:} Here $P_n(t) \to (1-t)^2$, $S_n(x) \to 2(1-x)$ on $[-1, 1)$, and $\phi_n(\theta) \equiv \frac{e^{i\theta}S_n(\cos\theta)}{P_n(e^{i\theta})} \to -1$ pointwise on $(0, \pi)$. Passing to a subsequence with $\alpha_n \to \alpha_\infty \in [0, \pi]$ and a weak $H^2(\D)$ limit $V_n \rightharpoonup V_\infty$: for every $\psi \in L^2(\T)$, $\overline{\phi_n}\psi \to -\psi$ strongly in $L^2(\T)$ by dominated convergence, so $\phi_n V_n \rightharpoonup -V_\infty$ weakly in $L^2(\T)$, and~\eqref{eq:unimodular_phase} yields $\RePart((1-e^{i\theta})V_\infty(e^{i\theta})) = (1-\cos\theta)\sgn(\cos\alpha_\infty - \cos\theta)$ a.e.\ on $(0, \pi)$. Because $(1-t)V_\infty \in H^2(\D)$ is uniquely determined by its boundary real part up to a pure-imaginary constant, and real symmetry forces $V_\infty(0) \in \R$, we obtain $V_\infty \equiv V_{\alpha_\infty}$. Moreover, on $x \in (0, 1)$, $V_n(x) = -P_n(x)W_n(x) > 0$ (since $P_n(x) \to (1-x)^2 > 0$ and $W_n(x) < 0$), so $V_{\alpha_\infty}(x) \ge 0$ on $(0, 1)$, forcing $V_{\alpha_\infty}(1) = 1 - \frac{2\alpha_\infty}{\pi} \ge 0$, i.e.\ $\alpha_\infty \in [0, \pi/2]$ and $c_s(\alpha_\infty) \in [2/\pi, 1]$. Thus $h_n \to V_{\alpha_\infty}^2 = h_-$, hitting the left boundary $\ta_4 = A_{\min}(c_s)$ or $c_s = 1$.
-\end{enumerate}
-Hence $\Phi_{\mathrm{top}}(\Omega_{\mathrm{top}})$ is open and relatively closed in the connected set $\mathcal{U}$, so $\Phi_{\mathrm{top}}$ is a homeomorphism onto $\mathcal{U}$. Setting $\delta \equiv \frac{\xi}{1+q} \in (-1, 1)$ gives $\partial_q(S_{\xi,q}(x)^2/q) = (1 - q^{-2})[(x+\delta)^2 + 1 - x^2] < 0$ on $(-1, 1)$, so differentiating $c_s(\delta, q) = 2\min_{a}\langle |x-a|(1-x)\sqrt{q}/S_{\xi,q}(x) \rangle$ in $q$ at fixed $\delta$ yields $\partial_q c_s(\delta, q) > 0$; the real-analytic implicit function theorem therefore provides a regular real-analytic parametrization $\delta \mapsto (\delta, q(\delta; c_s))$ of each fixed-$c_s$ top arc.
+    \;=\; (1+t)\left\langle \frac{(1-x)\sgn(a-x)}{P_t(x)} \right\rangle
+    \;=\; V_\alpha(t).
+  \]
+  Therefore $W_n(t) \to \frac{V_\alpha(t)}{(t-s)(1-st)}$, $V_n(t) = -P_n(t)W_n(t) \to \frac{s-t}{1-st}V_\alpha(t)$, and $h_n(t) = Q_n(t)W_n(t)^2 \to V_\alpha(t)^2 = h_-(t)$ uniformly on compacts of $\D$, so $(c_{s,n}, \ta_{4,n}) \to (c_s(\alpha), A_{\min}(c_s(\alpha))) \in \partial\mathcal{U}$.
 
-Finally, to prove corner slope convergence~\eqref{eq:top_corner_slope_limit} along any fixed-$c_s$ sequence $(\xi_n, q_n) \to \partial\Omega_{\mathrm{top}}$ approaching $h_- = V_\alpha^2$: differentiating $V_n(t) = -P_n(t)W_n(t) = -(q_n + \xi_n t + t^2)(w_{0,n} + w_{1,n}t + \dots)$ at $t = 0$ gives $V_n(0) = -q_n w_{0,n} = \sqrt{q_n}\,c_s > 0$ and $V_n'(0) = -(\xi_n w_{0,n} + q_n w_{1,n})$, hence the exact identity
+  \item \emph{Stratum $\Sigma_4$ (open right line segment $\xi_n \to 1 + b$, $q_n \to b$ with $b \in (0, 1)$):} Here $P_n(t) \to (1 + t)(t + b)$ and $S_n(x)^2 \to 2(1+x)D_b(x)$ uniformly on $[-1, 1]$, where $D_b(x) \ge (1-b)^2 > 0$. Because the limiting density $\frac{1-x}{\sqrt{2(1+x)}\sqrt{D_b(x)}}\,d\rho(x)$ behaves as $(1+x)^{-1}\,dx$ near $x = -1$ and is therefore non-integrable at $x = -1$, the same median-balance argument as in Stratum~$\Sigma_2$ forces $a_n \to -1$. To pass to the limit in $W_n$, set $g_n(x) \equiv \frac{(1-x)\sgn(a_n - x)}{S_n(x)}$ (which satisfies $\langle g_n \rangle = 0$ by~\eqref{eq:top_compat}). From $\frac{1+t^2}{P_t(x)} - 1 = \frac{2tx}{P_t(x)}$ and $\langle g_n \rangle = 0$ we obtain $(1+t^2)\langle g_n/P_t \rangle = 2t\langle x g_n/P_t \rangle$; adding $2t\langle g_n/P_t \rangle$ to both sides yields $(1+t)^2\langle g_n/P_t \rangle = 2t\langle (1+x)g_n/P_t \rangle$, and dividing by $t$ gives the exact identity
+  \begin{equation}
+    (1 + t)\,W_n(t) \;=\; 2\left\langle \frac{(1+x)\,g_n(x)}{P_t(x)} \right\rangle.
+    \label{eq:stratum4_id}
+  \end{equation}
+  Because the limiting polynomial $(t+1)(t+b)$ has two distinct real roots $-1 < -b < 0$, for all sufficiently large $n$ the real polynomial $P_n(t) = (t + b_{1,n})(t + b_{2,n})$ likewise has two real roots with $b_{1,n} \in (\frac{1+b}{2}, 1)$ and $b_{2,n} \in (\frac{b}{2}, \frac{1+b}{2})$. Using $D_{b_{1,n}}(x) \ge 2b_{1,n}(1+x) \ge (1+b)(1+x)$ and $D_{b_{2,n}}(x) \ge (1 - b_{2,n})^2 \ge \frac{(1-b)^2}{4}$ gives the uniform lower bound
+  \begin{equation}
+    S_n(x) \;=\; \sqrt{D_{b_{1,n}}(x)\,D_{b_{2,n}}(x)} \;\ge\; \frac{1-b}{2}\sqrt{1+b}\,\sqrt{1+x}
+    \qquad \forall x \in [-1, 1].
+    \label{eq:stratum4_lower}
+  \end{equation}
+  Hence, on every compact subset $|t| \le r < 1$ of $\D$ (where $|P_t(x)| \ge (1-r)^2$), the integrand of~\eqref{eq:stratum4_id} admits the uniform integrable majorant
+  \[
+    \left|\frac{2(1+x)\,g_n(x)}{P_t(x)}\right|
+    \;=\; \frac{2(1-x^2)}{S_n(x)\,|P_t(x)|}
+    \;\le\; \frac{4(1-x)\sqrt{1+x}}{(1-b)\sqrt{1+b}\,(1-r)^2}.
+  \]
+  Since $a_n \to -1$ implies $\sgn(a_n - x) \to -1$ on $(-1, 1)$ and $S_n(x) \to \sqrt{2(1+x)}\sqrt{D_b(x)}$, dominated convergence yields
+  \[
+    (1+t)\,W_n(t) \;\longrightarrow\; -\left\langle \frac{(1-x)\sqrt{2(1+x)}}{\sqrt{D_b(x)}\,P_t(x)} \right\rangle \;=\; -\frac{U_b(t)}{t}
+  \]
+  uniformly on compacts of $\D$. Consequently $h_n(t) = P_n(t)P_n^*(t)W_n(t)^2 \to (t+b)(1+bt)(U_b(t)/t)^2 = h_+(t)$, so $(c_{s,n}, \ta_{4,n}) \to (c_s(b), A_{\max}(c_s(b))) \in \partial\mathcal{U}$.
+
+  \item \emph{Stratum $\Sigma_5$ (left-top corner $(\xi_n, q_n) \to (-2, 1)$):} Here $P_n(t) \to (1 - t)^2$, so for every $\theta \in (0, \pi)$ we have $P_n(e^{i\theta}) \to (1 - e^{i\theta})^2 = -2e^{i\theta}(1 - \cos\theta)$ and $S_n(\cos\theta) = |P_n(e^{i\theta})| \to 2(1 - \cos\theta) > 0$, whence $\phi_n(\theta) = \frac{e^{i\theta}S_n(\cos\theta)}{P_n(e^{i\theta})} \to -1$ pointwise on $(0, \pi)$. Since $\|V_n\|_{H^2} \le 1$ and $\alpha_n \in (0, \pi)$, pass to a subsequence along which $\alpha_n \to \alpha_\infty \in [0, \pi]$ and $V_n \rightharpoonup V_\infty$ weakly in $H^2(\D)$ (which implies $V_n \to V_\infty$ uniformly on compact subsets of $\D$ and $V_n(e^{i\theta}) \rightharpoonup V_\infty(e^{i\theta})$ weakly in $L^2(\T)$). For every $\psi \in L^2(\T)$, $|\overline{\phi_n}\psi| = |\psi|$ and $\overline{\phi_n}\psi \to -\psi$ a.e.\ on $\T$, so $\overline{\phi_n}\psi \to -\psi$ strongly in $L^2(\T)$ by dominated convergence; therefore $\langle \phi_n V_n, \psi \rangle_{L^2(\T)} = \langle V_n, \overline{\phi_n}\psi \rangle_{L^2(\T)} \to \langle V_\infty, -\psi \rangle_{L^2(\T)}$, proving $\phi_n V_n \rightharpoonup -V_\infty$ weakly in $L^2(\T)$.
+
+  Now apply~\eqref{eq:unimodular_phase} directly: using $1 - e^{i\theta} = -2i\sin(\theta/2)\,e^{i\theta/2}$ gives $(1 - e^{i\theta})\phi_n(\theta)V_n(e^{i\theta}) = 2i\sin(\theta/2)\,w_n(\theta)$, and taking real parts yields
+  \[
+    \RePart\bigl((1 - e^{i\theta})\phi_n(\theta)V_n(e^{i\theta})\bigr)
+    \;=\; -2\sin(\theta/2)\,\ImPart w_n(\theta)
+    \;=\; -(1 - \cos\theta)\,\sgn(\cos\alpha_n - \cos\theta)
+  \]
+  a.e.\ on $(0, \pi)$. As $n \to \infty$, the left-hand side converges weakly in $L^2(\T)$ to $-\RePart((1 - e^{i\theta})V_\infty(e^{i\theta}))$, while the right-hand side converges in $L^2(\T)$ to $-(1 - \cos\theta)\sgn(\cos\alpha_\infty - \cos\theta)$. Cancelling the minus sign yields $\RePart((1 - e^{i\theta})V_\infty(e^{i\theta})) = (1 - \cos\theta)\sgn(\cos\alpha_\infty - \cos\theta)$ a.e.\ on $(0, \pi)$. Because $(1-t)V_\infty$ and $(1-t)V_{\alpha_\infty}$ both lie in $H^2(\D)$ with identical boundary real parts, they differ by an imaginary constant $iC$, and real symmetry forces $C = 0$; hence $V_\infty \equiv V_{\alpha_\infty}$. Furthermore, for every $x \in (0, 1)$, $W_n(x) < 0$ by~\eqref{eq:W_top_zerofree} while $P_n(x) = x^2 + \xi_n x + q_n > (x - \sqrt{q_n})^2 \ge 0$, so $V_n(x) = -P_n(x)W_n(x) > 0$. Passing to the pointwise limit gives $V_{\alpha_\infty}(x) \ge 0$ on $(0, 1)$, hence $V_{\alpha_\infty}(1) = 1 - \frac{2\alpha_\infty}{\pi} \ge 0$, forcing $\alpha_\infty \in [0, \pi/2]$ and $c_s(\alpha_\infty) \in [2/\pi, 1]$. Finally, because $P_n(t) \to (1-t)^2$ and $P_n^*(t) \to (1-t)^2$ uniformly without vanishing on compact subsets of $\D$, we have
+  \[
+    h_n(t) \;=\; \frac{P_n^*(t)}{P_n(t)}\,V_n(t)^2 \;\longrightarrow\; V_{\alpha_\infty}(t)^2 \;=\; h_-(t)
+  \]
+  uniformly on compacts of $\D$, so $(c_{s,n}, \ta_{4,n}) \to (c_s(\alpha_\infty), A_{\min}(c_s(\alpha_\infty))) \in \partial\mathcal{U}$ (hitting the left boundary $\ta_4 = A_{\min}(c_s)$ for $\alpha_\infty \in (0, \pi/2]$, or $(1, 0)$ for $\alpha_\infty = 0$).
+\end{enumerate}
+Since all five boundary strata map into $\partial\mathcal{U}$, $\Phi_{\mathrm{top}}(\Omega_{\mathrm{top}})$ is both open and relatively closed in the connected open set $\mathcal{U}$, proving that $\Phi_{\mathrm{top}} : \Omega_{\mathrm{top}} \to \mathcal{U}$ is a homeomorphism.
+
+\medskip
+\noindent\textbf{Step 5 (Real-analytic fixed-$c_s$ parametrization and corner slope convergence).}
+Introduce the coordinate $\delta \equiv \frac{\xi}{1+q} \in (-1, 1)$ on $\Omega_{\mathrm{top}}$, for which
+\[
+  \frac{S_{\xi,q}(x)^2}{q} \;=\; \left(q + \frac{1}{q} + 2\right)\bigl((x + \delta)^2 + (1 - x^2)\bigr) - 4(1 - x^2),
+\]
+so $\partial_q\bigl(S_{\xi,q}(x)^2/q\bigr) = (1 - q^{-2})\bigl((x + \delta)^2 + 1 - x^2\bigr) < 0$ strictly on $(-1, 1)$ for every $q \in (0, 1)$. Differentiating $c_s(\delta, q) = 2\min_{a\in(-1,1)}\langle |x - a|(1 - x)\sqrt{q}/S_{\xi,q}(x) \rangle$ in $q$ at fixed $\delta$ (by the envelope theorem, since the median $a(\delta, q)$ is unique and smooth) therefore gives $\partial_q c_s(\delta, q) > 0$. By the real-analytic implicit function theorem, each level set $c_s(\delta, q) = c_s$ is a regular real-analytic curve $\delta \mapsto (\delta, q(\delta; c_s))$.
+
+Finally, to prove corner slope convergence~\eqref{eq:top_corner_slope_limit} along any fixed-$c_s$ sequence $(\xi_n, q_n) \to \partial\Omega_{\mathrm{top}}$ approaching $h_- = V_\alpha^2$, differentiate $V_n(t) = -P_n(t)W_n(t) = -(q_n + \xi_n t + t^2)(w_{0,n} + w_{1,n}t + \dots)$ at $t = 0$: this yields $V_n(0) = -q_n w_{0,n} = \sqrt{q_n}\,c_s > 0$ and $V_n'(0) = -(\xi_n w_{0,n} + q_n w_{1,n})$, hence the exact algebraic identity
 \begin{equation}
   \frac{w_{1,n}}{w_{0,n}} \;=\; -\frac{\xi_n}{q_n} + \frac{V_n'(0)}{V_n(0)}.
   \label{eq:slope_ratio_id}
 \end{equation}
-For $0 < c_s < 2/\pi$ (stratum~3), $q_n \to s^2$, $\xi_n \to -2s$, $\alpha_n \to \alpha$, and $V_n(t) \to \frac{s-t}{1-st}V_\alpha(t)$ uniformly on compacts, giving $\frac{V_n'(0)}{V_n(0)} \to s - s^{-1} + \frac{v_1(\alpha)}{c_s}$ and $\frac{w_{1,n}}{w_{0,n}} \to \frac{2}{s} + s - s^{-1} + \frac{v_1(\alpha)}{c_s} = s + s^{-1} + \frac{v_1(\alpha)}{c_s}$. For $2/\pi \le c_s < 1$ (stratum~5), any subsequential weak $H^2(\D)$ limit $V_{\alpha_\infty}$ satisfies $V_{\alpha_\infty}(0) = \lim V_n(0) = \lim \sqrt{q_n}\,c_s = c_s$ (since point evaluation and derivatives at $t = 0$ are continuous linear functionals on $H^2(\D)$); strict monotonicity of $c_s(\alpha)$ on $[0, \pi/2]$ fixes $\alpha_\infty = \alpha$ uniquely, so the \emph{entire} sequence obeys $\alpha_n \to \alpha$, $V_n(0) \to c_s$, and $V_n'(0) \to v_1(\alpha)$. Substituting into~\eqref{eq:slope_ratio_id} yields $\frac{w_{1,n}}{w_{0,n}} \to 2 + \frac{v_1(\alpha)}{c_s}$, establishing~\eqref{eq:top_corner_slope_limit}.
+For $0 < c_s < 2/\pi$, Step~4 shows the sequence must approach Stratum~$\Sigma_3$ at the unique root $s = s(\alpha) \in (0, 1)$ of $V_\alpha$, so $q_n \to s^2$, $\xi_n \to -2s$, $\alpha_n \to \alpha$, and $V_n(t) \to \frac{s-t}{1-st}V_\alpha(t)$ uniformly on compacts of $\D$. Computing $\frac{V_\infty'(0)}{V_\infty(0)} = s - s^{-1} + \frac{v_1(\alpha)}{c_s}$ and substituting into~\eqref{eq:slope_ratio_id} yields $\frac{w_{1,n}}{w_{0,n}} \to \frac{2}{s} + s - s^{-1} + \frac{v_1(\alpha)}{c_s} = s + s^{-1} + \frac{v_1(\alpha)}{c_s}$. For $2/\pi \le c_s < 1$, the sequence must approach Stratum~$\Sigma_5$ ($(\xi_n, q_n) \to (-2, 1)$): every subsequential weak $H^2(\D)$ limit $V_{\alpha_\infty}$ satisfies $V_{\alpha_\infty}(0) = \lim V_n(0) = \lim\sqrt{q_n}\,c_s = c_s$ (because point evaluation and derivatives at $t = 0$ are continuous linear functionals on $H^2(\D)$); strict monotonicity of $c_s(\alpha)$ on $[0, \pi/2]$ fixes $\alpha_\infty = \alpha$ uniquely, so the \emph{entire} sequence obeys $\alpha_n \to \alpha$, $V_n(0) \to c_s$, and $V_n'(0) \to v_1(\alpha)$. Substituting into~\eqref{eq:slope_ratio_id} gives $\frac{w_{1,n}}{w_{0,n}} \to 2 + \frac{v_1(\alpha)}{c_s}$, establishing~\eqref{eq:top_corner_slope_limit}.
 \end{proof}
 
 \begin{proposition}[Degenerate Endpoint Bodies $\mathcal{K}_2(0)$ and $\mathcal{K}_2(1)$]
@@ -833,7 +1067,7 @@ Both endpoints are attained by squares of \emph{single-valued} dispersions in $\
   \frac{1}{4 w_0}\Bigl[\delta\ta_6 - (2a + \varrho_1)\delta\ta_4 + (\varrho_1^2 + 2a\varrho_1 - \varrho_2)\delta(c_s^2)\Bigr] \;\ge\; 0,
   \qquad a = \cos\beta,\; \varrho_1 = \frac{w_1}{w_0},\; \varrho_2 = \frac{w_2}{w_0}.
 \]
-At $b = 0, \beta = \pi/3$ ($a = \frac{1}{2}$), Fourier sine integration gives $w_0 = \frac{2}{\pi}$, $w_1 = -\frac{2}{\pi}$ ($\varrho_1 = -1$), and $w_2 = 0$ ($\varrho_2 = 0$, since $\int_0^\beta \sin(\theta/2)\sin(3\theta)\,d\theta = \frac{1}{5}\sin\frac{5\beta}{2} - \frac{1}{7}\sin\frac{7\beta}{2}$ equals $\frac{6}{35}$ at $\beta = \pi/3$, half its value $\frac{12}{35}$ at $\beta = \pi$). Thus $2a + \varrho_1 = 0$ and $\varrho_1^2 + 2a\varrho_1 - \varrho_2 = 0$ identically. At $t = 1$, $W_{0,\pi/3}(1) = 0$ with $W'_{0,\pi/3}(1) = -\frac{1}{2}$ (Lemma~\ref{lem:bdy_regularity}(3)), cancelled by $N_{\pi/3}$; hence $\ta_6 \ge -\frac{8}{\pi^2}$ globally across all $c_s \in [0, 1]$. For the closed form, $\omega_3(k) = \frac{2}{\pi}\frac{1-k^2}{k}\arctan(k^3)$ is holomorphic and even on $|k| < 1$ with $\omega_3(0) = 0$; on $k = e^{i\phi}$ ($\phi = \theta/2 \in (0, \pi/2)$), $\frac{1-e^{2i\phi}}{e^{i\phi}} = -2i\sin\phi$ and $\RePart\arctan(e^{3i\phi}) = \frac{\pi}{4}\sgn(\cos(3\phi)) = \frac{\pi}{4}\sgn(\cos\theta - \frac{1}{2})$ (since $\cos(3\phi) > 0$ on $(0, \pi/6)$ and $< 0$ on $(\pi/6, \pi/2)$), giving $\ImPart\omega_3(e^{i\theta/2}) = \sin(\theta/2)\sgn(\frac{1}{2} - \cos\theta)$, which matches the boundary imaginary datum of $t W_{0,\pi/3}(t)$ identically on $\T$ and hence $t W_{0,\pi/3}(t) \equiv \omega_3(\sqrt{t})$ on $\D$ by uniqueness of the Schwarz integral. (Theorem~\ref{thm:all_order_lower} below generalizes this exact lower floor to every even Taylor order $n \ge 2$ via a unified all-order supporting functional.)
+At $b = 0, \beta = \pi/3$ ($a = \frac{1}{2}$), Fourier sine integration gives $w_0 = \frac{2}{\pi}$, $w_1 = -\frac{2}{\pi}$ ($\varrho_1 = -1$), and $w_2 = 0$ ($\varrho_2 = 0$, since $\int_0^\beta \sin(\theta/2)\sin(3\theta)\,d\theta = \frac{1}{5}\sin\frac{5\beta}{2} - \frac{1}{7}\sin\frac{7\beta}{2}$ equals $\frac{6}{35}$ at $\beta = \pi/3$, half its value $\frac{12}{35}$ at $\beta = \pi$). Thus $2a + \varrho_1 = 0$ and $\varrho_1^2 + 2a\varrho_1 - \varrho_2 = 0$ identically. At $t = 1$, $W_{0,\pi/3}(1) = 0$ with $W'_{0,\pi/3}(1) = -\frac{1}{2}$ (Lemma~\ref{lem:bdy_regularity}(3)), cancelled by $N_{\pi/3}$; hence $\ta_6 \ge -\frac{8}{\pi^2}$ globally across all $c_s \in [0, 1]$. For the closed form, $\omega_3(k) = \frac{2}{\pi}\frac{1-k^2}{k}\arctan(k^3)$ is holomorphic and even on $|k| < 1$ with $\omega_3(0) = 0$; on $k = e^{i\phi}$ ($\phi = \theta/2 \in (0, \pi/2)$), $\frac{1-e^{2i\phi}}{e^{i\phi}} = -2i\sin\phi$ and $\RePart\arctan(e^{3i\phi}) = \frac{\pi}{4}\sgn(\cos(3\phi)) = \frac{\pi}{4}\sgn(\cos\theta - \frac{1}{2})$ (since $\cos(3\phi) > 0$ on $(0, \pi/6)$ and $< 0$ on $(\pi/6, \pi/2)$), giving $\ImPart\omega_3(e^{i\theta/2}) = \sin(\theta/2)\sgn(\frac{1}{2} - \cos\theta)$, which matches the boundary imaginary datum of $t W_{0,\pi/3}(t)$ identically on $\T$ and hence $t W_{0,\pi/3}(t) \equiv \omega_3(\sqrt{t})$ on $\D$ by uniqueness of the Schwarz integral. (Thus the universal lower floor $\ta_6 \ge -\frac{8}{\pi^2}$ is already the $n = 3$ instance of Theorem~\ref{thm:all_order_lower}, while the calculation above additionally exhibits it as a supporting hyperplane of the 3D $(\ta_2, \ta_4, \ta_6)$ body.)
 
 (2)~Define the upper envelope $B(y) \equiv \sup\{\ta_6 : f \in \Fom^{(0)}(\sqrt{y})\} = \ta_6^{\max}(\sqrt{y})$ on $y = c_s^2 \in [0, 1]$. Because $\Fom(0)$ is convex and $f \mapsto (c_s^2, \ta_6)$ is linear, $B$ is concave on $[0, 1]$. By Theorem~\ref{thm:a6_envelopes}(1), on the low-speed corner interval $c_s \in [0, c_{\mathrm{top}}^{\mathrm{crit}}]$ we have $B(c_s^2) = F(c_s) \equiv v_1(\alpha)^2 + 2 c_s(\alpha) v_2(\alpha)$, with derivative
 \[
@@ -887,88 +1121,6 @@ $0.9500$ & $-0.4875$ & $\mathbf{-0.302929}$ & $-0.25124$ ($V_\alpha^2$) & $+0.12
   \caption{\textbf{(a)} Analytical 2D $(\ta_4, \ta_6)$ convex bodies at $c_s \in \{0.10, 0.50, 2/\pi, 0.90\}$ bounded by $h_{\mathrm{bot}}$ and $h_{\mathrm{top}}$ meeting at corners $h_-, h_+$, with $U(1)$ superfluid ($\square$) and Drude--Lorentz ($\triangle$) points at $c_s=0.5$. \textbf{(b)} Sharp two-phase 1D envelopes $\ta_6^{\min/\max}(c_s)$ versus~\cite{CMM2026} Eq.~(2.73), showing both transitions $c_{\mathrm{top}}^{\mathrm{crit}} \approx 0.2443$, $c_{\mathrm{bot}}^{\mathrm{crit}} \approx 0.9214$ and the global maximum $\ta_6^* \approx +0.8050$.}
   \label{fig:lens_a6}
 \end{figure}
-
-\subsection{All-Order Universal Gapless Lower Bound}
-\label{sec:all_order_lower}
-
-The identical universal lower floor $-8/\pi^2$ obtained at quartic order ($f_2 = t V_{\pi/2}^2$, Theorem~\ref{thm:lower_a4}) and sextic order ($f_3 = t^2 W_{0,\pi/3}^2$, Theorem~\ref{thm:a6_universal}(1)) is in fact a universal all-order phenomenon across every even Taylor coefficient of $\Fom(0)$, proved directly by our meromorphic supporting-functional method.
-
-\begin{theorem}[All-Order Universal Gapless Lower Bound]
-\label{thm:all_order_lower}
-For every gapless squared dispersion $f(t) = \sum_{j=1}^\infty \ta_{2j} t^j \in \Fom(0)$ (at any sound speed $c_s \in [0, 1]$) and every integer $n \ge 2$,
-\begin{equation}
-  \ta_{2n} \;\ge\; -\frac{8}{\pi^2} \;\approx\; -0.81056947.
-  \label{eq:all_order_lower}
-\end{equation}
-Equality holds uniquely in $\Fom(0)$ if and only if $f \equiv f_n \in \mathcal{S}(0)$, where
-\begin{equation}
-  \omega_n(k) \;\equiv\; \frac{2}{\pi}\,\frac{1 - k^2}{k}\arctan(k^n) \;\in\; \Fsingle,
-  \qquad
-  f_n(t) \;\equiv\; \omega_n(\sqrt{t})^2 \;=\; \frac{4}{\pi^2}(1 - t)^2 t^{n-1} A_n(t)^2,
-  \label{eq:all_order_extremizer}
-\end{equation}
-with the real-symmetric holomorphic factor
-\begin{equation}
-  A_n(t) \;\equiv\; \frac{\arctan(t^{n/2})}{t^{n/2}}
-  \;=\; \sum_{j=0}^\infty \frac{(-1)^j}{2j+1}\,t^{nj}
-  \;=\; \int_0^1 \frac{du}{1 + u^2 t^n},
-  \qquad t \in \D.
-  \label{eq:An_def}
-\end{equation}
-In particular, allowing square-root branch points inside $\D$ does not relax the universal single-valued lower bound on $\ta_{2n}$ at any order $n \ge 2$.
-\end{theorem}
-
-\begin{proof}
-Fix any integer $n \ge 2$. Since $|u^2 t^n| < 1$ for $(t, u) \in \D \times [0, 1]$, the series and integral representations~\eqref{eq:An_def} define a single-valued, real-symmetric holomorphic function $A_n$ on $\D$ (regardless of the parity of $n$). Thus $\omega_n(k) = \frac{2}{\pi}(1 - k^2) k^{n-1} A_n(k^2)$ is holomorphic on $|k| < 1$ with $\omega_n(0) = 0$ (since $n \ge 2$) and real on $(-1, 1)$, so $f_n(x) = \omega_n(\sqrt{x})^2 \ge 0$ on $(0, 1)$. On $k = e^{i\theta/2}$ with $\theta \in (0, \pi)$ and $\cos(n\theta/2) \neq 0$, write $B(\theta) \equiv \arctan(e^{in\theta/2}) = \frac{1}{2i}\log\frac{1 + i e^{in\theta/2}}{1 - i e^{in\theta/2}}$; since $\RePart\frac{1+iz}{1-iz} = \frac{1-|z|^2}{|1-iz|^2} > 0$ on $\D$ and $\frac{1+ie^{i\phi}}{1-ie^{i\phi}} = i\frac{\cos\phi}{1+\sin\phi}$ on $\T$, taking radial limits gives $\RePart B(\theta) = \frac{\pi}{4}\sgn(\cos(n\theta/2))$ and logarithmic singularities at the $n$ points $\cos(n\theta/2) = 0$. Consequently,
-\begin{equation}
-  w_n(\theta) \;\equiv\; \omega_n(e^{i\theta/2})
-  \;=\; -\frac{4i}{\pi}\sin(\theta/2)\,B(\theta),
-  \qquad
-  \ImPart w_n(\theta) \;=\; -\sin(\theta/2)\,\sgn\!\bigl(\cos(n\theta/2)\bigr),
-  \label{eq:wn_bdy}
-\end{equation}
-so $|\ImPart w_n(\theta)| = \sin(\theta/2)$ away from finitely many logarithmic points, placing $\omega_n \in H^p(\D)$ ($p < \infty$) and $f_n = \omega_n^2 \in \mathcal{S}(0) \subset \Fom(0)$ by Lemma~\ref{lem:subharmonic}. Because $A_n(t) = 1 + O(t^n)$ and $2n - 1 \ge n + 1 > n$ for $n \ge 2$, expanding~\eqref{eq:all_order_extremizer} gives
-\[
-  f_n(t) \;=\; \frac{4}{\pi^2}(1 - 2t + t^2) t^{n-1}\bigl(1 + O(t^n)\bigr)
-  \;=\; \frac{4}{\pi^2}\,t^{n-1} - \frac{8}{\pi^2}\,t^n + \frac{4}{\pi^2}\,t^{n+1} + O(t^{2n-1}),
-\]
-so $\ta_{2n}(f_n) = -\frac{8}{\pi^2}$.
-
-Next, for every $z \in \D$, $\RePart\frac{1}{1+z} = \frac{1 + \RePart z}{1 + 2\RePart z + |z|^2} > \frac{1}{2}$. Applying this pointwise to $z = u^2 t^n$ inside~\eqref{eq:An_def} yields $\RePart A_n(t) > \frac{1}{2}$ throughout $\D$, hence $1/A_n \in H^\infty(\D)$ with $\|1/A_n\|_{H^\infty(\D)} \le 2$. For an arbitrary $f \in \Fom(0)$, define the meromorphic supporting functional
-\begin{equation}
-  \mathcal{L}_n(t) \;\equiv\; -\frac{1 + t^n}{t^n A_n(t)}\bigl(f(t) - f_n(t)\bigr).
-  \label{eq:Ln_dual}
-\end{equation}
-Its only possible pole in $\D$ is at $t = 0$ of order at most $n - 1$ (since $f(0) = f_n(0) = 0$). Because $(1 + t^n)/A_n(t) = 1 + \frac{4}{3}t^n + O(t^{2n}) = 1 + O(t^n)$, the origin constant term is exactly
-\begin{equation}
-  \operatorname{CT}_0(\mathcal{L}_n) \;=\; -\bigl(\ta_{2n}(f) - \ta_{2n}(f_n)\bigr)
-  \;=\; -\left(\ta_{2n}(f) + \frac{8}{\pi^2}\right).
-  \label{eq:Ln_CT0}
-\end{equation}
-On $t = e^{i\theta}$ ($\theta \in (0, \pi)$, $\cos(n\theta/2) \neq 0$), substituting $A_n(e^{i\theta}) = e^{-in\theta/2}B(\theta)$ and $1/B(\theta) = -\frac{4i}{\pi}\sin(\theta/2)/w_n(\theta)$ from~\eqref{eq:wn_bdy} gives
-\[
-  \mathcal{L}_n(e^{i\theta})
-  \;=\; -2\cos(n\theta/2)\,\frac{f(e^{i\theta}) - f_n(e^{i\theta})}{B(\theta)}
-  \;=\; \frac{8i}{\pi}\sin(\theta/2)\cos(n\theta/2)\,\frac{f(e^{i\theta}) - w_n(\theta)^2}{w_n(\theta)},
-\]
-and therefore
-\begin{equation}
-  \RePart\mathcal{L}_n(e^{i\theta})
-  \;=\; -\frac{8}{\pi}\sin(\theta/2)\cos(n\theta/2)\,\ImPart\!\left(\frac{f(e^{i\theta}) - w_n(\theta)^2}{w_n(\theta)}\right)
-  \;\le\; 0
-  \label{eq:Ln_bdy_sign}
-\end{equation}
-a.e.\ on $(0, \pi)$: by~\eqref{eq:wn_bdy} and Lemma~\ref{lem:tangent} (with $d(e^{i\theta}) = 2\sin^2(\theta/2) = 2(\ImPart w_n)^2$), $\ImPart\bigl((f - w_n^2)/w_n\bigr)$ has the same sign as $\cos(n\theta/2)$ (namely $\ge 0$ when $\cos(n\theta/2) > 0$ so $\ImPart w_n < 0$, and $\le 0$ when $\cos(n\theta/2) < 0$ so $\ImPart w_n > 0$). Applying Lemma~\ref{lem:bdy_regularity}(4) (with pole order $m = n$, $\nu = 0$, $R_s = 0$, and $1/A_n \in H^\infty(\D)$) yields
-\[
-  -\left(\ta_{2n}(f) + \frac{8}{\pi^2}\right)
-  \;=\; \operatorname{CT}_0(\mathcal{L}_n)
-  \;=\; \frac{1}{\pi}\int_0^\pi \RePart\mathcal{L}_n(e^{i\theta})\,d\theta
-  \;\le\; 0,
-\]
-proving~\eqref{eq:all_order_lower}. If $\ta_{2n}(f) = -\frac{8}{\pi^2}$, then $\RePart\mathcal{L}_n(e^{i\theta}) = 0$ a.e.\ on $(0, \pi)$; since $\sin(\theta/2)\cos(n\theta/2) \neq 0$ away from finitely many points, Lemma~\ref{lem:tangent} forces $f(e^{i\theta}) = w_n(\theta)^2 = f_n(e^{i\theta})$ a.e.\ on $(0, \pi)$ and hence on $\T$ by real symmetry, so $f \equiv f_n$ on $\D$ by the $H^1(\D)$ Poisson representation.
-\end{proof}
-
-Notice that $f_2 = t V_{\pi/2}^2$ recovers the global quartic minimizer of Theorem~\ref{thm:lower_a4} ($c_s = 2/\pi$) and $f_3 = t^2 W_{0,\pi/3}^2$ recovers the universal sextic minimizer of Theorem~\ref{thm:a6_universal}(1) ($c_s = 0$), while for every $n \ge 3$ the unique minimizer $f_n$ has $c_s = 0$ and vanishing lower coefficients $\ta_2 = \dots = \ta_{2n-4} = 0$, $\ta_{2n-2} = \frac{4}{\pi^2}$. (At $n = 1$, $\omega_1(k) = \frac{2}{\pi} - U_0(k^2)$ is no longer gapless and instead coincides with the gapped lower-slope extremizer at $\mu = 2/\pi$ in Section~\ref{sec:gapped}.)
 
 % ==============================================================================
 \section{Sharp Bounds for Gapped Squared Dispersion Relations}
@@ -1131,35 +1283,28 @@ At quartic order $\ta_4$, the gapped coefficient body $\{(\mu^2, c_g^2, \ta_4) :
   \operatorname{CT}_0(\mathcal{L}_+^{\mathrm{gap},4})
   \;=\; \frac{1}{u_0}\left[\delta\ta_4 - \frac{u_1}{u_0}\delta(c_g^2) - \left(1 + \frac{u_2}{u_0} - \frac{u_1^2}{u_0^2}\right)\delta(\mu^2)\right] \;\le\; 0,
 \]
-proving the supporting plane with unique attainment at $f_+^{\mathrm{gap},4}$; evaluating the same zero-free dual at $\xi = q = 0$ ($U_{0,0} = U_0/t$, $1 + \frac{9}{35} - \frac{4}{25} = \frac{192}{175}$) proves~\eqref{eq:gapped_global_plane}. For global coverage of $\mathcal{U}_{\mathrm{gap}}$ by $\Phi_{\mathrm{gap}} : \Omega_{\mathrm{top}} \to \mathcal{U}_{\mathrm{gap}}$: continuity is immediate from the positive integral $U_{\xi,q}$, image inclusion $\Phi_{\mathrm{gap}}(\Omega_{\mathrm{top}}) \subset \mathcal{U}_{\mathrm{gap}}$ follows from uniqueness in Theorem~\ref{thm:gapped_cg2}, and injectivity follows from unique attainment of the supporting plane together with recovery of $P(t) = t^2 + \xi t + q$ from the interior zeros of $f_+^{\mathrm{gap},4}$ (as $U_{\xi,q}$ is zero-free in $\D$). Hence $\Phi_{\mathrm{gap}}(\Omega_{\mathrm{top}})$ is open in $\mathcal{U}_{\mathrm{gap}}$ by Brouwer's Invariance of Domain. Properness relative to $\mathcal{U}_{\mathrm{gap}}$ holds across all five boundary strata of $\partial\Omega_{\mathrm{top}}$:
+proving the supporting plane with unique attainment at $f_+^{\mathrm{gap},4}$; evaluating the same zero-free dual at $\xi = q = 0$ ($U_{0,0} = U_0/t$, $1 + \frac{9}{35} - \frac{4}{25} = \frac{192}{175}$) proves~\eqref{eq:gapped_global_plane}. For global coverage of $\mathcal{U}_{\mathrm{gap}}$ by $\Phi_{\mathrm{gap}} : \Omega_{\mathrm{top}} \to \mathcal{U}_{\mathrm{gap}}$: continuity is immediate from the positive integral $U_{\xi,q}$, image inclusion $\Phi_{\mathrm{gap}}(\Omega_{\mathrm{top}}) \subset \mathcal{U}_{\mathrm{gap}}$ follows from uniqueness in Theorem~\ref{thm:gapped_cg2}, and injectivity follows from unique attainment of the supporting plane together with recovery of $P(t) = t^2 + \xi t + q$ from the interior zeros of $f_+^{\mathrm{gap},4}$ (as $U_{\xi,q}$ is zero-free in $\D$). Hence $\Phi_{\mathrm{gap}}(\Omega_{\mathrm{top}})$ is open in $\mathcal{U}_{\mathrm{gap}}$ by Brouwer's Invariance of Domain. Properness relative to $\mathcal{U}_{\mathrm{gap}}$ holds across the same five disjoint boundary strata $\Sigma_1, \dots, \Sigma_5$ of $\partial\Omega_{\mathrm{top}}$ as in Theorem~\ref{thm:2d_lens}:
 \begin{itemize}
-  \item $q_n \to 0$: $\frac{(1-x)\sqrt{2(1+x)}}{S_n(x)} \le \frac{\sqrt{2(1-x)}}{1-q_n}$ keeps $u_{0,n}$ bounded, so $\mu_n = \sqrt{q_n}\,u_{0,n} \to 0$.
-  \item $q_n \to 1$, $\xi_n \to -2x_0 \in (-2, 2]$: $S_n(x) \to 2|x-x_0|$ yields a non-integrable singularity, so Fatou's lemma gives $u_{0,n} \to \infty$ and $\mu_n \to \infty$.
-  \item $\xi_n \to 1 + q_n$, $q_n \to b \in (0, 1)$: $P_n(t) \to (1+t)(t+b)$, $(1+t)U_n \to G_b$ by dominated convergence, hitting $f_+^{\mathrm{gap}}$ ($c_g^2 = C_g^{\max}(\mu)$).
-  \item $\xi_n \to -2\sqrt{q_n}$, $q_n \to s^2 \in (0, 1)$: here $P_n(t) \to (t-s)^2$ and $S_n(x) \to P_s(x) > 0$ uniformly on $[-1, 1]$, so $U_n(t) \to U_\infty(t) = \langle \frac{(1-x)\sqrt{2(1+x)}}{P_s(x)P_t(x)} \rangle$. Applying the exact kernel identity~\eqref{eq:kernel_pf_id}, $\frac{s}{P_s(x)} - \frac{t}{P_t(x)} = \frac{(s-t)(1-st)}{P_s(x)P_t(x)}$, against $(1-x)\sqrt{2(1+x)}$ yields immediately
+  \item \emph{Stratum $\Sigma_1$ ($q_n \to 0$, $\xi_n \to \xi_0 \in [0, 1]$):} By~\eqref{eq:S_sq_decomp}, $S_n(x) \ge (1 - q_n)\sqrt{1-x^2}$, so $\frac{(1-x)\sqrt{2(1+x)}}{S_n(x)} \le \frac{\sqrt{2(1-x)}}{1-q_n}$; hence $u_{0,n} \le \frac{\langle \sqrt{2(1-x)}\rangle}{1-q_n} = \frac{4}{\pi(1-q_n)}$ stays bounded and $\mu_n = \sqrt{q_n}\,u_{0,n} \to 0$, approaching $\partial\mathcal{U}_{\mathrm{gap}}$.
+  \item \emph{Stratum $\Sigma_2$ ($q_n \to 1$, $\xi_n \to -2x_0 \in (-2, 2]$, $x_0 \in [-1, 1)$):} Here $S_n(x) \to 2|x - x_0|$ uniformly, and $\frac{(1-x)\sqrt{2(1+x)}}{2|x-x_0|}\,d\rho(x)$ is non-integrable at $x_0 \in (-1, 1)$ (like $|x-x_0|^{-1}$) and at $x_0 = -1$ (like $(1+x)^{-1}$, since $\sqrt{1+x}/\sqrt{1-x^2} = (1-x)^{-1/2}$ is finite at $-1$); Fatou's lemma gives $u_{0,n} \to +\infty$, hence $\mu_n = \sqrt{q_n}\,u_{0,n} \to +\infty$.
+  \item \emph{Stratum $\Sigma_4$ ($\xi_n \to 1 + b$, $q_n \to b \in (0, 1)$):} Here $P_n(t) \to (1 + t)(t + b)$ and $S_n(x) \to \sqrt{2(1+x)}\sqrt{D_b(x)}$ with the same root-factorization lower bound~\eqref{eq:stratum4_lower} on $S_n(x)$ for large $n$. Thus the integrand of $U_n(t) = \langle \frac{(1-x)\sqrt{2(1+x)}}{S_n(x)\,P_t(x)} \rangle$ satisfies $\frac{(1-x)\sqrt{2(1+x)}}{S_n(x)} \le \frac{2\sqrt{2}(1-x)}{(1-b)\sqrt{1+b}}$ uniformly on $[-1, 1]$, so dominated convergence gives $U_n(t) \to \langle \frac{1-x}{\sqrt{D_b(x)}P_t(x)} \rangle = \frac{G_b(t)}{1+t}$ uniformly on compacts of $\D$; hence $f_n = Q_n U_n^2 \to (t+b)(1+bt)G_b^2 = f_+^{\mathrm{gap}}$ ($c_g^2 \to C_g^{\max}(\mu)$).
+  \item \emph{Stratum $\Sigma_3$ ($\xi_n \to -2s$, $q_n \to s^2$ with $s \in (0, 1)$):} Here $P_n(t) \to (t - s)^2$ and $S_n(x) \to P_s(x) \ge (1-s)^2 > 0$ uniformly on $[-1, 1]$, so $U_n(t) \to U_\infty(t) = \langle \frac{(1-x)\sqrt{2(1+x)}}{P_s(x)P_t(x)} \rangle$ uniformly on compacts of $\D$. Applying the exact partial-fraction identity~\eqref{eq:kernel_pf_id}, $\frac{s}{P_s(x)} - \frac{t}{P_t(x)} = \frac{(s-t)(1-st)}{P_s(x)P_t(x)}$, against $(1-x)\sqrt{2(1+x)}$ yields immediately
   \begin{equation}
     (s - t)(1 - st)\,U_\infty(t) \;=\; U_0(s) - U_0(t) \;=\; \mu - U_0(t),
     \label{eq:gapped_edge_kernel}
   \end{equation}
-  where $\mu = s U_\infty(0) = U_0(s) \in (0, 2/\pi)$. Since $Q_n(t) \to (t-s)^2(1-st)^2$, we obtain $f_n(t) = Q_n(t)U_n(t)^2 \to (\mu - U_0(t))^2 = f_-^{\mathrm{gap}}(t)$ ($c_g^2 = -\frac{16}{3\pi}\mu$).
-  \item $(\xi_n, q_n) \to (-2, 1)$: let $d\nu_n \equiv \frac{(1-x)\sqrt{2(1+x)}}{S_n(x)}\,d\rho(x)$ of total mass $u_{0,n} = \mu_n/\sqrt{q_n}$. For any sequence whose image $\Phi_{\mathrm{gap}}(\xi_n, q_n)$ remains in a compact subset of $\mathcal{U}_{\mathrm{gap}}$, $(u_{0,n})$ is bounded; passing to a Banach--Alaoglu weak-$*$ convergent subsequence $d\nu_n \rightharpoonup d\nu_\infty$ with $u_{0,n} \to \mu$, uniform convergence $S_n(x) \to 2(1-x)$ on $[-1, 1-\epsilon]$ for every $\epsilon > 0$ identifies the density on $[-1, 1)$ as $\frac{\sqrt{2(1+x)}}{2}\,d\rho(x)$ (total mass $2/\pi$), so $d\nu_\infty = \frac{\sqrt{2(1+x)}}{2}\,d\rho(x) + (\mu - \frac{2}{\pi})\delta_1$. In $(1-t)^2 U_n(t) = u_{0,n} - 2t\int_{-1}^1 \frac{1-x}{P_t(x)}\,d\nu_n(x)$, the factor $1 - x$ annihilates the atom at $x = 1$, giving $(1-t)^2 U_n(t) \to \mu - U_0(t)$ and $f_n \to (\mu - U_0)^2 = f_-^{\mathrm{gap}}$ (with endpoint quartic value $\ta_4 = \frac{64}{9\pi^2} + \frac{32}{15\pi}\mu$), contradicting compactness in $\mathcal{U}_{\mathrm{gap}}$.
+  where $\mu = s U_\infty(0) = U_0(s) \in (0, 2/\pi)$. Since $Q_n(t) \to (t-s)^2(1-st)^2$, we obtain $f_n(t) = Q_n(t)U_n(t)^2 \to (\mu - U_0(t))^2 = f_-^{\mathrm{gap}}(t)$ ($c_g^2 \to -\frac{16}{3\pi}\mu$).
+  \item \emph{Stratum $\Sigma_5$ ($(\xi_n, q_n) \to (-2, 1)$):} Set $d\nu_n(x) \equiv S_n(x)^{-1}(1-x)\sqrt{2(1+x)}\,d\rho(x)$ on $[-1, 1]$, a positive Borel measure of total mass $u_{0,n} = \mu_n/\sqrt{q_n}$. Suppose for contradiction that $\Phi_{\mathrm{gap}}(\xi_n, q_n)$ stays in a compact subset of $\mathcal{U}_{\mathrm{gap}}$; then $(u_{0,n})$ is bounded, so by Banach--Alaoglu we may pass to a weak-$*$ convergent subsequence $d\nu_n \rightharpoonup d\nu_\infty$ with $u_{0,n} \to \mu > 0$. On $[-1, 1 - \epsilon]$ for every $\epsilon > 0$, $S_n(x) \to 2(1-x)$ uniformly, identifying the restriction of $d\nu_\infty$ to $[-1, 1)$ as $\frac{1}{2}\sqrt{2(1+x)}\,d\rho(x)$ (whose total mass is $\frac{1}{\pi}\int_0^\pi \cos(\theta/2)\,d\theta = \frac{2}{\pi}$). Thus $d\nu_\infty = \frac{1}{2}\sqrt{2(1+x)}\,d\rho(x) + (\mu - \frac{2}{\pi})\delta_1$ (forcing $\mu \ge 2/\pi$). Multiplying $U_n(t) = \int_{-1}^1 P_t(x)^{-1}\,d\nu_n(x)$ by $(1-t)^2$ and applying $\frac{(1-t)^2}{P_t(x)} = 1 - \frac{2t(1-x)}{P_t(x)}$ yields
+  \[
+    (1 - t)^2 U_n(t) \;=\; u_{0,n} - 2t\int_{-1}^1 \frac{1-x}{P_t(x)}\,d\nu_n(x).
+  \]
+  Because $x \mapsto \frac{1-x}{P_t(x)}$ is continuous on $[-1, 1]$ and vanishes at $x = 1$, it annihilates the point mass at $x = 1$, giving $(1-t)^2 U_n(t) \to \mu - t\langle \frac{(1-x)\sqrt{2(1+x)}}{P_t(x)}\rangle = \mu - U_0(t)$ uniformly on compacts of $\D$. Since $P_n(t) \to (1-t)^2$ and $P_n^*(t) \to (1-t)^2$ without vanishing on $\D$, we conclude $f_n(t) = \frac{P_n^*(t)}{P_n(t)}(P_n(t)U_n(t))^2 \to (\mu - U_0(t))^2 = f_-^{\mathrm{gap}}(t)$ ($c_g^2 \to -\frac{16}{3\pi}\mu$, with endpoint quartic value $\ta_4 = \frac{64}{9\pi^2} + \frac{32}{15\pi}\mu$), contradicting compactness in $\mathcal{U}_{\mathrm{gap}}$.
 \end{itemize}
 Thus $\Phi_{\mathrm{gap}}(\Omega_{\mathrm{top}}) = \mathcal{U}_{\mathrm{gap}}$ is a homeomorphism.
 
 (2)~For fixed $\mu > 0$ and $b \in (b_\mu, 1)$, $\alpha = \alpha(b, \mu)$ from~\eqref{eq:gapped_lower_compat} gives $f_-^{\mathrm{gap},4}(x) = (x+b)(1+bx)\widetilde{V}_{b,\alpha}(x)^2 \ge 0$ on $(0, 1)$, while on $\T$, $w_-(\theta) = \sqrt{D_b(\cos\theta)}\,e^{i\theta/2}\widetilde{V}_{b,\alpha}(e^{i\theta})$ satisfies $\ImPart w_-(\theta) = \sin(\theta/2)\sgn(\cos\alpha - \cos\theta)$ by~\eqref{eq:schwarz_real}; thus $f_-^{\mathrm{gap},4} \in \Fom(\mu)$ by Lemma~\ref{lem:subharmonic}. Set $\mathcal{L}_-^{\mathrm{gap},4}(t) \equiv (1-t)\bigl(\cos\alpha - \frac{t+t^{-1}}{2}\bigr)\frac{f(t) - f_-^{\mathrm{gap},4}(t)}{t\widetilde{V}_{b,\alpha}(t)}$. On $\T$, Lemma~\ref{lem:tangent} gives $\RePart\mathcal{L}_-^{\mathrm{gap},4} \le 0$ a.e.\ on $(0, \pi)$. At fixed $(\mu, c_g^2)$, $f - f_-^{\mathrm{gap},4} = \delta\ta_4\,t^2 + O(t^3)$ cancels the $t^{-2}$ pole of $\mathcal{L}_-^{\mathrm{gap},4}$, leaving $\operatorname{CT}_0(\mathcal{L}_-^{\mathrm{gap},4}) = -\frac{\delta\ta_4}{2v_0}$. At any simple interior zero $s \in (0, 1)$ of $\widetilde{V}_{b,\alpha}$, $\frac{R_s}{s} = \frac{(1-s)(\cos\alpha - \frac{s+s^{-1}}{2})f(s)}{s^2 \widetilde{V}_{b,\alpha}'(s)} \ge 0$ (since $s + s^{-1} > 2\cos\alpha$, $f(s) \ge 0$, $\widetilde{V}_{b,\alpha}'(s) < 0$). Lemma~\ref{lem:bdy_regularity}(4) forces $-\frac{\delta\ta_4}{2v_0} + \frac{R_s}{s} \le 0$, proving $\ta_4 \ge \ta_4^{\min}(c_g^2, \mu)$ with unique attainment. As $b \downarrow b_\mu$, $\alpha \downarrow 0$ and $\widetilde{V}_{b,\alpha} \to G_{b_\mu}$ ($c_g^2 \to C_g^{\max}(\mu)$); as $b \uparrow 1^-$, $\alpha \to \pi$ and dominated convergence in $(1+t)\widetilde{V}_{b,\alpha}(t) = v_0 + 2t\langle \frac{(1-x^2)\sgn(\cos\alpha-x)}{\sqrt{D_b(x)}P_t(x)} \rangle$ gives $(1+t)\widetilde{V}_{b,\alpha} \to \mu - U_0$ ($c_g^2 \to -\frac{16}{3\pi}\mu$). Continuity of $b \mapsto c_g^2(b, \alpha(b,\mu))$ together with global injectivity (by unique attainment of $\ta_4^{\min}$ and unique recovery of the single negative-real zero $t = -b$ of $f_-^{\mathrm{gap},4}$, since $\widetilde{V}_{b,\alpha}$ is zero-free on $(-1, 0]$) implies strict monotonicity and bijective coverage of $(-\frac{16}{3\pi}\mu, C_g^{\max}(\mu))$.
 
-(3)~Let $\mu \to 0^+$ with $c_g^2 = 0$ (or $c_g \to 0^+$ at fixed $\eta = \mu/c_g^{3/2} > 0$). For $b \in (0, 1)$, introduce the positive measure $d\nu_b(x) \equiv \frac{1-x}{\sqrt{D_b(x)}}\,d\rho(x)$ on $(-1, 1)$ and write $a = \cos\alpha$. Expanding $\frac{1+t}{P_t(x)} = 1 + (1+2x)t + O(t^2)$ gives
-\[
-  v_0 = \int_{-1}^1 \sgn(a - x)\,d\nu_b(x), \qquad
-  v_1(b, a) = \int_{-1}^1 (1 + 2x)\sgn(a - x)\,d\nu_b(x).
-\]
-Because $(1-x)/\sqrt{D_b(x)}$ is strictly decreasing on $(-1, 1)$, the unique median $a_*(b) \in (-1, 0)$ of $d\nu_b$ minimizes $I_b(c) \equiv \int_{-1}^1 |x - c|\,d\nu_b(x)$ and satisfies $v_1(b, a_*(b)) = -2 I_b(a_*(b)) < 0$, which is continuous on $(0, 1)$. As $b \uparrow 1^-$, median minimality gives $I_b(a_*(b)) \le I_b(-1) = \langle \frac{1-x^2}{\sqrt{D_b(x)}} \rangle$, whose integrand obeys $\frac{1-x^2}{\sqrt{D_b(x)}} \le \frac{(1-x)\sqrt{1+x}}{\sqrt{2b}}$ and therefore converges by dominated convergence to $\langle (1-x)\sqrt{(1+x)/2} \rangle = \frac{4}{3\pi}$; conversely, since $a_*(b) \to -1$, Fatou's lemma yields $\liminf_{b\uparrow 1^-} I_b(a_*(b)) \ge \langle (1-x)\sqrt{(1+x)/2} \rangle = \frac{4}{3\pi}$, proving $v_1(b, a_*(b)) = -2 I_b(a_*(b)) \to -\frac{8}{3\pi} < 0$. Hence for every $\epsilon \in (0, 1)$, $c_\epsilon \equiv -\sup_{b \in [\epsilon, 1)} v_1(b, a_*(b)) > 0$. Moreover, since $v_0 > 0$ implies $a > a_*(b)$ and $2\int_{a_*(b)}^a d\nu_b(x) = v_0$ while $|1 + 2x| \le 3$, we have the \emph{uniform} signed-mass bound
-\begin{equation}
-  \bigl|v_1(b, a) - v_1(b, a_*(b))\bigr| \;=\; 2\left|\int_{a_*(b)}^a (1 + 2x)\,d\nu_b(x)\right| \;\le\; 3v_0
-  \qquad \forall b \in (0, 1).
-  \label{eq:unif_v1_bound}
-\end{equation}
-Suppose $b \ge \epsilon > 0$ along a subsequence: then $v_0 = \mu/\sqrt{b} \le \mu/\sqrt{\epsilon} \to 0^+$, so~\eqref{eq:unif_v1_bound} gives $v_1(b, a) \le -c_\epsilon + 3v_0 \le -c_\epsilon/2$ for small $\mu$, making $c_g^2 = (1+b^2)v_0^2 + 2bv_0 v_1 \le 2v_0^2 - \epsilon c_\epsilon v_0 < 0$, contradicting $c_g^2 \ge 0$. Thus $b \to 0^+$. Once $b \le \frac{1}{2}$, $\int d\nu_b \le \langle \frac{1-x}{1-b} \rangle \le 2$ gives $|v_1| \le 3\int d\nu_b \le 6$ uniformly; hence $c_g^2 = (1+b^2)v_0^2 + 2bv_0 v_1 \ge v_0^2 - 12 b v_0$ forces $v_0 \to 0^+$ as $c_g^2 \to 0, b \to 0^+$, and~\eqref{eq:gapped_lower_compat} forces $\alpha \to \alpha_0$. Near $(0, \alpha_0)$, the moments are $C^\infty$ with $\partial_\alpha v_0|_{(0,\alpha_0)} = -\frac{2}{\pi}(1-\cos\alpha_0) \neq 0$, so the implicit function theorem gives $\alpha - \alpha_0 = O(v_0 + b)$, $v_1 = -\frac{C_0}{2} + O(v_0 + b)$ (in particular $v_1 < 0$ for small $b, v_0$), and $v_2 = O(1)$. At $c_g^2 = 0$, $(1+b^2)v_0^2 + 2bv_0 v_1 = 0$ gives $b = \frac{v_0}{C_0} + O(v_0^2)$, $\mu^2 = b v_0^2 \implies v_0 = C_0^{1/3}\mu^{2/3} + O(\mu^{4/3})$, and~\eqref{eq:gapped_lower_coeffs} yields~\eqref{eq:mu_two_thirds}. For fixed $\eta > 0$, set $v_0 = c_g Y$ ($Y > 0$): since $v_1 \to -\frac{C_0}{2} < 0$, once $c_g$ is small we have $v_1 < 0$ and hence $c_g^2 = (1+b^2)v_0^2 + 2bv_0 v_1 \le (1+b^2)v_0^2$, forcing $Y \ge 1/\sqrt{2}$ (and $b = \eta^2 c_g/Y^2 = O_\eta(c_g)$), while $|v_1| \le 6$ (once $b \le \frac{1}{2}$) in $Y^3 - Y \le (1+b^2)Y^3 - Y = -2\eta^2 v_1 \le 12\eta^2$ bounds $Y = O_\eta(1)$ above. Consequently $v_0 = O_\eta(c_g)$, $v_1 = -\frac{C_0}{2} + O_\eta(c_g)$, and $(1+b^2)Y^3 - Y = C_0\eta^2 + O_\eta(c_g)$. Since $3Y^2 - 1 > 0$ at the unique positive root $Y(\eta) > 1$, the implicit function theorem gives $Y = Y(\eta) + O_\eta(c_g)$. Substituting $v_0 = c_g Y(\eta) + O_\eta(c_g^2)$, $b = \frac{\eta^2 c_g}{Y(\eta)^2} + O_\eta(c_g^2)$, and $v_1 = -\frac{C_0}{2} + O_\eta(c_g)$ into $\ta_4 = 2v_0 v_1 + b v_1^2 + O_\eta(c_g^2)$ and using $C_0\eta^2 = Y(\eta)^3 - Y(\eta)$ yields~\eqref{eq:depressed_cubic}.
+(3)~The asymptotic localization and implicit-function proof of~\eqref{eq:mu_two_thirds}--\eqref{eq:depressed_cubic} is given in Appendix~\ref{app:gapped_asymptotics}.
 \end{proof}
 
 Notice that the $2/3$ exponent in~\eqref{eq:mu_two_thirds} reflects a generic real-axis double-root balance for a cubic truncation $\mu^2 + \ta_4 t^2 + B_3 t^3 = 0$ (whose double positive root gives $\ta_4 = -3(B_3/2)^{2/3}\mu^{2/3}$, matching $-\frac{3}{4}C_0^{4/3}\mu^{2/3}$ upon inserting the $c_s = 0$ endpoint ceiling $B_3 = C_0^2/4$ from Proposition~\ref{prop:cs0_lens}); the content of Theorem~\ref{thm:gapped_a4}(3) is establishing the sharp coefficient, identifying the extremal branch, and rigorously controlling the limiting regime (Figure~\ref{fig:pinch_crossover}). As an envelope property of $\Fom(\mu)$,~\eqref{eq:mu_two_thirds} does not imply non-analyticity of microscopic EFT Wilson coefficients.
@@ -1235,29 +1380,45 @@ Second, our theorems assume a \emph{stationary, non-dissipative, single-branch} 
 \section{Conclusions}
 \label{sec:conclusions}
 
-We have determined sharp Taylor-coefficient bounds for normalized analytic squared dispersion relations $f(t) = \tR^{-2}\omega^2(\tR\sqrt{t}) \in \Fom(\mu)$ (with $\ta_{2n} \equiv \tal_{2n}\tR^{2n-2}$) obeying the necessary dispersion-level microcausality inequality $|\ImPart\omega(k)| \le |\ImPart k|$ when $\omega(k)$ may carry square-root branch points inside $|k| < \tR$. Using low-order self-inversive extremal constructions $t^\ell Q W^2$ ($\ell \in \{0, 1\}$, $\deg P \le 2$), classical Cauchy-transform zero classification via the Joukowski map, and explicit meromorphic Hardy-space support certificates, we obtained: (i)~the sharp gapless quartic envelope $A_{\min/\max}(c_s)$, global line $\ta_4 \le \frac{64}{9\pi^2} - \frac{2}{5}c_s^2$, and strict separation $\Fom(0) \supsetneq \overline{\conv}(\mathcal{S}(0))$; (ii)~the complete joint gapless $(\ta_4, \ta_6)$ coefficient bodies at every $c_s \in [0, 1]$, their exact corner-to-interior transitions, and the sharp universal interval $-\frac{8}{\pi^2} \le \ta_6 \le 0.804952\dots$; (iii)~the all-order universal gapless lower bound $\ta_{2n} \ge -\frac{8}{\pi^2}$ for every integer $n \ge 2$, uniquely attained by $\omega_n(k) = \frac{2}{\pi}\frac{1-k^2}{k}\arctan(k^n) \in \Fsingle$; and (iv)~the sharp gapped kinetic-slope window $-\frac{16}{3\pi}\mu \le c_g^2 \le C_g^{\max}(\mu)$, the global gapped quartic plane $\ta_4 \le \frac{64}{9\pi^2} - \frac{2}{5}c_g^2 + \frac{192}{175}\mu^2$, and the small-$\mu$ depressed-cubic pinch law.
+We have determined sharp Taylor-coefficient bounds for normalized analytic squared dispersion relations $f(t) = \tR^{-2}\omega^2(\tR\sqrt{t}) \in \Fom(\mu)$ (with $\ta_{2n} \equiv \tal_{2n}\tR^{2n-2}$) obeying the necessary dispersion-level microcausality inequality $|\ImPart\omega(k)| \le |\ImPart k|$ when $\omega(k)$ may carry square-root branch points inside $|k| < \tR$. Using meromorphic Hardy-space support certificates, classical Cauchy-transform zero classification via the Joukowski map, and low-order self-inversive extremal constructions $t^\ell Q W^2$ ($\ell \in \{0, 1\}$, $\deg P \le 2$), we obtained: (i)~the all-order universal gapless lower bound $\ta_{2n} \ge -\frac{8}{\pi^2}$ for every integer $n \ge 2$, uniquely attained by $\omega_n(k) = \frac{2}{\pi}\frac{1-k^2}{k}\arctan(k^n) \in \Fsingle$; (ii)~the sharp gapless quartic envelope $A_{\min/\max}(c_s)$, global line $\ta_4 \le \frac{64}{9\pi^2} - \frac{2}{5}c_s^2$, and strict separation $\Fom(0) \supsetneq \overline{\conv}(\mathcal{S}(0))$; (iii)~the complete joint gapless $(\ta_4, \ta_6)$ coefficient bodies at every $c_s \in [0, 1]$, their exact corner-to-interior transitions, and the sharp universal interval $-\frac{8}{\pi^2} \le \ta_6 \le 0.804952\dots$; and (iv)~the sharp gapped kinetic-slope window $-\frac{16}{3\pi}\mu \le c_g^2 \le C_g^{\max}(\mu)$, the global gapped quartic plane $\ta_4 \le \frac{64}{9\pi^2} - \frac{2}{5}c_g^2 + \frac{192}{175}\mu^2$, and the small-$\mu$ depressed-cubic pinch law.
 
 Two structural findings stand out. First, across the entire gapless lower hierarchy ($\ta_{2n} \ge -\frac{8}{\pi^2}$ for all $n \ge 2$ and $A_{\min}(c_s) \equiv 2c_s a_3^{\min}(c_s)$), at both endpoints of the universal $\ta_6$ interval, and on the gapped lower slope ($C_g^{\min}(\mu) = -\frac{16}{3\pi}\mu$), the sharp bounds remain attained within the single-valued subclass $\mathcal{S}(\mu)$, whereas branched roots strictly enlarge the leading upper envelopes and generate additional exposed portions of the interior 2D boundaries (while the double-root locus $\xi = 2\sqrt{q} \in \Omega_{\mathrm{top}}$, where $P(t) = (t+\sqrt{q})^2$ makes $Q_{\xi,q}$ a perfect square, lies inside $\mathcal{S}(0)$ and is crossed by every fixed-$c_s$ top arc, with the analogous locus occurring in the gapped quartic upper family). Second, the gapped upper extremizer exhibits $R_C = 1 < R_T$, demonstrating within the analytic class itself that maximal causal-analytic radii and Taylor convergence radii can separate even at optimality. Two natural open problems remain: establishing a general variational characterization of exposed extremizers and universal upper ceilings $\sup_{\Fom(0)} \ta_{2n}$ at arbitrary coefficient order $n \ge 4$, and determining whether any of the new branched extremizers can be approximated by poles of globally microcausal, unitary local theories satisfying full Green-function positivity~\cite{CLSZ2025,GDN2023}.
 
-\paragraph{Code and verification availability.}
-Supplementary files distributed in the accompanying archive (\code{microcausality-inflation-v4}) provide a standalone Lean~4 (\texttt{v4.36.0}) package (\code{MicrocausalityBound}) checking the elementary ordered-field algebraic identities, self-inversive boundary-modulus identities, conditional scalar dual reductions, and rational benchmark inequalities, together with a zero-dependency Python~3 verification script (\code{verify.py}, including a self-contained rational interval certificate for Theorem~\ref{thm:a6_universal}(2), spot-checks of the all-order extremizer and dual $\mathcal{L}_n$ of Theorem~\ref{thm:all_order_lower}, and a 44-case negative-control test suite), 50-digit \texttt{flint.arb}/\texttt{acb} interval enclosures (\code{certify_arb.py}), and a theorem-to-declaration map (\code{THEOREM_MAP.json}). All complex-analytic, Hardy-space, topological, and asymptotic proofs in Sections~\ref{sec:setup}--\ref{sec:gapped} are classical and are not formalized in Lean.
+\paragraph{Provenance and verification availability.}
+This manuscript, together with its proofs, numerical verifications, and auxiliary Lean~4 scripts, was produced with AI-assisted mathematical research workflows; cited arXiv identifiers were verified against primary records, numerical tables and dual identities are reproduced by the accompanying scripts, and all analytic proofs are presented in full for independent mathematical review. Supplementary files in the accompanying archive (\code{microcausality-inflation-v5}) provide: (i)~a zero-dependency Python~3 verification script (\code{verify.py}) checking numerical tables, dual contour identities, interior admissibility, the exact rational interval certificate for Theorem~\ref{thm:a6_universal}(2), and spot-checks of Theorem~\ref{thm:all_order_lower}; (ii)~50-digit \texttt{flint.arb}/\texttt{acb} interval enclosures (\code{certify_arb.py}); and (iii)~an auxiliary standalone Lean~4 (\texttt{v4.36.0}) package (\code{MicrocausalityBound}) that machine-checks pointwise parabolic inequalities, self-inversive boundary-modulus and Taylor-coefficient identities, residue-sign lemmas, conditional scalar dual-reduction steps, and rational arithmetic benchmark enclosures, indexed in \code{THEOREM_MAP.json}. All complex-analytic, Hardy-space, topological-coverage, and asymptotic theorems in Sections~\ref{sec:setup}--\ref{sec:gapped} and Appendix~\ref{app:benchmarks} are proved classically in this manuscript and are not formalized in Lean.
 
 % ==============================================================================
 \appendix
-\section{Luminal Asymptotics, Benchmark~B, and Certified Constants}
+\section{Luminal Asymptotics, Benchmark~B, Gapped Pinch Proof, and Certified Constants}
 \label{app:benchmarks}
 
 \subsection{Luminal Asymptotics and Closed-Form Benchmark~B}
 
 For $A_{\min}(c_s)$ as $\delta \equiv 1 - c_s \downarrow 0$, inverting $\frac{\alpha^3}{6} - \frac{\alpha^5}{120} + O(\alpha^7) = \frac{\pi}{2}\delta$ gives $\alpha = y + \frac{y^3}{60} + O(y^5)$ ($y = (3\pi\delta)^{1/3}$), yielding $\sin\alpha(1-\cos\alpha) = \frac{3\pi}{2}\delta - \frac{1}{10}(3\pi\delta)^{5/3} + O(\delta^{7/3})$ and~\eqref{eq:Amin_cs1}. For Benchmark~B ($\gamma = \pi/3$, $b = 1/3$, $m_b = 3/4$, $\cot\gamma = 1/\sqrt{3}$), Eq.~\eqref{eq:upper_param} gives $c_s = \frac{8}{9} - \frac{2\sqrt{3}}{3\pi} \approx 0.5213362919$, and~\eqref{eq:Amax_def} simplifies via $\frac{2\sqrt{3}}{3\pi} = \frac{8}{9} - c_s$ to $A_{\max}(c_s) = 4c_s(\frac{8}{9} - c_s) - \frac{2}{3}c_s^2 = c_s(\frac{32}{9} - \frac{14}{3}c_s) \approx 0.5852796791$.
 
+\subsection{Proof of the Gapped Quartic Pinch Law (Theorem~\ref{thm:gapped_a4}(3))}
+\label{app:gapped_asymptotics}
+
+Let $\mu \to 0^+$ with $c_g^2 = 0$ (or $c_g \to 0^+$ at fixed $\eta = \mu/c_g^{3/2} > 0$). For $b \in (0, 1)$, introduce the positive measure $d\nu_b(x) \equiv \frac{1-x}{\sqrt{D_b(x)}}\,d\rho(x)$ on $(-1, 1)$ and write $a = \cos\alpha$. Expanding $\frac{1+t}{P_t(x)} = 1 + (1+2x)t + O(t^2)$ gives
+\[
+  v_0 = \int_{-1}^1 \sgn(a - x)\,d\nu_b(x), \qquad
+  v_1(b, a) = \int_{-1}^1 (1 + 2x)\sgn(a - x)\,d\nu_b(x).
+\]
+Because $(1-x)/\sqrt{D_b(x)}$ is strictly decreasing on $(-1, 1)$, the unique median $a_*(b) \in (-1, 0)$ of $d\nu_b$ minimizes $I_b(c) \equiv \int_{-1}^1 |x - c|\,d\nu_b(x)$ and satisfies $v_1(b, a_*(b)) = -2 I_b(a_*(b)) < 0$, which is continuous on $(0, 1)$. As $b \uparrow 1^-$, median minimality gives $I_b(a_*(b)) \le I_b(-1) = \langle \frac{1-x^2}{\sqrt{D_b(x)}} \rangle$, whose integrand obeys $\frac{1-x^2}{\sqrt{D_b(x)}} \le \frac{(1-x)\sqrt{1+x}}{\sqrt{2b}}$ and therefore converges by dominated convergence to $\langle (1-x)\sqrt{(1+x)/2} \rangle = \frac{4}{3\pi}$; conversely, since $a_*(b) \to -1$, Fatou's lemma yields $\liminf_{b\uparrow 1^-} I_b(a_*(b)) \ge \langle (1-x)\sqrt{(1+x)/2} \rangle = \frac{4}{3\pi}$, proving $v_1(b, a_*(b)) = -2 I_b(a_*(b)) \to -\frac{8}{3\pi} < 0$. Hence for every $\epsilon \in (0, 1)$, $c_\epsilon \equiv -\sup_{b \in [\epsilon, 1)} v_1(b, a_*(b)) > 0$. Moreover, since $v_0 > 0$ implies $a > a_*(b)$ and $2\int_{a_*(b)}^a d\nu_b(x) = v_0$ while $|1 + 2x| \le 3$, we have the \emph{uniform} signed-mass bound
+\begin{equation}
+  \bigl|v_1(b, a) - v_1(b, a_*(b))\bigr| \;=\; 2\left|\int_{a_*(b)}^a (1 + 2x)\,d\nu_b(x)\right| \;\le\; 3v_0
+  \qquad \forall b \in (0, 1).
+  \label{eq:unif_v1_bound}
+\end{equation}
+Suppose $b \ge \epsilon > 0$ along a subsequence: then $v_0 = \mu/\sqrt{b} \le \mu/\sqrt{\epsilon} \to 0^+$, so~\eqref{eq:unif_v1_bound} gives $v_1(b, a) \le -c_\epsilon + 3v_0 \le -c_\epsilon/2$ for small $\mu$, making $c_g^2 = (1+b^2)v_0^2 + 2bv_0 v_1 \le 2v_0^2 - \epsilon c_\epsilon v_0 < 0$, contradicting $c_g^2 \ge 0$. Thus $b \to 0^+$. Once $b \le \frac{1}{2}$, $\int d\nu_b \le \langle \frac{1-x}{1-b} \rangle \le 2$ gives $|v_1| \le 3\int d\nu_b \le 6$ uniformly; hence $c_g^2 = (1+b^2)v_0^2 + 2bv_0 v_1 \ge v_0^2 - 12 b v_0$ forces $v_0 \to 0^+$ as $c_g^2 \to 0, b \to 0^+$, and~\eqref{eq:gapped_lower_compat} forces $\alpha \to \alpha_0$. Near $(0, \alpha_0)$, the moments are $C^\infty$ with $\partial_\alpha v_0|_{(0,\alpha_0)} = -\frac{2}{\pi}(1-\cos\alpha_0) \neq 0$, so the implicit function theorem gives $\alpha - \alpha_0 = O(v_0 + b)$, $v_1 = -\frac{C_0}{2} + O(v_0 + b)$ (in particular $v_1 < 0$ for small $b, v_0$), and $v_2 = O(1)$. At $c_g^2 = 0$, $(1+b^2)v_0^2 + 2bv_0 v_1 = 0$ gives $b = \frac{v_0}{C_0} + O(v_0^2)$, $\mu^2 = b v_0^2 \implies v_0 = C_0^{1/3}\mu^{2/3} + O(\mu^{4/3})$, and~\eqref{eq:gapped_lower_coeffs} yields~\eqref{eq:mu_two_thirds}. For fixed $\eta > 0$, set $v_0 = c_g Y$ ($Y > 0$): since $v_1 \to -\frac{C_0}{2} < 0$, once $c_g$ is small we have $v_1 < 0$ and hence $c_g^2 = (1+b^2)v_0^2 + 2bv_0 v_1 \le (1+b^2)v_0^2$, forcing $Y \ge 1/\sqrt{2}$ (and $b = \eta^2 c_g/Y^2 = O_\eta(c_g)$), while $|v_1| \le 6$ (once $b \le \frac{1}{2}$) in $Y^3 - Y \le (1+b^2)Y^3 - Y = -2\eta^2 v_1 \le 12\eta^2$ bounds $Y = O_\eta(1)$ above. Consequently $v_0 = O_\eta(c_g)$, $v_1 = -\frac{C_0}{2} + O_\eta(c_g)$, and $(1+b^2)Y^3 - Y = C_0\eta^2 + O_\eta(c_g)$. Since $3Y^2 - 1 > 0$ at the unique positive root $Y(\eta) > 1$, the implicit function theorem gives $Y = Y(\eta) + O_\eta(c_g)$. Substituting $v_0 = c_g Y(\eta) + O_\eta(c_g^2)$, $b = \frac{\eta^2 c_g}{Y(\eta)^2} + O_\eta(c_g^2)$, and $v_1 = -\frac{C_0}{2} + O_\eta(c_g)$ into $\ta_4 = 2v_0 v_1 + b v_1^2 + O_\eta(c_g^2)$ and using $C_0\eta^2 = Y(\eta)^3 - Y(\eta)$ yields~\eqref{eq:depressed_cubic}.
+
 \subsection{Summary of Theorem Constants}
 
-Table~\ref{tab:arb_constants} lists the principal numerical constants appearing in Theorems~\ref{thm:lower_a4}--\ref{thm:gapped_a4} to twelve decimal places (computed via 50-digit \texttt{flint.arb}/\texttt{acb} interval arithmetic using native elliptic integrals and intermediate-value-theorem sign checks in the companion archive, where full 22-decimal-place outward-rounded brackets are distributed).
+Table~\ref{tab:arb_constants} lists the principal numerical constants appearing in Theorems~\ref{thm:all_order_lower}--\ref{thm:gapped_a4} to twelve decimal places (computed via 50-digit \texttt{flint.arb}/\texttt{acb} interval arithmetic using native elliptic integrals and intermediate-value-theorem sign checks in the companion archive, where full 22-decimal-place outward-rounded brackets are distributed).
 
 \begin{table}[htbp]
 \centering
-\caption{Principal constants of Theorems~\ref{thm:lower_a4}--\ref{thm:gapped_a4} (12-digit values; full 22-digit outward-rounded \texttt{flint.arb}/\texttt{acb} brackets are distributed in the companion archive).}
+\caption{Principal constants of Theorems~\ref{thm:all_order_lower}--\ref{thm:gapped_a4} (12-digit values; full 22-digit outward-rounded \texttt{flint.arb}/\texttt{acb} brackets are distributed in the companion archive).}
 \label{tab:arb_constants}
 \footnotesize\setlength{\tabcolsep}{6pt}
 \begin{tabular}{@{}llr@{}}
@@ -1277,7 +1438,7 @@ Universal $\ta_6$ maximum $\ta_6^*$ & $v_1^2 + 2 c_{s,6}^* v_2$ & $0.80495241524
 Corner dual margin $\tau_* - x_s$ & $-\frac{1}{2}(1+2\cos\alpha^*+v_1/c_{s,6}^*) - \frac{s+s^{-1}}{2}$ & $0.024083465433$ \\
 Gapped lower slope & $16/(3\pi)$ & $1.697652726314$ \\
 Large-$\mu$ excess prefactor & $64/(\pi e^2)$ & $2.757027750637$ \\
-Depressed-cubic $\mu^{2/3}$ coeff. & $-\frac{3}{4}C_0^{4/3}$ & $-1.374275366100$ \\
+Depressed-cubic $\mu^{2/3}$ coeff. & $-\frac{3}{4}C_0^{4/3}$ & $-1.374275366099$ \\
 Gapped inversion $\mu_{\min}(2)$ & $C_g^{\max}(\mu_{\min}) = 2$ & $1.121574766710$ \\
 \bottomrule
 \end{tabular}

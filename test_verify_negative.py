@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""44-case negative-control perturbation suite for `verify.py` (safe under `python3 -B -O`).
+"""45-case negative-control perturbation suite for `verify.py` (safe under `python3 -B -O`).
 
-Confirms that `verify.py` rejects 44 concrete perturbations—each asserting the
+Confirms that `verify.py` rejects 45 concrete perturbations—each asserting the
 specific expected diagnostic message—covering schema integrity, gapless/gapped
 envelopes, dual contour identities and all archived dual operands (including
 analytic V'(s) at 1e-9 and gapped quartic moments u0..u2, v0), endpoint
 parities, two-sided phase selection and full 2D a6 table reconstruction, exact
 peak stationarity, fixed-cs SOCP coordinate extrema, outward-rounded Arb
-brackets, and JSON <-> Lean sync.
+brackets, JSON <-> Lean sync, and THEOREM_MAP.json <-> AxiomAudit.lean sync.
 """
 from __future__ import annotations
 
@@ -40,7 +40,7 @@ def expect_fail(label: str, expected_substr: str, fn) -> None:
 
 def main() -> int:
     orig = json.loads((ROOT / "certs" / "microcausality_flagship_verified.json").read_text(encoding="utf-8"))
-    print("Running 44 negative-control perturbation tests on verify.py (with specific error checks)...")
+    print("Running 45 negative-control perturbation tests on verify.py (with specific error checks)...")
 
     # 1. Wrong schema string
     d = copy.deepcopy(orig)
@@ -338,7 +338,23 @@ def main() -> int:
     d["exact_gapped_bounds"]["a4_min_benchmark"]["v0"] = 999.0
     expect_fail("44_corrupted_gapped_a4_min_v0", "Gapped a4_min JSON v0 mismatch", lambda: verify.verify_gapped_bounds(d))
 
-    print("\nALL 44/44 NEGATIVE-CONTROL PERTURBATION TESTS REJECTED WITH EXPECTED DIAGNOSTICS!")
+    # 45. Stale/renamed Lean declaration in THEOREM_MAP.json (caught by verify_theorem_map_sync!)
+    def test_theorem_map_desync() -> None:
+        with tempfile.TemporaryDirectory() as td:
+            troot = Path(td)
+            (troot / "lean" / "MicrocausalityBound").mkdir(parents=True)
+            (troot / "lean" / "MicrocausalityBound" / "AxiomAudit.lean").write_text(
+                (ROOT / "lean" / "MicrocausalityBound" / "AxiomAudit.lean").read_text(encoding="utf-8"),
+                encoding="utf-8",
+            )
+            tmap = json.loads((ROOT / "THEOREM_MAP.json").read_text(encoding="utf-8"))
+            tmap["results"][0]["lean_proved_identities"].append("MicrocausalityBound.nonexistent_decl")
+            (troot / "THEOREM_MAP.json").write_text(json.dumps(tmap), encoding="utf-8")
+            verify.verify_theorem_map_sync(troot)
+
+    expect_fail("45_theorem_map_unaudited_lean_decl", "references unaudited Lean decl", test_theorem_map_desync)
+
+    print("\nALL 45/45 NEGATIVE-CONTROL PERTURBATION TESTS REJECTED WITH EXPECTED DIAGNOSTICS!")
     return 0
 
 

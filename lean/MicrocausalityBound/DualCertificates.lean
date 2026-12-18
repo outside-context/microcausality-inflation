@@ -3,14 +3,14 @@ import MicrocausalityBound.ParabolaCore
 /-!
 # MicrocausalityBound.DualCertificates
 
-Compositional dual-certificate optimality theorems, interior-zero residue sign
-theorems, extremizer Taylor-coefficient identities, and exact rational benchmark
-separations proving strict improvement over Creminelli–Mancini–McBlain (`2611.17407`).
+Auxiliary ordered-field algebraic identities, interior-zero residue sign lemmas,
+extremizer Taylor-coefficient expansions, conditional scalar dual-reduction steps,
+and rational arithmetic benchmark enclosures supporting `paper/main.tex`.
 
-Every theorem holds polymorphically over any linearly ordered field `α` (including `ℝ`),
-with explicit, audited complex-analytic boundary interfaces (`UpperDualInterface` and
-`LowerDualResidueInterface`) cleanly separating the machine-checked algebraic/order core
-from the standard Hardy-space radial-limit / Cauchy-residue integration steps.
+Every theorem holds polymorphically over any linearly ordered field `α` (including `ℝ`).
+The complex-analytic Hardy-space, Cauchy-residue, and boundary-limit steps are proved
+classically in `paper/main.tex` and passed into the `*_algebraic_step` helpers via
+explicit scalar interface structures (`UpperDualInterface`, `LowerDualResidueInterface`).
 -/
 
 namespace MicrocausalityBound
@@ -106,21 +106,21 @@ theorem lower_boundary_integrand_nonpos {q w : CPair α} {lam cosTh sinHalf : α
   · have hq := parabola_tangent_ineq_neg_im hwneg hpar
     exact mul_nonpos_of_nonpos_of_nonneg hlle (mul_nonneg h2s hq)
 
-/-! ## 4. Compositional Optimal Bound Theorems (Explicitly Auditing Analytic Interfaces) -/
+/-! ## 4. Conditional Scalar Dual-Reduction Steps -/
 
-/-- Explicit analytic interface for the Upper Bound Dual Certificate:
-records the Hardy-space Cauchy/Poisson sine-coefficient identity
-`D_+'(0) = (A - A_+) / u_1 = I_bdy ≤ 0` derived from `upper_boundary_integrand_nonpos`. -/
+/-- Scalar interface for the upper-bound dual certificate:
+assumes the classically proved Hardy-space Cauchy/Poisson sine-coefficient identity
+`(A - A_plus) / u_1 = I_bdy ≤ 0` with `u_1 > 0`. -/
 structure UpperDualInterface (α : Type) [LinOrdField α] (A A_plus u1 : α) where
   u1_pos : 0 < u1
   boundary_integral : α
   cauchy_extraction : (A - A_plus) / u1 = boundary_integral
   boundary_nonpos : boundary_integral ≤ 0
 
-/-- Algebraic reduction step for the upper dual certificate:
-given the analytic Cauchy-integral interface `UpperDualInterface`
-(`(A - A_plus)/u_1 = I_bdy ≤ 0` with `u_1 > 0`), concludes `A ≤ A_plus`. -/
-theorem optimal_upper_bound_a4 {A A_plus u1 : α}
+/-- Conditional scalar algebraic step for the upper dual certificate:
+given `UpperDualInterface` (`(A - A_plus)/u_1 = I_bdy ≤ 0` with `u_1 > 0`),
+concludes `A ≤ A_plus`. -/
+theorem upper_dual_algebraic_step {A A_plus u1 : α}
     (h : UpperDualInterface α A A_plus u1) : A ≤ A_plus := by
   have hdiv : (A - A_plus) / u1 ≤ 0 := by
     rw [h.cauchy_extraction]; exact h.boundary_nonpos
@@ -153,10 +153,10 @@ structure LowerDualResidueInterface (α : Type) [LinOrdField α] (c A A_minus : 
       (if has_zero then (lam - (s + s⁻¹) / two α) * (((1 - s) * hs) / (s * Vp)) else 0) =
     boundary_integral
 
-/-- Algebraic reduction step for the lower dual residue certificate:
+/-- Conditional scalar algebraic step for the lower dual residue certificate:
 given `LowerDualResidueInterface` (`-(A - A_minus)/(2c) + Res_s = I_bdy ≤ 0` with `c > 0`
 and interior-zero data satisfying `lower_residue_nonneg`), concludes `A_minus ≤ A`. -/
-theorem optimal_lower_bound_a4 {c A A_minus : α}
+theorem lower_dual_residue_algebraic_step {c A A_minus : α}
     (h : LowerDualResidueInterface α c A A_minus) : A_minus ≤ A := by
   have hres_nonneg :
       0 ≤ (if h.has_zero then (h.lam - (h.s + h.s⁻¹) / two α) * (((1 - h.s) * h.hs) / (h.s * h.Vp)) else 0) := by
@@ -366,8 +366,8 @@ theorem benchmark_B_exact_identity (c p : α) (hp2 : p * p = (1 + 1 + 1) / four 
 
 /-- Exact ordered-field enclosure for **Benchmark A** (`A_min(2/π) = -8/π^2`):
 from any certified bracket `lo < π < hi` with `8 * 100 < 82 * lo^2` and `81 * hi^2 < 8 * 100`,
-we prove `-82/100 < -8/π^2 < -81/100` (strictly beating CMM's `-1` by >18%). -/
-theorem benchmark_A_strictly_beats_cmm (pi lo hi n8 n81 n82 n100 : α)
+we prove `-82/100 < -8/π^2 < -81/100`. -/
+theorem benchmark_A_rational_enclosure (pi lo hi n8 n81 n82 n100 : α)
     (hpos_pi : 0 < pi) (hpos_lo : 0 < lo) (hpos_100 : 0 < n100)
     (h82_pos : 0 < n82) (h81_pos : 0 < n81)
     (hlo_pi : lo < pi) (hhi_pi : pi < hi)
@@ -414,8 +414,8 @@ theorem benchmark_A_strictly_beats_cmm (pi lo hi n8 n81 n82 n100 : α)
 
 /-- Exact ordered-field enclosure for **Benchmark C** (`A_max(0^+) = 64 / (9 π^2)`):
 from `lo < π < hi` with `72 * 9 * hi^2 < 64 * 100` and `64 * 100 < 73 * 9 * lo^2`,
-we prove `72/100 < 64/(9 π^2) < 73/100` (strictly beating CMM's `1` by >27%). -/
-theorem benchmark_C_strictly_beats_cmm (pi lo hi n9 n64 n72 n73 n100 : α)
+we prove `72/100 < 64/(9 π^2) < 73/100`. -/
+theorem benchmark_C_rational_enclosure (pi lo hi n9 n64 n72 n73 n100 : α)
     (hpos_pi : 0 < pi) (hpos_lo : 0 < lo) (hpos_9 : 0 < n9) (hpos_100 : 0 < n100)
     (h72_pos : 0 < n72) (h73_pos : 0 < n73)
     (hlo_pi : lo < pi) (hhi_pi : pi < hi)

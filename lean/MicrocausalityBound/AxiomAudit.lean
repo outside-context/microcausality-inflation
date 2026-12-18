@@ -42,40 +42,40 @@ depends strictly on standard Lean 4 foundational axioms `[propext, Classical.cho
 #print axioms MicrocausalityBound.lower_residue_nonneg
 #print axioms MicrocausalityBound.upper_boundary_integrand_nonpos
 #print axioms MicrocausalityBound.lower_boundary_integrand_nonpos
-#print axioms MicrocausalityBound.optimal_upper_bound_a4
-#print axioms MicrocausalityBound.optimal_lower_bound_a4
+#print axioms MicrocausalityBound.upper_dual_algebraic_step
+#print axioms MicrocausalityBound.lower_dual_residue_algebraic_step
 #print axioms MicrocausalityBound.global_min_stationarity_pi_half
 #print axioms MicrocausalityBound.global_min_deriv_factor_identity
 #print axioms MicrocausalityBound.a_min_eq_two_cs_a3_min
 #print axioms MicrocausalityBound.omega_a3_stationarity_pi_third
 #print axioms MicrocausalityBound.physical_model_a4_sanity
 #print axioms MicrocausalityBound.benchmark_B_exact_identity
-#print axioms MicrocausalityBound.benchmark_A_strictly_beats_cmm
-#print axioms MicrocausalityBound.benchmark_C_strictly_beats_cmm
+#print axioms MicrocausalityBound.benchmark_A_rational_enclosure
+#print axioms MicrocausalityBound.benchmark_C_rational_enclosure
 #print axioms MicrocausalityBound.exact_rational_benchmark_certificates
 
--- Gapped dispersion (c_g^2, a_4, depressed-cubic pinch) and gapless 2D (a_4, a_6) lens theorems (23)
+-- Gapped dispersion and gapless 2D (a_4, a_6) algebraic identities & conditional scalar steps (23)
 #print axioms MicrocausalityBound.gapped_lower_prefactor_pos
 #print axioms MicrocausalityBound.gapped_lower_residue_nonpos
-#print axioms MicrocausalityBound.gapped_cg2_min_dual_reduction
+#print axioms MicrocausalityBound.gapped_cg2_min_algebraic_step
 #print axioms MicrocausalityBound.unit_circle_pole_cancellation
-#print axioms MicrocausalityBound.gapped_cg2_max_supporting_line
-#print axioms MicrocausalityBound.gapped_cg2_b0_recovers_cmm
+#print axioms MicrocausalityBound.gapped_cg2_max_line_algebraic_step
+#print axioms MicrocausalityBound.gapped_cg2_b0_cmm_algebraic_step
 #print axioms MicrocausalityBound.quad_blaschke_boundary_modulus
 #print axioms MicrocausalityBound.quad_extremizer_taylor_coeff
-#print axioms MicrocausalityBound.gapped_a4_max_supporting_plane
+#print axioms MicrocausalityBound.gapped_a4_max_plane_algebraic_step
 #print axioms MicrocausalityBound.gapped_a4_min_residue_nonneg
 #print axioms MicrocausalityBound.depressed_cubic_scaling_equivalence
 #print axioms MicrocausalityBound.bottom_arc_multiplier_pos_on_real
 #print axioms MicrocausalityBound.bottom_arc_residue_nonpos
-#print axioms MicrocausalityBound.bottom_arc_supporting_line
-#print axioms MicrocausalityBound.a6_min_horizontal_stationarity
+#print axioms MicrocausalityBound.bottom_arc_line_algebraic_step
+#print axioms MicrocausalityBound.a6_min_horizontal_algebraic_step
 #print axioms MicrocausalityBound.a6_min_cs0_exact_stationarity
-#print axioms MicrocausalityBound.top_arc_supporting_line
+#print axioms MicrocausalityBound.top_arc_line_algebraic_step
 #print axioms MicrocausalityBound.top_arc_corner_slope_reduction
 #print axioms MicrocausalityBound.a6_universal_lower_3d_cancellation
-#print axioms MicrocausalityBound.a6_min_high_cs_corner_reduction
-#print axioms MicrocausalityBound.legendre_cg2_max_strict_lower
+#print axioms MicrocausalityBound.a6_min_high_cs_corner_algebraic_step
+#print axioms MicrocausalityBound.legendre_cg2_max_pos_scaling_step
 #print axioms MicrocausalityBound.right_corner_cs0_negative_a6
 #print axioms MicrocausalityBound.exact_rational_extended_benchmarks
 
@@ -111,38 +111,38 @@ open Lean Elab Command in
     `MicrocausalityBound.lower_residue_nonneg,
     `MicrocausalityBound.upper_boundary_integrand_nonpos,
     `MicrocausalityBound.lower_boundary_integrand_nonpos,
-    `MicrocausalityBound.optimal_upper_bound_a4,
-    `MicrocausalityBound.optimal_lower_bound_a4,
+    `MicrocausalityBound.upper_dual_algebraic_step,
+    `MicrocausalityBound.lower_dual_residue_algebraic_step,
     `MicrocausalityBound.global_min_stationarity_pi_half,
     `MicrocausalityBound.global_min_deriv_factor_identity,
     `MicrocausalityBound.a_min_eq_two_cs_a3_min,
     `MicrocausalityBound.omega_a3_stationarity_pi_third,
     `MicrocausalityBound.physical_model_a4_sanity,
     `MicrocausalityBound.benchmark_B_exact_identity,
-    `MicrocausalityBound.benchmark_A_strictly_beats_cmm,
-    `MicrocausalityBound.benchmark_C_strictly_beats_cmm,
+    `MicrocausalityBound.benchmark_A_rational_enclosure,
+    `MicrocausalityBound.benchmark_C_rational_enclosure,
     `MicrocausalityBound.exact_rational_benchmark_certificates,
     `MicrocausalityBound.gapped_lower_prefactor_pos,
     `MicrocausalityBound.gapped_lower_residue_nonpos,
-    `MicrocausalityBound.gapped_cg2_min_dual_reduction,
+    `MicrocausalityBound.gapped_cg2_min_algebraic_step,
     `MicrocausalityBound.unit_circle_pole_cancellation,
-    `MicrocausalityBound.gapped_cg2_max_supporting_line,
-    `MicrocausalityBound.gapped_cg2_b0_recovers_cmm,
+    `MicrocausalityBound.gapped_cg2_max_line_algebraic_step,
+    `MicrocausalityBound.gapped_cg2_b0_cmm_algebraic_step,
     `MicrocausalityBound.quad_blaschke_boundary_modulus,
     `MicrocausalityBound.quad_extremizer_taylor_coeff,
-    `MicrocausalityBound.gapped_a4_max_supporting_plane,
+    `MicrocausalityBound.gapped_a4_max_plane_algebraic_step,
     `MicrocausalityBound.gapped_a4_min_residue_nonneg,
     `MicrocausalityBound.depressed_cubic_scaling_equivalence,
     `MicrocausalityBound.bottom_arc_multiplier_pos_on_real,
     `MicrocausalityBound.bottom_arc_residue_nonpos,
-    `MicrocausalityBound.bottom_arc_supporting_line,
-    `MicrocausalityBound.a6_min_horizontal_stationarity,
+    `MicrocausalityBound.bottom_arc_line_algebraic_step,
+    `MicrocausalityBound.a6_min_horizontal_algebraic_step,
     `MicrocausalityBound.a6_min_cs0_exact_stationarity,
-    `MicrocausalityBound.top_arc_supporting_line,
+    `MicrocausalityBound.top_arc_line_algebraic_step,
     `MicrocausalityBound.top_arc_corner_slope_reduction,
     `MicrocausalityBound.a6_universal_lower_3d_cancellation,
-    `MicrocausalityBound.a6_min_high_cs_corner_reduction,
-    `MicrocausalityBound.legendre_cg2_max_strict_lower,
+    `MicrocausalityBound.a6_min_high_cs_corner_algebraic_step,
+    `MicrocausalityBound.legendre_cg2_max_pos_scaling_step,
     `MicrocausalityBound.right_corner_cs0_negative_a6,
     `MicrocausalityBound.exact_rational_extended_benchmarks
   ]

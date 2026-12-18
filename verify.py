@@ -1214,10 +1214,10 @@ def verify_outward_brackets_and_ivt(data: dict) -> None:
 
 
 def verify_omega3_closed_form() -> None:
-    """Verify t * W_{0, pi/3}(t) == (2/pi)*((1-t)/sqrt(t))*arctan(t^{3/2}) and spot-check Theorem 4.5 for n in {2..6}.
+    """Verify t * W_{0, pi/3}(t) == (2/pi)*((1-t)/sqrt(t))*arctan(t^{3/2}) and spot-check Theorem 3.1 for n in {2..6}.
 
     Note: the numerical loops below spot-check n in {2, 3, 4, 5, 6}; the all-order lower bound
-    a_{2n} >= -8/pi^2 for every integer n >= 2 is proved analytically in Theorem 4.5.
+    a_{2n} >= -8/pi^2 for every integer n >= 2 is proved analytically in Theorem 3.1.
     """
     def w0_pi3_val(t: complex) -> complex:
         def integrand_re(th: float, sgn: float) -> float:
@@ -1244,7 +1244,7 @@ def verify_omega3_closed_form() -> None:
         rhs = (2.0 / math.pi) * ((1.0 - t) / st) * cmath.atan(t * st)
         require(abs(lhs - rhs) < 1e-12, f"Closed-form omega_3 mismatch at t={t}: {abs(lhs - rhs)}")
 
-    # Spot-check Theorem 4.5 (all-order universal lower bound a_{2n} >= -8/pi^2) for n in {2, 3, 4, 5, 6}
+    # Spot-check Theorem 3.1 (all-order universal lower bound a_{2n} >= -8/pi^2) for n in {2, 3, 4, 5, 6}
     def A_n(t: complex, n: int) -> complex:
         z = t ** n
         if abs(z) < 1e-12:
@@ -1302,6 +1302,23 @@ def verify_omega3_closed_form() -> None:
         require(abs(bdy_int - ct0) < 1e-10, f"All-order dual L_{n} contour mismatch: {bdy_int} vs {ct0}")
 
 
+def verify_theorem_map_sync(root: Path) -> None:
+    """Verify every Lean declaration listed in THEOREM_MAP.json exists in AxiomAudit.lean."""
+    tmap_path = root / "THEOREM_MAP.json"
+    audit_path = root / "lean" / "MicrocausalityBound" / "AxiomAudit.lean"
+    require(tmap_path.is_file(), f"Missing THEOREM_MAP.json: {tmap_path}")
+    tmap = json.loads(tmap_path.read_text(encoding="utf-8"))
+    audit_txt = audit_path.read_text(encoding="utf-8")
+    audited = set(re.findall(r"^#print axioms\s+(MicrocausalityBound\.\S+)", audit_txt, re.M))
+    for entry in tmap.get("results", []):
+        for field in ("lean_proved_identities", "lean_conditional_algebraic_steps"):
+            for decl in entry.get(field, []):
+                require(
+                    decl in audited,
+                    f"THEOREM_MAP.json {entry.get('id')} references unaudited Lean decl {decl}",
+                )
+
+
 def verify_all(root: Path = ROOT) -> None:
     json_path = root / "certs" / "microcausality_flagship_verified.json"
     require(json_path.is_file(), f"Missing verified JSON: {json_path}")
@@ -1314,6 +1331,7 @@ def verify_all(root: Path = ROOT) -> None:
     verify_outward_brackets_and_ivt(data)
     verify_omega3_closed_form()
     verify_rational_certificates_and_lean_sync(root, data)
+    verify_theorem_map_sync(root)
 
 
 def main() -> int:

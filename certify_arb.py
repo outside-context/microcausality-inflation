@@ -12,7 +12,7 @@ uncertified truncation) and explicit intermediate-value-theorem (IVT) endpoint
 sign-change checks in `flint.arb` for every implicit root. Note: IVT endpoint
 sign changes certify root existence inside each enclosing ball; uniqueness follows
 from the analytic monotonicity arguments in the paper (or, for c_{s,6}^*, from
-the global 3D dual of Theorem 4.4(2)).
+the global 3D dual of Theorem 5.4(2)).
 """
 from __future__ import annotations
 

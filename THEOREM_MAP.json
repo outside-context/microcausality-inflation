@@ -8,21 +8,12 @@
     "toolchain": "leanprover/lean4:v4.36.0",
     "root": "lean/",
     "module": "MicrocausalityBound",
-    "audit_targets": 61,
-    "audited_theorems": 60,
-    "audited_instances": 1,
-    "total_declarations": 371,
-    "axioms": ["propext", "Classical.choice", "Quot.sound"],
-    "zero_axiom_declarations": [
-      "MicrocausalityBound.CPair.im_sub_sq_num",
-      "MicrocausalityBound.exact_rational_benchmark_certificates",
-      "MicrocausalityBound.exact_rational_extended_benchmarks"
-    ]
+    "scope": "Auxiliary ordered-field algebra, pointwise parabolic inequalities, self-inversive boundary-modulus/Taylor/residue-sign identities, conditional scalar dual-reduction steps (*_algebraic_step), and kernel-decide rational benchmark enclosures. Complex-analytic, Hardy-space, topological-coverage, and asymptotic theorems are proved classically in paper/main.pdf and are not formalized in Lean.",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]
   },
   "verifiers": {
     "stdlib_verifier": "verify.py",
     "negative_suite": "test_verify_negative.py",
-    "negative_test_count": 44,
     "arb_certifier": "certify_arb.py",
     "arb_working_precision_dps": 50,
     "arb_outward_bracket_dps": 22,
@@ -34,14 +25,20 @@
       "label": "Theorem 2.1",
       "section": "2",
       "title": "Convex Parabola Equivalence, H^1(D) Embedding, and Dilation Reduction",
+      "proof_status": "part1_algebraic_in_lean_parts2_3_classical",
       "summary": "Equivalence |f(t)| - Re f(t) <= d(t) <-> parabolic domain P_d; convexity of F_{omega^2}(mu); ||f||_{H^1} <= 1 + mu^2; dilation invariance; compactness; luminal rigidity f(t)=t at c_s=1.",
-      "lean_declarations": [
+      "lean_proved_identities": [
         "MicrocausalityBound.microcausality_equiv_parabola",
         "MicrocausalityBound.parabola_convex",
         "MicrocausalityBound.parabola_real_axis_nonneg",
         "MicrocausalityBound.parabola_dilation_invariant"
       ],
-      "classical_only_steps": ["H^1(D) embedding and radial boundary limits", "Montel compactness", "Luminal rigidity"],
+      "lean_conditional_algebraic_steps": [],
+      "classical_only_steps": [
+        "H^1(D) embedding and radial boundary limits",
+        "Montel compactness",
+        "Luminal rigidity"
+      ],
       "verify_checks": [],
       "arb_keys": [],
       "figures": []
@@ -51,9 +48,15 @@
       "label": "Lemma 2.3",
       "section": "2",
       "title": "Subharmonic Boundary-to-Interior Characterization",
+      "proof_status": "classical_analytic_proof",
       "summary": "For any real-symmetric f in H^1(D) with f(0) = mu^2 >= 0, f in F_{omega^2}(mu) iff f(x) >= 0 on (0,1) and |f(e^{i theta})| - Re f(e^{i theta}) <= 1 - cos(theta) a.e., without requiring a globally single-valued square root.",
-      "lean_declarations": [],
-      "classical_only_steps": ["Subharmonicity of Phi(k) = sqrt((|f(k^2)| - Re f(k^2))/2) across zeros", "Uniform L^2-boundedness -> L^1 uniform integrability", "Poisson inequality"],
+      "lean_proved_identities": [],
+      "lean_conditional_algebraic_steps": [],
+      "classical_only_steps": [
+        "Subharmonicity of Phi(k) = sqrt((|f(k^2)| - Re f(k^2))/2) across zeros",
+        "Uniform L^2-boundedness -> L^1 uniform integrability",
+        "Poisson inequality"
+      ],
       "verify_checks": ["verify_gapless_admissibility_and_duals", "verify_gapless_2d_and_a6"],
       "arb_keys": [],
       "figures": []
@@ -63,8 +66,9 @@
       "label": "Lemma 2.4",
       "section": "2",
       "title": "Parabolic Supporting-Half-Plane Tangent Inequality",
+      "proof_status": "algebraic_proved_in_lean_and_paper",
       "summary": "For w = a + ib (b > 0) and q in P_{2b^2}, Im((q - w^2)/w) <= 0 with equality iff q = w^2; the a = 0 member recovers CMM Eq. (2.49) and the full tangent family (a in R) is strictly stronger.",
-      "lean_declarations": [
+      "lean_proved_identities": [
         "MicrocausalityBound.parabola_tangent_identity",
         "MicrocausalityBound.parabola_tangent_ineq",
         "MicrocausalityBound.parabola_tangent_ineq_neg_im",
@@ -72,6 +76,7 @@
         "MicrocausalityBound.cmm_sec241_implied",
         "MicrocausalityBound.cmm_relaxation_strictly_weaker"
       ],
+      "lean_conditional_algebraic_steps": [],
       "classical_only_steps": [],
       "verify_checks": [],
       "arb_keys": [],
@@ -82,14 +87,20 @@
       "label": "Lemma 2.6",
       "section": "2",
       "title": "Self-Inversive Boundary Identities and Cauchy-Transform Zero Classification",
+      "proof_status": "part1_and_kernel_sign_in_lean_rest_classical",
       "summary": "Boundary-modulus identities for (t+b)(1+bt) and Q_{xi,q}(t); Joukowski Cauchy-transform classification of interior zeros for zero-flip, one-flip, and compatibility-constrained positive kernels.",
-      "lean_declarations": [
+      "lean_proved_identities": [
         "MicrocausalityBound.upper_boundary_modulus_sq",
         "MicrocausalityBound.quad_blaschke_boundary_modulus",
         "MicrocausalityBound.robertson_kernel_im_num",
         "MicrocausalityBound.robertson_kernel_im_pos"
       ],
-      "classical_only_steps": ["Monotonicity of t/P_t(x) on (0,1)", "Integration of the positive-kernel sign against positive/one-flip measures and resulting zero classification", "Compatibility subtraction for top-arc zero-freeness"],
+      "lean_conditional_algebraic_steps": [],
+      "classical_only_steps": [
+        "Monotonicity of t/P_t(x) on (0,1)",
+        "Integration of the positive-kernel sign against positive/one-flip measures and resulting zero classification",
+        "Compatibility subtraction for top-arc zero-freeness"
+      ],
       "verify_checks": ["verify_gapless_admissibility_and_duals", "verify_gapped_bounds", "verify_gapless_2d_and_a6"],
       "arb_keys": [],
       "figures": []
@@ -99,180 +110,248 @@
       "label": "Lemma 2.7",
       "section": "2",
       "title": "Schwarz Reconstruction, Disc-Algebra Reciprocal Bounds, and Master Contour Identity",
+      "proof_status": "classical_analytic_proof",
       "summary": "Explicit Schwarz integral reconstruction (no singular harmonic component), jump-point logarithmic divergence (Duren Thm. 5.8), explicit boundary values at t=1 and all four W'(1) derivatives, continuous extension placing cancelled reciprocals in A(D) subset H^infty(D), degenerate boundary-parameter extensions (b=0, q=0, c_s=0), and master meromorphic H^1 contour identity.",
-      "lean_declarations": ["MicrocausalityBound.unit_circle_pole_cancellation"],
-      "classical_only_steps": ["Riesz conjugation H^p bounds", "Logarithmic jump expansion", "Cauchy integral reduction in H^1(D)"],
+      "lean_proved_identities": ["MicrocausalityBound.unit_circle_pole_cancellation"],
+      "lean_conditional_algebraic_steps": [],
+      "classical_only_steps": [
+        "Riesz conjugation H^p bounds",
+        "Logarithmic jump expansion",
+        "Cauchy integral reduction in H^1(D)"
+      ],
       "verify_checks": ["verify_outward_brackets_and_ivt"],
       "arb_keys": [],
       "figures": []
     },
     {
-      "id": "thm:lower_a4",
+      "id": "thm:all_order_lower",
       "label": "Theorem 3.1",
-      "section": "3.1",
+      "section": "3",
+      "title": "All-Order Universal Gapless Lower Bound",
+      "title_tex": "All-Order Universal Gapless Lower Bound",
+      "proof_status": "classical_analytic_proof",
+      "summary": "For every f in F_{omega^2}(0) and every integer n >= 2, a_{2n} >= -8/pi^2, uniquely attained in F_{omega^2}(0) by the single-valued dispersion f_n(t) = omega_n(sqrt(t))^2 in S(0) with omega_n(k) = (2/pi)((1-k^2)/k) arctan(k^n); proved via Re A_n(t) > 1/2 (hence 1/A_n in H^infty(D)) and the order-n meromorphic supporting functional L_n(t) = -((1+t^n)/(t^n A_n(t)))(f - f_n).",
+      "lean_proved_identities": [],
+      "lean_conditional_algebraic_steps": [],
+      "classical_only_steps": [
+        "Integral representation A_n(t) = int_0^1 du/(1+u^2 t^n) with Re A_n > 1/2 => 1/A_n in H^infty(D)",
+        "Order-n meromorphic contour identity (Lemma 2.7(4)) and Lemma 2.4 boundary tangent inequality",
+        "Uniqueness via boundary equality and H^1 Poisson representation"
+      ],
+      "verify_checks": ["verify_omega3_closed_form"],
+      "arb_keys": ["benchmark_A_Amin"],
+      "figures": []
+    },
+    {
+      "id": "thm:lower_a4",
+      "label": "Theorem 4.1",
+      "section": "4.1",
       "title": "Sharp Gapless Lower Bound A_min(c_s) and Global Minimum",
       "title_tex": "Sharp Gapless Lower Bound $A_{\\min}(c_s)$ and Global Minimum",
-      "summary": "Sharp attainable lower bound a4 >= A_min(c_s) = -(4 c_s / pi) sin(alpha)(1 - cos(alpha)) on c_s in [0,1], attained uniquely by f_-^{ext}(t) = t V_alpha(t)^2 (i.e. h_- = V_alpha^2) for 0 < c_s < 1 (non-uniquely at c_s = 0 where a4 >= 0; uniquely by f(t) = t at c_s = 1); global minimum -8/pi^2 at c_s = 2/pi; small-c_s pinch -1.574923 c_s (5.47x tighter at Planck c_s = 0.021).",
-      "lean_declarations": [
+      "proof_status": "classical_analytic_proof_with_lean_algebra",
+      "summary": "Sharp attainable lower bound a4 >= A_min(c_s) = -(4 c_s / pi) sin(alpha)(1 - cos(alpha)) on c_s in [0,1], attained uniquely by f_-^{ext}(t) = t V_alpha(t)^2 for 0 < c_s < 1; global minimum -8/pi^2 at c_s = 2/pi; small-c_s pinch -1.574923 c_s (at c_s = 0.021, 4.85x of the 5.47x tightening over CMM is elementary positivity and 1.13x is from this theorem).",
+      "lean_proved_identities": [
         "MicrocausalityBound.lower_extremizer_taylor_coeff",
         "MicrocausalityBound.lower_residue_nonneg",
-        "MicrocausalityBound.optimal_lower_bound_a4",
         "MicrocausalityBound.global_min_stationarity_pi_half",
         "MicrocausalityBound.global_min_deriv_factor_identity",
-        "MicrocausalityBound.benchmark_A_strictly_beats_cmm",
+        "MicrocausalityBound.benchmark_A_rational_enclosure",
         "MicrocausalityBound.exact_rational_benchmark_certificates"
       ],
-      "classical_only_steps": ["Meromorphic H^1 dual evaluation", "Strict monotonicity of B_0(alpha) on (0, 2pi/3] plus sign argument on (2pi/3, alpha_0]", "Small-c_s and luminal asymptotics"],
+      "lean_conditional_algebraic_steps": [
+        "MicrocausalityBound.lower_dual_residue_algebraic_step"
+      ],
+      "classical_only_steps": [
+        "Meromorphic H^1 dual evaluation",
+        "Strict monotonicity of B_0(alpha) on (0, 2pi/3] plus sign argument on (2pi/3, alpha_0]",
+        "Small-c_s and luminal asymptotics"
+      ],
       "verify_checks": ["verify_a4_and_uv_table", "verify_gapless_admissibility_and_duals", "verify_rational_certificates_and_lean_sync"],
       "arb_keys": ["benchmark_A_cs", "benchmark_A_Amin", "small_cs_alpha0", "small_cs_slope_C0"],
       "figures": ["paper/figs/fig1_gapless_a4_and_uv.pdf"]
     },
     {
       "id": "thm:upper_a4",
-      "label": "Theorem 3.2",
-      "section": "3.2",
+      "label": "Theorem 4.2",
+      "section": "4.2",
       "title": "Global Upper Supporting Lines, Sharp Bound A_max(c_s), and Universal Ceiling",
       "title_tex": "Global Upper Supporting Lines, Sharp Bound $A_{\\max}(c_s)$, and Universal Ceiling",
-      "summary": "Sharp attainable upper bound a4 <= A_max(c_s) across c_s in [0,1]: parametrized for 0 < c_s < 1 by A_max(c_s) = (8 c_s cot gamma)/pi - 2 c_s^2 cot^2 gamma and attained uniquely by f_+^{ext}(t) = t(t+b)(1+bt)(U_b(t)/t)^2 (i.e. h_+ = (t+b)(1+bt)(U_b/t)^2, b in (0,1)), with endpoint limits A_max(0) = 64/(9 pi^2) (attained uniquely by f_+(t) = U_0(t)^2 at b = 0) and A_max(1) = 0 (attained uniquely by f(t) = t); global supporting line a4 <= 64/(9 pi^2) - (2/5) c_s^2; Benchmark B at b = 1/3.",
-      "lean_declarations": [
+      "proof_status": "classical_analytic_proof_with_lean_algebra",
+      "summary": "Sharp attainable upper bound a4 <= A_max(c_s) across c_s in [0,1], attained uniquely by f_+^{ext}(t) = t(t+b)(1+bt)(U_b(t)/t)^2 for b in (0,1), with A_max(0) = 64/(9 pi^2) and A_max(1) = 0; global supporting line a4 <= 64/(9 pi^2) - (2/5) c_s^2; Benchmark B at b = 1/3.",
+      "lean_proved_identities": [
         "MicrocausalityBound.upper_extremizer_taylor_coeff",
-        "MicrocausalityBound.optimal_upper_bound_a4",
         "MicrocausalityBound.benchmark_B_exact_identity",
-        "MicrocausalityBound.benchmark_C_strictly_beats_cmm",
+        "MicrocausalityBound.benchmark_C_rational_enclosure",
         "MicrocausalityBound.exact_rational_benchmark_certificates"
       ],
-      "classical_only_steps": ["Zero-free H^1 dual", "Trigonometric moment reduction 3 I_2 - 4 p^2 I_4 = cos gamma"],
+      "lean_conditional_algebraic_steps": [
+        "MicrocausalityBound.upper_dual_algebraic_step"
+      ],
+      "classical_only_steps": [
+        "Zero-free H^1 dual",
+        "Trigonometric moment reduction 3 I_2 - 4 m_b I_4 = cos gamma"
+      ],
       "verify_checks": ["verify_a4_and_uv_table", "verify_gapless_admissibility_and_duals"],
       "arb_keys": ["benchmark_B_cs", "benchmark_B_Amax", "benchmark_C_Amax_0"],
       "figures": ["paper/figs/fig1_gapless_a4_and_uv.pdf"]
     },
     {
       "id": "thm:dichotomy",
-      "label": "Theorem 3.3",
-      "section": "3.3",
-      "title": "Strict Gapless Branch-Point Separation F_{omega^2} strict-superset cl(conv(S))",
-      "title_tex": "Strict Gapless Branch-Point Separation $\\Fom \\supsetneq \\overline{\\conv}(\\mathcal{S})$",
-      "summary": "Exact lower identity A_min(c_s) = 2 c_s a_3^min(c_s) (Sec. 3.3); compactness of S(0), strict concavity of the positive-x branch G(x) = 2 sqrt(x) a_3^max(sqrt(x)) on (0, 1] combined with the exceptional even-root endpoint G(0) = 64/(9 pi^2) via the concave envelope G_hat(x) tangent at c_T = 0.745340..., and strict separation A_max(c_s) > G_hat(c_s^2) on (0, 1) with stationary peak +0.034872 at c_peak = 0.568407...",
-      "lean_declarations": [
+      "label": "Theorem 4.3",
+      "section": "4.3",
+      "title": "Strict Gapless Branch-Point Separation F_{omega^2}(0) strict-superset cl(conv(S(0)))",
+      "title_tex": "Strict Gapless Branch-Point Separation $\\Fom(0) \\supsetneq \\overline{\\conv}(\\mathcal{S}(0))$",
+      "proof_status": "classical_analytic_proof_with_lean_algebra",
+      "summary": "Exact lower identity A_min(c_s) = 2 c_s a_3^min(c_s); compactness of S(0), strict concavity of G(x) = 2 sqrt(x) a_3^max(sqrt(x)) on (0, 1] combined with G(0) = 64/(9 pi^2) via the concave envelope G_hat(x) tangent at c_T = 0.745340..., and strict separation A_max(c_s) > G_hat(c_s^2) on (0, 1) with peak +0.034872 near c_s = 0.568407.",
+      "lean_proved_identities": [
         "MicrocausalityBound.single_valued_sqrt_parity",
         "MicrocausalityBound.a_min_eq_two_cs_a3_min"
       ],
-      "classical_only_steps": ["Compactness of S(0)", "Strict separation via unique exposing functional L_b", "Concave envelope G_hat construction"],
+      "lean_conditional_algebraic_steps": [],
+      "classical_only_steps": [
+        "Compactness of S(0)",
+        "Strict separation via unique exposing functional L_b",
+        "Concave envelope G_hat construction"
+      ],
       "verify_checks": ["verify_structural_gap_and_socp_islands"],
       "arb_keys": ["omega_global_min_a3", "dichotomy_tangency_cT"],
       "figures": ["paper/figs/fig1_gapless_a4_and_uv.pdf"]
     },
     {
       "id": "thm:2d_lens",
-      "label": "Theorem 4.1",
-      "section": "4.1",
+      "label": "Theorem 5.1",
+      "section": "5.1",
       "title": "Supporting Lines, Global Coverage, and Corner Slope Limits of K_2(c_s)",
       "title_tex": "Supporting Lines, Global Coverage, and Corner Slope Limits of $\\mathcal{K}_2(c_s)$",
-      "summary": "Exact bottom-arc h_bot = (t+b)(1+bt) W_{b,beta}^2 and top-arc h_top = Q_{xi,q} W_{xi,q,alpha}^2 supporting lines, 5-stratum topological coverage with explicit kernel identity, corner slope convergence along fixed-c_s curves, and real-analytic fixed-c_s parametrization.",
-      "lean_declarations": [
+      "proof_status": "classical_analytic_proof_with_lean_algebra",
+      "summary": "Exact bottom-arc h_bot = (t+b)(1+bt) W_{b,beta}^2 and top-arc h_top = Q_{xi,q} W_{xi,q,alpha}^2 supporting lines, expanded 5-stratum topological coverage with explicit kernel identities and uniform majorants, corner slope convergence along fixed-c_s curves, and real-analytic fixed-c_s parametrization.",
+      "lean_proved_identities": [
         "MicrocausalityBound.bottom_arc_multiplier_pos_on_real",
         "MicrocausalityBound.bottom_arc_residue_nonpos",
-        "MicrocausalityBound.bottom_arc_supporting_line",
-        "MicrocausalityBound.top_arc_supporting_line",
         "MicrocausalityBound.quad_extremizer_taylor_coeff"
       ],
-      "classical_only_steps": ["5-stratum relative properness and invariance of domain", "Real-analytic IFT via d = p/(1+q)"],
+      "lean_conditional_algebraic_steps": [
+        "MicrocausalityBound.bottom_arc_line_algebraic_step",
+        "MicrocausalityBound.top_arc_line_algebraic_step"
+      ],
+      "classical_only_steps": [
+        "5-stratum relative properness and Brouwer Invariance of Domain",
+        "Real-analytic IFT via delta = xi/(1+q)",
+        "Weak H^2 limit and corner slope convergence"
+      ],
       "verify_checks": ["verify_gapless_2d_and_a6", "verify_structural_gap_and_socp_islands"],
       "arb_keys": [],
       "figures": ["paper/figs/fig3_gapless_2d_lens_and_a6.pdf"]
     },
     {
       "id": "prop:cs0_lens",
-      "label": "Proposition 4.2",
-      "section": "4.1",
+      "label": "Proposition 5.2",
+      "section": "5.1",
       "title": "Complete Degenerate Endpoint Bodies K_2(0) and K_2(1)",
       "title_tex": "Complete Degenerate Endpoint Bodies $\\mathcal{K}_2(0)$ and $\\mathcal{K}_2(1)$",
-      "summary": "Exact c_s = 0 convex lens with vertical left edge {0} x [0, C_0^2/4] (non-unique realizations incl. t^3/9 and nontrivial lower-arc limit h_{bot,0} at sin(beta_0/2) = 2^{-1/3}) and singleton {(0,0)} at c_s = 1.",
-      "lean_declarations": ["MicrocausalityBound.right_corner_cs0_negative_a6"],
-      "classical_only_steps": ["b -> 0 and q -> 0 limiting profiles", "p = q = 0 dual at upper vertical endpoint"],
+      "proof_status": "classical_analytic_proof_with_lean_algebra",
+      "summary": "Exact c_s = 0 convex lens with vertical left edge {0} x [0, C_0^2/4] and singleton {(0,0)} at c_s = 1.",
+      "lean_proved_identities": ["MicrocausalityBound.right_corner_cs0_negative_a6"],
+      "lean_conditional_algebraic_steps": [],
+      "classical_only_steps": [
+        "b -> 0 and q -> 0 limiting profiles",
+        "xi = q = 0 dual at upper vertical endpoint"
+      ],
       "verify_checks": ["verify_gapless_2d_and_a6"],
       "arb_keys": ["a6_zero_cs_min_witness", "a6_zero_cs_max_witness"],
       "figures": ["paper/figs/fig3_gapless_2d_lens_and_a6.pdf"]
     },
     {
       "id": "thm:a6_envelopes",
-      "label": "Theorem 4.3",
-      "section": "4.2",
+      "label": "Theorem 5.3",
+      "section": "5.2",
       "title": "Exact Two-Phase Envelopes a6^{max}(c_s) and a6^{min}(c_s)",
       "title_tex": "Exact Two-Phase Envelopes $\\ta_6^{\\max}(c_s)$ and $\\ta_6^{\\min}(c_s)$",
+      "proof_status": "classical_analytic_proof_with_lean_algebra",
       "summary": "Unique corner-to-smooth transitions at c_top^crit = 0.24425508... (via monotone likelihood ratio on d nu_s) and c_bot^crit = 0.92138200... (via strict convexity of v_1(c_s)).",
-      "lean_declarations": [
-        "MicrocausalityBound.a6_min_horizontal_stationarity",
-        "MicrocausalityBound.top_arc_corner_slope_reduction",
-        "MicrocausalityBound.a6_min_high_cs_corner_reduction"
+      "lean_proved_identities": [
+        "MicrocausalityBound.top_arc_corner_slope_reduction"
       ],
-      "classical_only_steps": ["Monotone likelihood ratio proof of strict monotonicity of sigma_top", "Strict convexity of v_1(c_s)"],
+      "lean_conditional_algebraic_steps": [
+        "MicrocausalityBound.a6_min_horizontal_algebraic_step",
+        "MicrocausalityBound.a6_min_high_cs_corner_algebraic_step"
+      ],
+      "classical_only_steps": [
+        "Monotone likelihood ratio proof of strict monotonicity of sigma_top",
+        "Strict convexity of v_1(c_s)"
+      ],
       "verify_checks": ["verify_gapless_2d_and_a6", "verify_outward_brackets_and_ivt"],
       "arb_keys": ["c_top_crit", "alpha_top_crit", "s_top_crit", "c_bot_crit", "alpha_bot_crit"],
       "figures": ["paper/figs/fig3_gapless_2d_lens_and_a6.pdf"]
     },
     {
       "id": "thm:a6_universal",
-      "label": "Theorem 4.4",
-      "section": "4.2",
+      "label": "Theorem 5.4",
+      "section": "5.2",
       "title": "Sharp Universal a6 Interval Across All c_s in [0, 1]",
       "title_tex": "Sharp Universal $\\ta_6$ Interval Across All $c_s \\in [0, 1]$",
-      "summary": "Universal bounds -8/pi^2 <= a6 <= a6* = 0.8049524152... across all c_s in [0,1], both attained by single-valued dispersion relations in S(0) (incl. closed form omega_3(k) = (2/pi)((1-k^2)/k) arctan(k^3) at the lower endpoint), proved via concavity of B(c_s^2) = sup a6 together with an inline rational certificate for tau_* > x_s and a 3D corner normal-cone uniqueness dual at c_{s,6}^* = 0.23263081...",
-      "lean_declarations": [
+      "proof_status": "classical_analytic_proof_with_lean_algebra",
+      "summary": "Universal bounds -8/pi^2 <= a6 <= a6* = 0.8049524152... across all c_s in [0,1], both attained by single-valued dispersions in S(0), proved via concavity of B(c_s^2) together with an inline rational certificate for tau_* > x_s and a 3D corner normal-cone uniqueness dual at c_{s,6}^* = 0.23263081...",
+      "lean_proved_identities": [
         "MicrocausalityBound.a6_min_cs0_exact_stationarity",
         "MicrocausalityBound.a6_universal_lower_3d_cancellation"
       ],
-      "classical_only_steps": ["Concavity of B(c_s^2) and inline rational certificate for tau_* > x_s", "3D corner normal-cone H^1 uniqueness dual", "Closed-form identification t W_{0,pi/3}(t) = (2/pi)((1-t)/sqrt(t)) arctan(t^{3/2})"],
+      "lean_conditional_algebraic_steps": [],
+      "classical_only_steps": [
+        "Concavity of B(c_s^2) and inline rational certificate for tau_* > x_s",
+        "3D corner normal-cone H^1 uniqueness dual",
+        "Closed-form identification t W_{0,pi/3}(t) = (2/pi)((1-t)/sqrt(t)) arctan(t^{3/2})"
+      ],
       "verify_checks": ["verify_rational_ivt_ustar_gt_xs", "verify_omega3_closed_form", "verify_gapless_2d_and_a6", "verify_outward_brackets_and_ivt"],
       "arb_keys": ["benchmark_A_Amin", "a6_universal_max_cs", "a6_universal_max_alpha", "a6_universal_max_value", "a6_universal_max_u_star", "a6_universal_max_x_s", "a6_universal_max_gap_ustar_minus_xs"],
       "figures": ["paper/figs/fig3_gapless_2d_lens_and_a6.pdf"]
     },
     {
-      "id": "thm:all_order_lower",
-      "label": "Theorem 4.5",
-      "section": "4.3",
-      "title": "All-Order Universal Gapless Lower Bound",
-      "title_tex": "All-Order Universal Gapless Lower Bound",
-      "summary": "For every f in F_{omega^2}(0) and every integer n >= 2, a_{2n} >= -8/pi^2, uniquely attained in F_{omega^2}(0) by the single-valued dispersion f_n(t) = omega_n(sqrt(t))^2 in S(0) with omega_n(k) = (2/pi)((1-k^2)/k) arctan(k^n); proved via Re A_n(t) > 1/2 (hence 1/A_n in H^infty(D)) and the order-n meromorphic supporting functional L_n(t) = -((1+t^n)/(t^n A_n(t)))(f - f_n).",
-      "lean_declarations": [],
-      "classical_only_steps": ["Integral representation A_n(t) = int_0^1 du/(1+u^2 t^n) with Re A_n > 1/2 => 1/A_n in H^infty(D)", "Order-n meromorphic contour identity (Lemma 2.7(4)) and Lemma 2.4 boundary tangent inequality"],
-      "verify_checks": ["verify_omega3_closed_form"],
-      "arb_keys": ["benchmark_A_Amin"],
-      "figures": []
-    },
-    {
       "id": "thm:gapped_cg2",
-      "label": "Theorem 5.1",
-      "section": "5.1",
+      "label": "Theorem 6.1",
+      "section": "6.1",
       "title": "Sharp Gapped Kinetic-Slope Window and Separation from S(mu)",
+      "proof_status": "classical_analytic_proof_with_lean_algebra",
       "summary": "Sharp window -(16/(3 pi)) mu <= c_g^2 <= C_g^max(mu) = 4 mu [J(lambda) - lambda J'(lambda)] (attained in F_{omega^2}(mu) and M_mu, sharp unattained upper supremum in B_mu with R_C < R_T); global supporting lines recovering CMM 1 + mu^2 at b = 0; exponentially small large-mu excess +(64/(pi e^2)) mu e^{-pi mu}.",
-      "lean_declarations": [
+      "lean_proved_identities": [
         "MicrocausalityBound.gapped_lower_prefactor_pos",
         "MicrocausalityBound.gapped_lower_residue_nonpos",
-        "MicrocausalityBound.gapped_cg2_min_dual_reduction",
-        "MicrocausalityBound.gapped_cg2_max_supporting_line",
-        "MicrocausalityBound.gapped_cg2_b0_recovers_cmm",
-        "MicrocausalityBound.legendre_cg2_max_strict_lower",
         "MicrocausalityBound.exact_rational_extended_benchmarks"
       ],
-      "classical_only_steps": ["Complete elliptic K, E and Legendre potential J(lambda) derivation", "Exact-Taylor-radius convex mixture f_epsilon", "Large-mu integral expansion"],
+      "lean_conditional_algebraic_steps": [
+        "MicrocausalityBound.gapped_cg2_min_algebraic_step",
+        "MicrocausalityBound.gapped_cg2_max_line_algebraic_step",
+        "MicrocausalityBound.gapped_cg2_b0_cmm_algebraic_step",
+        "MicrocausalityBound.legendre_cg2_max_pos_scaling_step"
+      ],
+      "classical_only_steps": [
+        "Complete elliptic K, E and Legendre potential J(lambda) derivation",
+        "Exact-Taylor-radius convex mixture f_epsilon",
+        "Large-mu integral expansion"
+      ],
       "verify_checks": ["verify_gapped_bounds", "verify_outward_brackets_and_ivt"],
       "arb_keys": ["gapped_cg2_slope_16_over_3pi", "gapped_large_mu_prefactor_64_over_pi_e2", "u1_radial_mu_min_cg2_eq_2", "u1_radial_b_at_cg2_eq_2"],
       "figures": ["paper/figs/fig2_gapped_cg2_window.pdf"]
     },
     {
       "id": "thm:gapped_a4",
-      "label": "Theorem 5.2",
-      "section": "5.2",
+      "label": "Theorem 6.2",
+      "section": "6.2",
       "title": "Exact Gapped Quartic Bounds, Global Plane, and mu^{2/3} Depressed-Cubic Pinch Law",
-      "summary": "Global supporting planes and universal plane a4 <= 64/(9 pi^2) - (2/5) c_g^2 + (192/175) mu^2; 5-stratum gapped upper coverage; gapped lower family; double-scaling depressed-cubic pinch A_min^gap(0, mu) = -(3/4) C_0^{4/3} mu^{2/3} + O(mu^{4/3}).",
-      "lean_declarations": [
-        "MicrocausalityBound.gapped_a4_max_supporting_plane",
+      "proof_status": "classical_analytic_proof_with_lean_algebra",
+      "summary": "Global supporting planes and universal plane a4 <= 64/(9 pi^2) - (2/5) c_g^2 + (192/175) mu^2; expanded 5-stratum gapped upper coverage; gapped lower family; double-scaling depressed-cubic pinch A_min^gap(0, mu) = -(3/4) C_0^{4/3} mu^{2/3} + O(mu^{4/3}) (asymptotic proof in Appendix A.2).",
+      "lean_proved_identities": [
         "MicrocausalityBound.gapped_a4_min_residue_nonneg",
         "MicrocausalityBound.depressed_cubic_scaling_equivalence",
         "MicrocausalityBound.exact_rational_extended_benchmarks"
       ],
-      "classical_only_steps": ["5-stratum gapped coverage incl. (-2,1) measure concentration", "Localization and depressed-cubic double-scaling asymptotics"],
+      "lean_conditional_algebraic_steps": [
+        "MicrocausalityBound.gapped_a4_max_plane_algebraic_step"
+      ],
+      "classical_only_steps": [
+        "5-stratum gapped coverage incl. (-2,1) Banach-Alaoglu measure concentration",
+        "Localization and depressed-cubic double-scaling asymptotics (Appendix A.2)"
+      ],
       "verify_checks": ["verify_gapped_bounds", "verify_outward_brackets_and_ivt"],
       "arb_keys": ["gapped_cubic_mu23_coeff"],
       "figures": ["paper/figs/fig4_gapped_pinch_crossover.pdf"]
